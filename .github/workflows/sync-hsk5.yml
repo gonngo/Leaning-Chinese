@@ -3,8 +3,8 @@ name: Sync HSK5 materials
 on:
   workflow_dispatch:
   schedule:
-    # 06:15 Asia/Tokyo (UTC+9). GitHub may start scheduled runs later.
-    - cron: '15 21 * * *'
+    # 00:15, 06:15, 12:15 and 18:15 in Japan. GitHub may start runs later.
+    - cron: '15 3,9,15,21 * * *'
   push:
     branches: [main]
     paths:
