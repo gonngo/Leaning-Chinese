@@ -113,7 +113,7 @@ jobs:
         run: python3 scripts/import_materials.py --source _cloud-import/source-lessons.json --source-format "$SOURCE_FORMAT"
       - name: Verify materials and listener behavior
         run: |
-          python3 -m unittest discover -s tests -p test_cloud_import.py
+          python3 -m unittest discover -s tests
           node tests/listener.test.cjs
       - name: Check whether GitHub Pages needs an update
         id: release

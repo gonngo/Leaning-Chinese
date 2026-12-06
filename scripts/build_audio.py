@@ -7,6 +7,7 @@ import json
 import math
 import os
 from pathlib import Path
+import random
 import re
 import shutil
 import subprocess
@@ -18,6 +19,8 @@ PACK_VERSION = 'mp3-pack-v1'
 STREAM_VERSION = 'aac-id3-v1'
 REPEATS = (1, 2, 3, 5)
 GAPS = (400, 1000, 2000, 3000)
+INTRO_GAP = 270
+SHUFFLE_VARIANTS = 6
 
 
 def syncsafe(value):
@@ -60,6 +63,10 @@ def digest(value):
 
 def reading(rows, bilingual=False):
     for index, row in enumerate(rows):
+        intro = row.get('intro')
+        if intro:
+            yield 'zh', intro['zh'].strip(), INTRO_GAP, index
+            yield 'ja', intro['ja'].strip(), INTRO_GAP, index
         zh = row['zh'].strip()
         ja = row.get('ja', '').strip() if bilingual else ''
         if zh:
@@ -70,11 +77,26 @@ def reading(rows, bilingual=False):
 
 def signature(rows):
     """Match the browser's signature for the ordered texts a track reads."""
-    payload = json.dumps([[row['zh'], row.get('ja', '')] for row in rows], ensure_ascii=False, separators=(',', ':'))
+    texts = []
+    for row in rows:
+        pair = [row['zh'], row.get('ja', '')]
+        if 'intro' in row:
+            pair += [row['intro']['zh'], row['intro']['ja']]
+        texts.append(pair)
+    payload = json.dumps(texts, ensure_ascii=False, separators=(',', ':'))
     value = 2166136261
     for byte in payload.encode('utf-8'):
         value = ((value ^ byte) * 16777619) & 0xffffffff
     return format(value, '08x')
+
+
+def shuffle_orders(count, seed):
+    """Make several shuffled orders with distinct first words for native playback."""
+    rng = random.Random(seed)
+    for first in rng.sample(range(count), min(count, SHUFFLE_VARIANTS)):
+        rest = [index for index in range(count) if index != first]
+        rng.shuffle(rest)
+        yield [first, *rest]
 
 
 def mp3_frames(audio):
@@ -133,6 +155,7 @@ class AudioBuilder:
         elapsed = 0
         offsets = []
         translations = []
+        cues = []
         clips = []
         previous = None
         for lang, text, gap_ms, index in segments:
@@ -140,7 +163,9 @@ class AudioBuilder:
             if index != previous:
                 offsets.append(round(elapsed / SAMPLE_RATE, 3))
                 translations.append(None)
+                cues.append([])
                 previous = index
+            cues[-1].append(round(elapsed / SAMPLE_RATE, 3))
             if lang == 'ja':
                 translations[-1] = round(elapsed / SAMPLE_RATE, 3)
             gap = round(SAMPLE_RATE * gap_ms / 1000)
@@ -166,7 +191,7 @@ class AudioBuilder:
                     raise RuntimeError('FFmpeg failed to encode ' + filename)
             os.replace(temporary, cached)
         shutil.copyfile(cached, self.output / filename)
-        return filename, offsets, translations
+        return filename, offsets, translations, cues
 
     def progressive_audio(self, mp3):
         """Make a seekable AAC alternative with its index at the start."""
@@ -263,7 +288,7 @@ class AudioBuilder:
             shutil.copyfile(cached, target)
         return (name, float(duration_file.read_text(encoding='ascii')))
 
-    def stream(self, rows, bilingual, singles=False):
+    def stream(self, rows, bilingual, singles=False, shuffle=False):
         rows = list(rows)
         if not rows:
             return None
@@ -271,7 +296,8 @@ class AudioBuilder:
         target.mkdir(exist_ok=True)
         payloads = []
         translations = []
-        for row in rows:
+        introductions = [row['intro'] for row in rows if 'intro' in row]
+        for row in rows + introductions:
             zh, ja = row['zh'].strip(), row.get('ja', '').strip() if bilingual else ''
             segments = [('zh', zh, 0)]
             translations.append(round(self.clip('zh', zh).stat().st_size / (2*SAMPLE_RATE) + .270, 4) if ja else None)
@@ -279,28 +305,60 @@ class AudioBuilder:
                 segments += [('', '', 270), ('ja', ja, 0)]
             payloads.append(segments)
         # Previous track builds populate the PCM cache before parallel encoding.
+        gap_lengths = (*GAPS, INTRO_GAP) if introductions else GAPS
         with ThreadPoolExecutor(max_workers=4) as pool:
-            payloads += [[('', '', gap)] for gap in GAPS]
+            payloads += [[('', '', gap)] for gap in gap_lengths]
             unique = {tuple(item): item for item in payloads}
             encoded = dict(zip(unique, pool.map(self.stream_segment, unique.values()), strict=True))
-        clips = [encoded[tuple(item)] for item in payloads[:-len(GAPS)]]
-        gaps = dict(zip(GAPS, (encoded[tuple(item)] for item in payloads[-len(GAPS):]), strict=True))
-        prefix = digest([STREAM_VERSION, clips, list(gaps.values())])[:24]
-        for repeat in REPEATS:
-            for gap, gap_clip in gaps.items():
-                playlist = []
-                for clip in clips:
-                    for _ in range(repeat):
-                        playlist.extend((clip, gap_clip))
-                write_playlist(target / f'{prefix}-{repeat}-{gap}.m3u8', playlist[:-1])
+        clips = [encoded[tuple(item)] for item in payloads[:len(rows)]]
+        intro_clips = [encoded[tuple(item)] for item in payloads[len(rows):len(rows) + len(introductions)]]
+        gaps = dict(zip(gap_lengths, (encoded[tuple(item)] for item in payloads[-len(gap_lengths):]), strict=True))
+        intro_gap = gaps.pop(INTRO_GAP, None)
+        stream_key = [STREAM_VERSION, clips, list(gaps.values())]
+        if intro_gap:
+            stream_key.extend((intro_clips, intro_gap))
+        prefix = digest(stream_key)[:24]
+
+        def write_order(name, order):
+            for repeat in REPEATS:
+                for gap, gap_clip in gaps.items():
+                    playlist = []
+                    for index in order:
+                        if intro_gap:
+                            playlist.extend((intro_clips[index], intro_gap))
+                        for _ in range(repeat):
+                            playlist.extend((clips[index], gap_clip))
+                    write_playlist(target / f'{name}-{repeat}-{gap}.m3u8', playlist[:-1])
+
+        write_order(prefix, range(len(rows)))
+        shuffles = []
+        if shuffle:
+            for order in shuffle_orders(len(rows), prefix):
+                name = digest([prefix, order])[:24]
+                write_order(name, order)
+                shuffles.append({'prefix': name, 'order': order})
         items = {}
         if singles:
-            for row, clip, translation in zip(rows, clips, translations, strict=True):
-                name = clip[0].removesuffix('.aac') + '.m3u8'
-                write_playlist(target / name, [clip])
-                items[signature([row])] = [name, clip[1], translation]
-        return {'prefix': prefix, 'rows': [[clip[1], translation] for clip, translation in zip(clips, translations, strict=True)],
-                'gaps': {gap: item[1] for gap, item in gaps.items()}, 'items': items}
+            for index, (row, clip) in enumerate(zip(rows, clips, strict=True)):
+                if intro_gap:
+                    segments = [intro_clips[index], intro_gap, clip]
+                    name = digest([STREAM_VERSION, segments])[:24] + '.m3u8'
+                else:
+                    segments = [clip]
+                    name = clip[0].removesuffix('.aac') + '.m3u8'
+                write_playlist(target / name, segments)
+                item = [name, clip[1], translations[index]]
+                if intro_gap:
+                    item.append([intro_clips[index][1], translations[len(rows) + index]])
+                items[signature([row])] = item
+        timings = [[clip[1], translation] for clip, translation in zip(clips, translations[:len(rows)], strict=True)]
+        stream = {'prefix': prefix, 'rows': timings, 'gaps': {gap: item[1] for gap, item in gaps.items()}, 'items': items}
+        if intro_gap:
+            stream['intros'] = [[clip[1], translation] for clip, translation in zip(intro_clips, translations[len(rows):], strict=True)]
+            stream['introGap'] = intro_gap[1]
+        if shuffles:
+            stream['shuffles'] = shuffles
+        return stream
 
 
 def write_playlist(path, segments):
@@ -339,7 +397,7 @@ def verify_stream(path):
 
 
 def build(materials, builder):
-    manifest = {'version': 1, 'lessons': {}, 'vocabulary': {}, 'timings': {}, 'translations': {},
+    manifest = {'version': 1, 'lessons': {}, 'vocabulary': {}, 'timings': {}, 'translations': {}, 'introductions': {},
                 'packs': {'lessons': {}, 'vocabulary': {}}, 'streams': {}}
 
     def add_track(tracks, mode, rows, bilingual=False):
@@ -347,12 +405,14 @@ def build(materials, builder):
         track = builder.track(reading(rows, bilingual=bilingual))
         if track is None:
             return
-        filename, offsets, translations = track
+        filename, offsets, translations, cues = track
         tracks[mode] = filename
         tracks[mode + 'Signature'] = signature(rows)
         manifest['timings'][filename] = offsets
         if bilingual:
             manifest['translations'][filename] = translations
+        if rows[0].get('intro'):
+            manifest['introductions'][filename] = [times[1:3] for times in cues]
 
     for batch in materials['batches']:
         lesson_id = batch.get('id', 'daily-' + batch['date'])
@@ -368,15 +428,16 @@ def build(materials, builder):
 
     words = [word for batch in sorted(materials['batches'], key=lambda b: b['date'], reverse=True)
              for word in batch['vocabulary']]
+    examples = [{**word['example'], 'intro': word} for word in words]
     add_track(manifest['vocabulary'], 'words', words, bilingual=True)
-    add_track(manifest['vocabulary'], 'examples', (word['example'] for word in words), bilingual=True)
+    add_track(manifest['vocabulary'], 'examples', examples, bilingual=True)
     for key in ('words', 'examples'):
         tracks = manifest['vocabulary']
         tracks[key + 'Progressive'] = builder.progressive_audio(tracks[key])
     manifest['packs']['vocabulary']['words'] = builder.pack({'words': words})
-    manifest['packs']['vocabulary']['examples'] = builder.pack({'examples': [word['example'] for word in words]})
-    manifest['streams'][manifest['vocabulary']['words']] = builder.stream(words, bilingual=True, singles=True)
-    manifest['streams'][manifest['vocabulary']['examples']] = builder.stream([word['example'] for word in words], bilingual=True, singles=True)
+    manifest['packs']['vocabulary']['examples'] = builder.pack({'examples': examples, 'words': words})
+    manifest['streams'][manifest['vocabulary']['words']] = builder.stream(words, bilingual=True, singles=True, shuffle=True)
+    manifest['streams'][manifest['vocabulary']['examples']] = builder.stream(examples, bilingual=True, singles=True, shuffle=True)
     return manifest
 
 
@@ -394,8 +455,10 @@ def main():
     latest = max(materials['batches'], key=lambda item: item['date'])
     latest_id = latest.get('id', 'daily-' + latest['date'])
     for name in [manifest['lessons'][latest_id]['chinese'], *[manifest['vocabulary'][key] for key in ('words', 'examples')]]:
-        prefix = manifest['streams'][name]['prefix']
-        verify_stream(args.output / 'streams' / f'{prefix}-3-2000.m3u8')
+        stream = manifest['streams'][name]
+        verify_stream(args.output / 'streams' / f'{stream["prefix"]}-3-2000.m3u8')
+        if stream.get('shuffles'):
+            verify_stream(args.output / 'streams' / f'{stream["shuffles"][0]["prefix"]}-3-2000.m3u8')
     payload = json.dumps(manifest, separators=(',', ':'))
     (args.output / 'manifest.json').write_text(payload + '\n', encoding='utf-8')
     if args.index:

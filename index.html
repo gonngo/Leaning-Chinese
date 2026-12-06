@@ -330,7 +330,7 @@ textarea { min-height: 86px; resize: vertical; line-height: 1.85; }
 </details>
 <div id="listenPane" role="tabpanel" aria-labelledby="listenTab"><div id="sentences" class="sentences"></div><section class="panel lesson-vocabulary" aria-labelledby="lessonVocabularyTitle"><h3 id="lessonVocabularyTitle">重要単語</h3><p class="lesson-vocabulary-note" id="lessonVocabularyNote"></p><p class="import-note">連続再生は中国語、次に日本語訳の順で、各単語を1回ずつ読み上げます。</p><div class="toolbar vocabulary-controls"><button id="lessonVocabularyPlayAll" class="primary">30語を連続再生</button><button id="lessonVocabularyPause" disabled aria-pressed="false">一時停止</button><button id="lessonVocabularyStop">停止</button></div><p id="lessonVocabularyStatus" class="vocabulary-status"></p><table id="lessonVocabularyTable"><thead><tr><th scope="col">単語</th><th scope="col">ピンイン</th><th scope="col">日本語訳</th></tr></thead><tbody id="lessonVocabularyBody"></tbody></table></section></div>
 <div id="fullTextPane" role="tabpanel" aria-labelledby="fullTextTab" hidden><p class="import-note">中国語の全文を、最初から最後まで1回読み上げます。再生速度と中国語の音声は上の設定を使います。</p><article class="panel full-text-paper" aria-label="中国語全文"><div class="tag">CHINESE FULL TEXT</div><div id="fullText" class="full-text" lang="zh-CN"></div></article><article class="panel full-text-paper full-translation-paper" aria-labelledby="fullTranslationTitle"><h3 id="fullTranslationTitle">日本語訳全文</h3><div id="fullTranslation" class="full-translation" lang="ja"></div></article></div>
-<div id="wordPane" role="tabpanel" aria-labelledby="wordsTab" hidden><div class="word-tools"><input id="wordSearch" type="text" aria-label="単語を検索" placeholder="中国語・ピンイン・日本語で検索"><p id="wordCount"></p><button id="addWord" class="primary">＋ 単語を追加</button><button id="importWords">JSONから追加</button></div><section class="panel word-playback" aria-labelledby="wordPlaybackTitle"><h3 id="wordPlaybackTitle">単語帳の読み上げ</h3><label class="field">読み上げる内容<select id="wordAudioMode" aria-label="読み上げる内容"><option value="word">単語 → 日本語訳</option><option value="example">例文 → 日本語訳</option></select></label><div class="toolbar vocabulary-controls"><button id="wordPlayAll" class="primary">連続再生</button><button id="wordAudioPause" disabled aria-pressed="false">一時停止</button><button id="wordAudioStop">停止</button></div><p class="import-note">中国語、次に日本語訳の順で、通常再生とランダム再生の両方で、すべての検索結果が対象になります。速度・繰り返し回数・間隔は上の設定を使います。</p><p id="wordAudioStatus" class="vocabulary-status"></p></section><p class="import-note">新しい公開教材から、重複しない重要単語が自動で増えていきます。</p><div id="wordList" class="word-list"></div><div id="wordPager" class="word-pager" hidden><button id="wordPrev">前のページ</button><span id="wordPageStatus"></span><button id="wordNext">次のページ</button></div></div></section>
+<div id="wordPane" role="tabpanel" aria-labelledby="wordsTab" hidden><div class="word-tools"><input id="wordSearch" type="text" aria-label="単語を検索" placeholder="中国語・ピンイン・日本語で検索"><p id="wordCount"></p><button id="addWord" class="primary">＋ 単語を追加</button><button id="importWords">JSONから追加</button></div><section class="panel word-playback" aria-labelledby="wordPlaybackTitle"><h3 id="wordPlaybackTitle">単語帳の読み上げ</h3><label class="field">読み上げる内容<select id="wordAudioMode" aria-label="読み上げる内容"><option value="word">単語 → 日本語訳</option><option value="example">単語・和訳 → 例文・和訳</option></select></label><div class="toolbar vocabulary-controls"><button id="wordPlayAll" class="primary">連続再生</button><button id="wordAudioPause" disabled aria-pressed="false">一時停止</button><button id="wordAudioStop">停止</button></div><p class="import-note">中国語、次に日本語訳の順で、通常再生とランダム再生の両方で、すべての検索結果が対象になります。例文モードでは、単語と和訳を先に1回読み上げます。速度・繰り返し回数・間隔は上の設定を使います。</p><p id="wordAudioStatus" class="vocabulary-status"></p></section><p class="import-note">新しい公開教材から、重複しない重要単語が自動で増えていきます。</p><div id="wordList" class="word-list"></div><div id="wordPager" class="word-pager" hidden><button id="wordPrev">前のページ</button><span id="wordPageStatus"></span><button id="wordNext">次のページ</button></div></div></section>
 </main>
 <footer>サンプルはHSK5程度の学習向けに作成したオリジナル例文です。音声は端末・ブラウザーの読み上げ機能を使用します。中国語音声の追加やインターネット接続が必要になる場合があります。</footer>
 <dialog id="editor" aria-labelledby="editorTitle"><div class="dialog-head"><h2 id="editorTitle">教材を編集</h2><button id="closeEditor" aria-label="編集を閉じる">閉じる</button></div><form id="editForm"><label class="field">教材名<input id="editTitle" type="text" required maxlength="100" placeholder="例：仕事とコミュニケーション"></label><div id="editRows"></div><button type="button" id="addRow">＋ 文を追加</button><details><summary>テキストから一括入力</summary><p class="note">1行につき「中国語｜ピンイン｜和訳」の順に入力してください。区切りには全角の「｜」またはタブを使えます。中国語だけでも登録できます。ピンイン・和訳は手入力です。</p><textarea id="pasteText" aria-label="一括入力テキスト" placeholder="只要坚持练习，就一定会有进步。｜Zhǐyào jiānchí liànxí, jiù yídìng huì yǒu jìnbù.｜練習を続ければ、必ず上達します。"></textarea><button type="button" id="appendPaste">入力した文を追加</button></details><p id="editError" class="message" role="alert"></p><div class="dialog-actions"><button type="button" class="danger" id="deleteLesson">教材を削除</button><button type="button" id="cancelEditor">キャンセル</button><button type="submit" class="primary">保存する</button></div></form></dialog>
@@ -497,12 +497,13 @@ function applySpeechSetting(id){
 function highlight(){document.querySelectorAll('.sentence').forEach((el,i)=>{el.classList.toggle('current',i===current);if(i===current)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current')})}
 function runSpeech(plan,repetitions,label,onComplete,options={}){
  if(!supported){say('このブラウザーは読み上げに対応していません。別のブラウザーで開いてください。');return}
- const token=generation,session={plan,pos:0,round:0,offset:0,startOffset:0,started:false,finished:false,speak:null,message:'',shuffled:options.shuffled};playback=session;isPlaying=true;updatePlaybackButtons();
+ const firstRound=options.intro?[...options.intro,...plan]:plan;
+ const token=generation,session={plan:firstRound,pos:0,round:0,offset:0,startOffset:0,started:false,finished:false,speak:null,message:'',shuffled:options.shuffled};playback=session;isPlaying=true;updatePlaybackButtons();
  const active=()=>token===generation&&playback===session;
  const repeatCount=()=>options.followSettings?store.settings.repeat:repetitions;
  function complete(){session.finished=true;isPlaying=false;onComplete(token);if(!isPlaying){isPaused=false;showNowReading()}updatePlaybackButtons()}
  function nextRound(){
-  session.round++;session.pos=0;if(options.pair)session.plan=audioPlan(options.pair,store.settings.readJapanese);
+  session.round++;session.pos=0;session.plan=options.pair?audioPlan(options.pair,store.settings.readJapanese):plan;
   if(session.round<repeatCount())speechDelay(speak,store.settings.gap,'gap');else complete();
  }
  function speak(){
@@ -553,7 +554,7 @@ function playWordSequence(words,label,mode='word',repeat=false,shuffled=false){
   runSpeech(audioPlan(pair,true),1,`${label}${example?'の例文':''}「${word.zh}」 · ${index+1} / ${words.length}語`,()=>{
    if(index+1<words.length){isPlaying=true;speechDelay(()=>next(index+1),store.settings.gap,'gap')}
    else say(label+'の連続再生が終わりました。');
-  },{sequence:true,followSettings:repeat,headword:word.zh,shuffled});
+  },{sequence:true,followSettings:repeat,headword:word.zh,shuffled,intro:example?audioPlan(word,true):null});
  }
  // Start the first Chinese utterance directly in the tap, including on Safari.
  next(0);
@@ -629,7 +630,7 @@ const prefersBackgroundAudio = /^https?:$/.test(location.protocol) &&
 if(prefersBackgroundAudio)configureAudioSession();
 const screenOffChoices = {
  chinese: '中国語全文', bilingual: '例文（中国語 → 日本語訳）', important: '重要単語（中国語 → 日本語訳）',
- words: '公開単語帳の単語（中国語 → 日本語訳）', examples: '公開単語帳の例文（中国語 → 日本語訳）'
+ words: '公開単語帳の単語（中国語 → 日本語訳）', examples: '公開単語帳（単語・和訳 → 例文・和訳）'
 };
 let screenOffManifest = JSON.parse($('initialAudioData').textContent);
 let screenOffLoading = false;
@@ -637,6 +638,7 @@ let screenOffKey = '';
 let mediaPlayback = null;
 let pendingPackPlayback = null;
 let retryShuffleSpeech = null;
+let lastShufflePrefix = '';
 const audioPacks = new Map();
 const failedWordAudio = new Set();
 const mp3FrameSeconds = 576 / 22050;
@@ -645,7 +647,8 @@ const quietClipFrames = 8;
 const audioPrimer = 'data:audio/wav;base64,UklGRkQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
 
 function audioSignature(rows) {
- const source = JSON.stringify(rows.map(row => [row.zh, row.ja ?? '']));
+ const source = JSON.stringify(rows.map(row => row.intro
+  ? [row.zh,row.ja??'',row.intro.zh,row.intro.ja] : [row.zh,row.ja??'']));
  let value = 2166136261;
  for (const byte of new TextEncoder().encode(source)) value = Math.imul(value ^ byte, 16777619);
  return (value >>> 0).toString(16).padStart(8, '0');
@@ -659,15 +662,24 @@ function publishedTrack(tracks, choice, rows) {
  return {file, offsets};
 }
 
-function streamTimeline(rows, timing, repeat, gapDuration) {
+function pairCues(cues, pair, start, translation, row, round, intro=false) {
+ cues.push({time:start,text:pair.zh,lang:'zh-CN',row,round,intro});
+ if(translation!=null)cues.push({time:translation,text:pair.ja,lang:'ja-JP',row,round,intro});
+}
+
+function streamTimeline(rows, timing, repeat, gapDuration, intros, introGap=0) {
  const cues=[],offsets=[];
  let time=0;
  for(const [i,row] of rows.entries()) {
   offsets.push(time);
+  if(intros?.[i]){
+   const [duration,translation]=intros[i];
+   pairCues(cues,row.intro,time,translation==null?null:time+translation,i,1,true);
+   time+=duration+introGap;
+  }
   const [duration,translation]=timing[i];
   for(let round=1;round<=repeat;round++) {
-   cues.push({time,text:row.zh,lang:'zh-CN',row:i,round});
-   if(translation!=null)cues.push({time:time+translation,text:row.ja,lang:'ja-JP',row:i,round});
+   pairCues(cues,row,time,translation==null?null:time+translation,i,round);
    time+=duration+gapDuration;
   }
  }
@@ -681,12 +693,13 @@ function nativeStream(choice, tracks, rows) {
  const hls=screenOffAudio.canPlayType?.('application/vnd.apple.mpegurl');
  const track=publishedTrack(tracks,choice,rows);
  if(hls&&track&&track.offsets.length===stream.rows.length&&/^[0-9a-f]{24}$/.test(stream.prefix)&&stream.gaps[gap]) {
-  return {file:`streams/${stream.prefix}-${repeat}-${gap}.m3u8`,repeat,...streamTimeline(rows,stream.rows,repeat,stream.gaps[gap])};
+  return {file:`streams/${stream.prefix}-${repeat}-${gap}.m3u8`,repeat,...streamTimeline(rows,stream.rows,repeat,stream.gaps[gap],stream.intros,stream.introGap)};
  }
  const item=rows.length===1&&repeat===1&&stream.items?.[audioSignature(rows)];
  if(item&&/^[0-9a-f]{24}\.m3u8$/.test(item[0])) {
-  const file=screenOffAudio.canPlayType?.('audio/aac')?item[0].replace(/\.m3u8$/,'.aac'):hls?item[0]:null;
-  if(file)return {file:'streams/'+file,repeat,...streamTimeline(rows,[item.slice(1)],repeat,0)};
+  const intro=item[3];
+  const file=!intro&&screenOffAudio.canPlayType?.('audio/aac')?item[0].replace(/\.m3u8$/,'.aac'):hls?item[0]:null;
+  if(file)return {file:'streams/'+file,repeat,...streamTimeline(rows,[item.slice(1,3)],repeat,0,intro?[intro]:null,stream.introGap)};
  }
  return null;
 }
@@ -708,9 +721,11 @@ function startPublishedNetworkAudio(mode,choice,rows,tracks,index=0,fallbackSpee
  const repeat=store.settings.repeat,gap=store.settings.gap;
  if(plain&&repeat===1&&gap===1000) {
   const translations=screenOffManifest.translations?.[plain.file];
+  const introductions=screenOffManifest.introductions?.[plain.file];
   const cues=translations?.length===rows.length?rows.flatMap((row,i)=>{
-   const rowCues=[{time:plain.offsets[i],text:row.zh,lang:'zh-CN',row:i,round:1}];
-   if(translations[i]!=null)rowCues.push({time:translations[i],text:row.ja,lang:'ja-JP',row:i,round:1});
+   const rowCues=[],intro=introductions?.[i];
+   if(intro)pairCues(rowCues,row.intro,plain.offsets[i],intro[0],i,1,true);
+   pairCues(rowCues,row,intro?.[1]??plain.offsets[i],translations[i],i,1);
    return rowCues;
   }):undefined;
   const alternative=tracks[choice+'Progressive'];
@@ -792,18 +807,26 @@ function composePublishedAudio(blob, pack, clips, rows, {bilingual, translationO
  const betweenRows=silentFrames(gap*rate), betweenLanguages=silentFrames(270*rate);
  const rowSilence=new Blob(Array(betweenRows).fill(silentFrame));
  const languageSilence=new Blob(Array(betweenLanguages).fill(silentFrame));
+ function appendClip(clip,text,lang,row,round,intro=false) {
+  cues.push({time:frames*mp3FrameSeconds,text,lang,row,round,intro});
+  parts.push(blob.slice(clip[0],clip[1]));
+  frames+=clip[2];
+ }
+ function languageGap() {parts.push(languageSilence);frames+=betweenLanguages;}
  for (const [i,row] of rows.entries()) {
   offsets.push(frames*mp3FrameSeconds);
-  const [zh,ja]=clips[i];
+  const [zh,ja,intro]=clips[i];
+  if(intro){
+   appendClip(intro[0],row.intro.zh,'zh-CN',i,1,true);
+   languageGap();
+   appendClip(intro[1],row.intro.ja,'ja-JP',i,1,true);
+   languageGap();
+  }
   for (let round=1;round<=repeat;round++) {
-   if (!translationOnly) {
-    cues.push({time:frames*mp3FrameSeconds,text:row.zh,lang:'zh-CN',row:i,round});
-    parts.push(blob.slice(zh[0],zh[1]));frames+=zh[2];
-   }
+   if (!translationOnly) appendClip(zh,row.zh,'zh-CN',i,round);
    if (ja&&(translationOnly||bilingual)) {
-    if (!translationOnly) {parts.push(languageSilence);frames+=betweenLanguages;}
-    cues.push({time:frames*mp3FrameSeconds,text:row.ja,lang:'ja-JP',row:i,round});
-    parts.push(blob.slice(ja[0],ja[1]));frames+=ja[2];
+    if (!translationOnly) languageGap();
+    appendClip(ja,row.ja,'ja-JP',i,round);
    }
    if (round<repeat||i<rows.length-1) {parts.push(rowSilence);frames+=betweenRows;}
   }
@@ -817,8 +840,16 @@ function packClips(choice,rows,translationOnly=false) {
  const kind=choice==='chinese'||choice==='bilingual'?'sentences':choice;
  const available=pack?.tracks?.[kind];
  if (!available) return null;
- const clips=rows.map(row=>available[audioSignature([row])]);
- return clips.every(clip=>clip?.[translationOnly?1:0])?clips:null;
+ const clips=[];
+ for(const row of rows){
+  const clip=available[audioSignature([row])];
+  if(!clip?.[translationOnly?1:0])return null;
+  if(!row.intro){clips.push(clip);continue;}
+  const intro=pack.tracks.words?.[audioSignature([row.intro])];
+  if(!intro?.[0]||!intro?.[1])return null;
+  clips.push([...clip,intro]);
+ }
+ return clips;
 }
 
 function playFromPack(mode, choice, rows, index=0, translationOnly=false, bilingual=choice!=='chinese', useMedia=prefersBackgroundAudio, fallbackSpeech) {
@@ -901,7 +932,8 @@ function updateMediaPosition(force=false) {
   session.cueIndex=low;
   session.index=cue.row;
   const rounds=session.repeat>1?` · ${cue.round}/${session.repeat} 回`:'';
-  showNowReading(cue.text,cue.lang,`${cue.row+1}/${session.rows.length}${rounds}`,session.rows[cue.row]);
+  const row=session.rows[cue.row];
+  showNowReading(cue.text,cue.lang,`${cue.row+1}/${session.rows.length}${rounds}`,cue.intro?{...row.intro,headword:row.headword}:row);
  } else {
   let index=session.offsets.length-1;
   while(index>0&&session.offsets[index]>position)index--;
@@ -914,7 +946,11 @@ function updateMediaPosition(force=false) {
 }
 
 function wordBankRows(choice,words=filteredWords()) {
- return words.map(word=>({...(choice==='examples'?word.example:word),headword:word.zh}));
+ return words.map(word=>{
+  const {zh,pinyin,ja}=word;
+  const intro={zh,pinyin,ja};
+  return choice==='examples'?{...word.example,headword:zh,intro}:{...intro,headword:zh};
+ });
 }
 
 function shuffleWords(words) {
@@ -924,6 +960,42 @@ function shuffleWords(words) {
   [shuffled[index],shuffled[other]]=[shuffled[other],shuffled[index]];
  }
  return shuffled;
+}
+
+function shuffleSpeechFallback(words,mode) {
+ return ()=>{
+  const speak=()=>playWordBank(words,mode,prefersBackgroundAudio,true);
+  if(supported&&prefersBackgroundAudio&&!navigator.userActivation?.isActive) {
+   stop('録音を再生できませんでした。「ランダム再生」を押すと端末の音声で聴けます。');
+   retryShuffleSpeech=speak;
+   return;
+  }
+  speak();
+ };
+}
+
+function playNativeShuffle(choice,mode,words) {
+ if(!screenOffAudio.canPlayType?.('application/vnd.apple.mpegurl'))return false;
+ const tracks=screenOffManifest?.vocabulary,stream=screenOffManifest?.streams?.[tracks?.[choice]];
+ const repeat=store.settings.repeat,gap=store.settings.gap;
+ if(!stream?.shuffles?.length||!stream.gaps?.[gap])return false;
+ const canonical=publishedWordBankRows(choice),rows=wordBankRows(choice,words);
+ if(!publishedTrack(tracks,choice,canonical)||!sameRecordedRows(rows,canonical))return false;
+ const path=prefix=>`streams/${prefix}-${repeat}-${gap}.m3u8`;
+ const available=stream.shuffles.filter(({prefix})=>/^[0-9a-f]{24}$/.test(prefix)&&!failedWordAudio.has(path(prefix)));
+ const fresh=available.filter(({prefix})=>prefix!==lastShufflePrefix);
+ const pool=fresh.length?fresh:available;
+ if(!pool.length)return false;
+ const {prefix,order}=pool[Math.floor(Math.random()*pool.length)];
+ const byHeadword=new Map(words.map(word=>[word.zh,word]));
+ const orderedWords=order.map(index=>byHeadword.get(canonical[index].headword));
+ const orderedRows=wordBankRows(choice,orderedWords);
+ const timing=order.map(index=>stream.rows[index]);
+ const intros=stream.intros&&order.map(index=>stream.intros[index]);
+ const track={file:path(prefix),...streamTimeline(orderedRows,timing,repeat,stream.gaps[gap],intros,stream.introGap)};
+ lastShufflePrefix=prefix;
+ startNetworkTrack('bank-shuffle',choice,orderedRows,track,0,{cues:track.cues,repeat,fallbackSpeech:shuffleSpeechFallback(orderedWords,mode)});
+ return true;
 }
 
 function playShuffledWordBank() {
@@ -936,22 +1008,15 @@ function playShuffledWordBank() {
   retry();
   return;
  }
- const words=shuffleWords(filteredWords());
+ const selectedWords=filteredWords();
  const mode=store.settings.wordAudioMode;
  const choice=mode==='example'?'examples':'words';
+ if(prefersBackgroundAudio&&playNativeShuffle(choice,mode,selectedWords))return;
+ const words=shuffleWords(selectedWords);
  const rows=wordBankRows(choice,words);
- const speak=()=>playWordBank(words,mode,prefersBackgroundAudio,true);
- const fallback=()=>{
-  if (supported&&prefersBackgroundAudio&&!navigator.userActivation?.isActive) {
-   stop('録音を再生できませんでした。「ランダム再生」を押すと端末の音声で聴けます。');
-   retryShuffleSpeech=speak;
-   return;
-  }
-  speak();
- };
- const canUsePack=canPlayRecordedAudio&&(prefersBackgroundAudio||!store.settings.voice&&!store.settings.jaVoice);
- if(canUsePack&&playFromPack('bank-shuffle',choice,rows,0,false,true,true,fallback))return;
- speak();
+ if(!prefersBackgroundAudio&&canPlayRecordedAudio&&!store.settings.voice&&!store.settings.jaVoice&&
+    playFromPack('bank-shuffle',choice,rows,0,false,true,true,shuffleSpeechFallback(words,mode)))return;
+ playWordBank(words,mode,prefersBackgroundAudio,true);
 }
 
 function publishedWordBankRows(choice) {
@@ -962,7 +1027,7 @@ function publishedWordBankRows(choice) {
 
 function sameRecordedRows(first,second) {
  if(first.length!==second.length)return false;
- const signatures=rows=>rows.map(row=>JSON.stringify([row.zh,row.ja,row.headword])).sort();
+ const signatures=rows=>rows.map(row=>JSON.stringify([row.zh,row.ja,row.headword,row.intro?.zh,row.intro?.ja])).sort();
  const expected=signatures(second);
  return signatures(first).every((key,index)=>key===expected[index]);
 }
