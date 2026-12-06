@@ -424,6 +424,7 @@ function mergeDaily(store,data){
 function audioPlan(s,readJapanese){
  const plan=[{text:s.zh,lang:'zh-CN',pinyin:s.pinyin}];if(readJapanese&&s.ja.trim())plan.push({text:s.ja,lang:'ja-JP'});return plan;
 }
+const wordExampleGap = 1000;
 // END CORE
 
 const $=id=>document.getElementById(id), KEY='hsk5-listener-v1';
@@ -522,7 +523,11 @@ function runSpeech(plan,repetitions,label,onComplete,options={}){
    if(!valid())return;utterance=null;session.offset=0;session.started=false;
    if(options.pair&&item.lang==='zh-CN')session.plan=audioPlan(options.pair,store.settings.readJapanese);
    session.pos++;
-   if(session.pos<session.plan.length){speechDelay(speak,300);return}
+   if(session.pos<session.plan.length){
+    const afterIntro=session.round===0&&session.pos===options.intro?.length;
+    speechDelay(speak,afterIntro?wordExampleGap:300);
+    return;
+   }
    nextRound();
   };
   u.onerror=e=>{if(!valid())return;utterance=null;session.finished=true;isPlaying=false;isPaused=false;showNowReading();updatePlaybackButtons();say(`${isJa?'日本語':'中国語'}の音声を再生できませんでした（${e.error}）。端末の読み上げ音声を確認し、もう一度再生してください。`)};
@@ -805,8 +810,10 @@ function composePublishedAudio(blob, pack, clips, rows, {bilingual, translationO
  const silentFrame=blob.slice(...pack.silence);
  const silentFrames=milliseconds=>Math.max(0,Math.round(milliseconds/1000/mp3FrameSeconds)-quietClipFrames);
  const betweenRows=silentFrames(gap*rate), betweenLanguages=silentFrames(270*rate);
+ const beforeExample=silentFrames(wordExampleGap*rate);
  const rowSilence=new Blob(Array(betweenRows).fill(silentFrame));
  const languageSilence=new Blob(Array(betweenLanguages).fill(silentFrame));
+ const exampleSilence=new Blob(Array(beforeExample).fill(silentFrame));
  function appendClip(clip,text,lang,row,round,intro=false) {
   cues.push({time:frames*mp3FrameSeconds,text,lang,row,round,intro});
   parts.push(blob.slice(clip[0],clip[1]));
@@ -820,7 +827,7 @@ function composePublishedAudio(blob, pack, clips, rows, {bilingual, translationO
    appendClip(intro[0],row.intro.zh,'zh-CN',i,1,true);
    languageGap();
    appendClip(intro[1],row.intro.ja,'ja-JP',i,1,true);
-   languageGap();
+   parts.push(exampleSilence);frames+=beforeExample;
   }
   for (let round=1;round<=repeat;round++) {
    if (!translationOnly) appendClip(zh,row.zh,'zh-CN',i,round);

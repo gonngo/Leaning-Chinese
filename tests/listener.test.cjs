@@ -105,6 +105,7 @@ function publishedAudioHarness(userAgent = 'iPhone') {
  const handlers={};
  const mediaSession={setActionHandler(action,fn){handlers[action]=fn}};
  const context = vm.createContext({TextEncoder,Blob,URL, navigator:{userAgent,mediaSession}, handlers, location:{protocol:'https:'}});
+ vm.runInContext(core,context);
  vm.runInContext(`
   const rows=[{zh:'你好',ja:'こんにちは'},{zh:'再见',ja:'さようなら'}];
   const chinese='111111111111111111111111.mp3', bilingual='222222222222222222222222.mp3';
@@ -344,11 +345,16 @@ check('Reordered saved words still use the public recording when the spoken text
  `),/^audio\/[0-9]+\.mp3$/);
  assert.equal(run('mediaPlayback.rows.length'),2);
 });
-check('Example mode reads the word and its translation once, then repeats the example pair',()=>{
+check('Example mode waits one second after the word translation and then repeats the example pair',()=>{
  const h=audioHarness(true);
  h.run(`store.settings.wordAudioMode='example';store.vocabulary=[{zh:'学习',pinyin:'xuéxí',ja:'勉強する',example:{zh:'我在学习。',ja:'勉強中です。',pinyin:'Wǒ zài xuéxí.'}}];tap(()=>playWordBank())`);
  assert.equal(h.run('readings.at(-1)[3].pinyin'),'xuéxí');
- h.run('spoken[0].onend();tick();spoken[1].onend();tick()');
+ h.run('spoken[0].onend()');
+ assert.equal(h.run('lastDelay'),300);
+ h.run('tick();spoken[1].onend()');
+ assert.equal(h.run('spoken.length'),2);
+ assert.equal(h.run('lastDelay'),1000);
+ h.run('tick()');
  assert.equal(h.run('readings.at(-1)[3].pinyin'),'Wǒ zài xuéxí.');
  assert.equal(h.run('readings.at(-1)[3].headword'),'学习');
  h.run('spoken[2].onend();tick()');
@@ -371,14 +377,17 @@ check('Random playback uses every selected word once, keeps matching example cap
   audioPacks.set(chinese,{blob:new Blob(['abcdef'])});
   Math.random=()=>0;settings.repeat=2;
   playShuffledWordBank();events.playing();
-  const cues=mediaPlayback.cues.slice(0,6).map(cue=>cue.text);
+  const firstCues=mediaPlayback.cues.slice(0,6);
+  const cues=firstCues.map(cue=>cue.text);
+  const pauseSeconds=(firstCues[2].time-firstCues[1].time-(11-quietClipFrames)*mp3FrameSeconds)/settings.rate;
   audio.currentTime=mediaPlayback.cues[2].time;updateMediaPosition();
-  JSON.stringify({source:audio.src,cues,original:words.map(w=>w.zh),order:mediaPlayback.rows.map(w=>w.headword),reading:readings.at(-1),status:messages.at(-1)})
+  JSON.stringify({source:audio.src,cues,pauseSeconds,original:words.map(w=>w.zh),order:mediaPlayback.rows.map(w=>w.headword),reading:readings.at(-1),status:messages.at(-1)})
  `));
  assert.match(data.source,/^blob:/);
  assert.deepEqual(data.original,['甲','乙','丙','除外']);
  assert.deepEqual(data.order,['乙','丙','甲']);
  assert.deepEqual(data.cues,['乙','乙意味','乙例','乙訳','乙例','乙訳']);
+ assert.ok(Math.abs(data.pauseSeconds-1)<.04);
  assert.equal(data.reading[0],'乙例');
  assert.equal(data.reading[3].pinyin,'乙拼音');
  assert.match(data.status,/ランダム再生中/);
@@ -391,7 +400,7 @@ check('Safari example shuffle uses the selected repeat and gap with one introduc
   publishedDaily={batches:[{date:'2026-12-06',vocabulary:words}]};
   const canonical=wordBankRows('examples',words);
   screenOffManifest.vocabulary={examples:bilingual,examplesSignature:audioSignature(canonical)};
-  screenOffManifest.streams={[bilingual]:{rows:[[2,1],[3,1.5]],intros:[[1,.5],[1.4,.6]],introGap:.28,gaps:{2000:2.02},shuffles:[
+  screenOffManifest.streams={[bilingual]:{rows:[[2,1],[3,1.5]],intros:[[1,.5],[1.4,.6]],introGap:1.02,gaps:{2000:2.02},shuffles:[
    {prefix:'333333333333333333333333',order:[1,0]}
   ]}};
   audio.canPlayType=()=> 'maybe';settings.wordAudioMode='example';settings.repeat=2;settings.gap=2000;
@@ -399,10 +408,11 @@ check('Safari example shuffle uses the selected repeat and gap with one introduc
   const first=readings.at(-1);
   const {offsets,cues}=mediaPlayback;
   audio.currentTime=cues[2].time;updateMediaPosition();
-  JSON.stringify({file:calls[0][0],offsets,cues:cues.slice(0,6).map(x=>x.text),first,next:readings.at(-1)})
+  JSON.stringify({file:calls[0][0],offsets,cues:cues.slice(0,6).map(x=>x.text),exampleAt:cues[2].time,first,next:readings.at(-1)})
  `));
  assert.match(result.file,/333333333333333333333333-2-2000\.m3u8$/);
- assert.ok(Math.abs(result.offsets[1]-11.72)<1e-9);
+ assert.ok(Math.abs(result.exampleAt-2.42)<1e-9);
+ assert.ok(Math.abs(result.offsets[1]-12.46)<1e-9);
  assert.deepEqual(result.cues,['再见','さようなら','再见例','さようなら例','再见例','さようなら例']);
  assert.equal(result.first[3].pinyin,'単語1');
  assert.equal(result.next[3].pinyin,'例1');

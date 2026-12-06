@@ -19,7 +19,7 @@ PACK_VERSION = 'mp3-pack-v1'
 STREAM_VERSION = 'aac-id3-v1'
 REPEATS = (1, 2, 3, 5)
 GAPS = (400, 1000, 2000, 3000)
-INTRO_GAP = 270
+EXAMPLE_START_GAP = 1000
 SHUFFLE_VARIANTS = 6
 
 
@@ -65,8 +65,8 @@ def reading(rows, bilingual=False):
     for index, row in enumerate(rows):
         intro = row.get('intro')
         if intro:
-            yield 'zh', intro['zh'].strip(), INTRO_GAP, index
-            yield 'ja', intro['ja'].strip(), INTRO_GAP, index
+            yield 'zh', intro['zh'].strip(), 270, index
+            yield 'ja', intro['ja'].strip(), EXAMPLE_START_GAP, index
         zh = row['zh'].strip()
         ja = row.get('ja', '').strip() if bilingual else ''
         if zh:
@@ -305,15 +305,14 @@ class AudioBuilder:
                 segments += [('', '', 270), ('ja', ja, 0)]
             payloads.append(segments)
         # Previous track builds populate the PCM cache before parallel encoding.
-        gap_lengths = (*GAPS, INTRO_GAP) if introductions else GAPS
         with ThreadPoolExecutor(max_workers=4) as pool:
-            payloads += [[('', '', gap)] for gap in gap_lengths]
+            payloads += [[('', '', gap)] for gap in GAPS]
             unique = {tuple(item): item for item in payloads}
             encoded = dict(zip(unique, pool.map(self.stream_segment, unique.values()), strict=True))
         clips = [encoded[tuple(item)] for item in payloads[:len(rows)]]
         intro_clips = [encoded[tuple(item)] for item in payloads[len(rows):len(rows) + len(introductions)]]
-        gaps = dict(zip(gap_lengths, (encoded[tuple(item)] for item in payloads[-len(gap_lengths):]), strict=True))
-        intro_gap = gaps.pop(INTRO_GAP, None)
+        gaps = dict(zip(GAPS, (encoded[tuple(item)] for item in payloads[-len(GAPS):]), strict=True))
+        intro_gap = gaps[EXAMPLE_START_GAP] if introductions else None
         stream_key = [STREAM_VERSION, clips, list(gaps.values())]
         if intro_gap:
             stream_key.extend((intro_clips, intro_gap))

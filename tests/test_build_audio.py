@@ -27,10 +27,10 @@ class PlaylistBuilder(AudioBuilder):
 
 
 class WordBookAudioTest(unittest.TestCase):
-    def test_progressive_example_starts_with_the_word_and_translation(self):
+    def test_progressive_example_waits_one_second_after_the_word_translation(self):
         row = {'zh': '你好。', 'ja': 'こんにちは。', 'intro': {'zh': '好', 'ja': 'よい'}}
         self.assertEqual(list(reading([row], bilingual=True)), [
-            ('zh', '好', 270, 0), ('ja', 'よい', 270, 0),
+            ('zh', '好', 270, 0), ('ja', 'よい', 1000, 0),
             ('zh', '你好。', 270, 0), ('ja', 'こんにちは。', 1000, 0),
         ])
         different_word = {**row, 'intro': {'zh': '你', 'ja': 'あなた'}}
@@ -48,9 +48,9 @@ class WordBookAudioTest(unittest.TestCase):
             shuffled = next(item for item in stream['shuffles'] if item['order'] == [1, 0])
             playlist = builder.playlist(shuffled['prefix'] + '-2-2000.m3u8')
             self.assertEqual([segment[0] for segment in playlist], [
-                ('zh', '明天', 0), ('', '', 270),
+                ('zh', '明天', 0), ('', '', 1000),
                 ('zh', '明天见。', 0), ('', '', 2000), ('zh', '明天见。', 0), ('', '', 2000),
-                ('zh', '好', 0), ('', '', 270),
+                ('zh', '好', 0), ('', '', 1000),
                 ('zh', '你好。', 0), ('', '', 2000), ('zh', '你好。', 0),
             ])
             self.assertEqual([part[2] for part in playlist[0] if part[0] == ''], [270])
@@ -58,6 +58,6 @@ class WordBookAudioTest(unittest.TestCase):
             self.assertIn(('ja', 'また明日。', 0), playlist[2])
             single = stream['items'][signature([rows[0]])]
             self.assertEqual([segment[0] for segment in builder.playlist(single[0])],
-                             [('zh', '好', 0), ('', '', 270), ('zh', '你好。', 0)])
+                             [('zh', '好', 0), ('', '', 1000), ('zh', '你好。', 0)])
             self.assertAlmostEqual(stream['intros'][0][1], 1.27)
-            self.assertAlmostEqual(stream['introGap'], .27)
+            self.assertAlmostEqual(stream['introGap'], 1.0)
