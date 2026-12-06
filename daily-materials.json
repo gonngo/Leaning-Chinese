@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "batches": [
     {
       "date": "2026-11-23",
@@ -15909,6 +15909,337 @@
           "zh": "成熟",
           "pinyin": "chéngshú",
           "ja": "成熟する、成熟した"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-07",
+      "date": "2026-12-07",
+      "title": "ChatGPT · 储热技术：如何把热量留到需要的时候？",
+      "sentences": [
+        {
+          "zh": "在现代社会，许多家庭和企业都希望减少能源消耗，但很少有人注意到储存热量的重要性。",
+          "pinyin": "Zài xiàndài shèhuì, xǔduō jiātíng hé qǐyè dōu xīwàng jiǎnshǎo néngyuán xiāohào, dàn hěn shǎo yǒu rén zhùyì dào chǔcún rèliàng de zhòngyàoxìng.",
+          "ja": "現代社会では多くの家庭や企業がエネルギー消費を減らしたいと考えているが、熱を蓄える重要性に注目する人は少ない。"
+        },
+        {
+          "zh": "与电池储存电能的方式不同，储热技术的主要目的是把热量保存起来，在需要的时候再使用。",
+          "pinyin": "Yǔ diànchí chǔcún diànnéng de fāngshì bùtóng, chǔrè jìshù de zhǔyào mùdì shì bǎ rèliàng bǎocún qǐlái, zài xūyào de shíhou zài shǐyòng.",
+          "ja": "電池が電気エネルギーを蓄える方式とは異なり、蓄熱技術の主な目的は熱を保存し、必要なときに使うことだ。"
+        },
+        {
+          "zh": "例如，一家工厂可以利用生产过程中产生的多余热量，把水加热并储存在大型容器中。",
+          "pinyin": "Lìrú, yì jiā gōngchǎng kěyǐ lìyòng shēngchǎn guòchéng zhōng chǎnshēng de duōyú rèliàng, bǎ shuǐ jiārè bìng chǔcún zài dàxíng róngqì zhōng.",
+          "ja": "例えば、工場では生産工程で発生する余分な熱を利用して水を加熱し、大型容器に蓄えることができる。"
+        },
+        {
+          "zh": "当其他设备需要热水时，就可以利用之前储存的热量，从而减少额外的能源消耗。",
+          "pinyin": "Dāng qítā shèbèi xūyào rèshuǐ shí, jiù kěyǐ lìyòng zhīqián chǔcún de rèliàng, cóng'ér jiǎnshǎo éwài de néngyuán xiāohào.",
+          "ja": "ほかの設備が温水を必要とするとき、以前に蓄えた熱を利用することで追加のエネルギー消費を減らせる。"
+        },
+        {
+          "zh": "除了水以外，有些特殊材料在从固体变成液体的过程中，也能够吸收大量热量。",
+          "pinyin": "Chúle shuǐ yǐwài, yǒuxiē tèshū cáiliào zài cóng gùtǐ biàn chéng yètǐ de guòchéng zhōng, yě nénggòu xīshōu dàliàng rèliàng.",
+          "ja": "水以外にも、固体から液体に変化する過程で大量の熱を吸収できる特殊な材料がある。"
+        },
+        {
+          "zh": "当这些材料重新变成固体时，它们就会释放之前吸收的热量。",
+          "pinyin": "Dāng zhèxiē cáiliào chóngxīn biàn chéng gùtǐ shí, tāmen jiù huì shìfàng zhīqián xīshōu de rèliàng.",
+          "ja": "これらの材料が再び固体になると、以前に吸収した熱を放出する。"
+        },
+        {
+          "zh": "这种方法的优势在于，可以在一定的温度范围内储存较多的热量。",
+          "pinyin": "Zhè zhǒng fāngfǎ de yōushì zàiyú, kěyǐ zài yídìng de wēndù fànwéi nèi chǔcún jiào duō de rèliàng.",
+          "ja": "この方法の利点は、一定の温度範囲内で比較的多くの熱を蓄えられることだ。"
+        },
+        {
+          "zh": "不过，储热设备并不能创造新的能源，而且在储存过程中难免会发生热量损失。",
+          "pinyin": "Búguò, chǔrè shèbèi bìng bù néng chuàngzào xīn de néngyuán, érqiě zài chǔcún guòchéng zhōng nánmiǎn huì fāshēng rèliàng sǔnshī.",
+          "ja": "ただし、蓄熱設備は新しいエネルギーを生み出せるわけではなく、貯蔵中の熱損失も避けられない。"
+        },
+        {
+          "zh": "因此，工程师需要根据实际需求，合理选择材料、储存容量和保温方式。",
+          "pinyin": "Yīncǐ, gōngchéngshī xūyào gēnjù shíjì xūqiú, hélǐ xuǎnzé cáiliào, chǔcún róngliàng hé bǎowēn fāngshì.",
+          "ja": "そのため技術者は実際の需要に応じて、材料、貯蔵容量、断熱方式を合理的に選ぶ必要がある。"
+        },
+        {
+          "zh": "在电力价格随时间变化的地区，企业还可以在电价较低的时候利用电力加热。",
+          "pinyin": "Zài diànlì jiàgé suí shíjiān biànhuà de dìqū, qǐyè hái kěyǐ zài diànjià jiào dī de shíhou lìyòng diànlì jiārè.",
+          "ja": "電力価格が時間によって変動する地域では、企業は電気料金が比較的安い時間帯に電力で加熱することもできる。"
+        },
+        {
+          "zh": "这样做不一定能够减少能源消耗，却有可能降低运行费用，并减轻高峰时段的供电压力。",
+          "pinyin": "Zhèyàng zuò bù yídìng nénggòu jiǎnshǎo néngyuán xiāohào, què yǒu kěnéng jiàngdī yùnxíng fèiyòng, bìng jiǎnqīng gāofēng shíduàn de gōngdiàn yālì.",
+          "ja": "こうすることで必ずしもエネルギー消費を減らせるわけではないが、運転費用を下げ、ピーク時間帯の電力供給の負担を軽減できる可能性がある。"
+        },
+        {
+          "zh": "在决定是否引进这项技术之前，企业必须综合考虑投资成本、设备寿命以及长期的经济效益。",
+          "pinyin": "Zài juédìng shìfǒu yǐnjìn zhè xiàng jìshù zhīqián, qǐyè bìxū zōnghé kǎolǜ tóuzī chéngběn, shèbèi shòumìng yǐjí chángqī de jīngjì xiàoyì.",
+          "ja": "この技術を導入するか決める前に、企業は投資コスト、設備寿命、長期的な経済効果を総合的に考慮しなければならない。"
+        },
+        {
+          "zh": "如果热量的供应和需求在时间上存在明显差异，储热技术就可能发挥重要作用。",
+          "pinyin": "Rúguǒ rèliàng de gōngyìng hé xūqiú zài shíjiān shàng cúnzài míngxiǎn chāyì, chǔrè jìshù jiù kěnéng fāhuī zhòngyào zuòyòng.",
+          "ja": "熱の供給と需要に時間的な明らかなずれがある場合、蓄熱技術は重要な役割を果たす可能性がある。"
+        },
+        {
+          "zh": "提高能源利用效率，不仅需要开发新的能源，还需要改变我们使用能源的方式。",
+          "pinyin": "Tígāo néngyuán lìyòng xiàolǜ, bùjǐn xūyào kāifā xīn de néngyuán, hái xūyào gǎibiàn wǒmen shǐyòng néngyuán de fāngshì.",
+          "ja": "エネルギー利用効率を高めるには、新しいエネルギーを開発するだけでなく、エネルギーの使い方も変える必要がある。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "热量",
+          "pinyin": "rèliàng",
+          "ja": "熱量",
+          "example": {
+            "zh": "在现代社会，许多家庭和企业都希望减少能源消耗，但很少有人注意到储存热量的重要性。",
+            "pinyin": "Zài xiàndài shèhuì, xǔduō jiātíng hé qǐyè dōu xīwàng jiǎnshǎo néngyuán xiāohào, dàn hěn shǎo yǒu rén zhùyì dào chǔcún rèliàng de zhòngyàoxìng.",
+            "ja": "現代社会では多くの家庭や企業がエネルギー消費を減らしたいと考えているが、熱を蓄える重要性に注目する人は少ない。"
+          }
+        },
+        {
+          "zh": "电池",
+          "pinyin": "diànchí",
+          "ja": "電池",
+          "example": {
+            "zh": "与电池储存电能的方式不同，储热技术的主要目的是把热量保存起来，在需要的时候再使用。",
+            "pinyin": "Yǔ diànchí chǔcún diànnéng de fāngshì bùtóng, chǔrè jìshù de zhǔyào mùdì shì bǎ rèliàng bǎocún qǐlái, zài xūyào de shíhou zài shǐyòng.",
+            "ja": "電池が電気エネルギーを蓄える方式とは異なり、蓄熱技術の主な目的は熱を保存し、必要なときに使うことだ。"
+          }
+        },
+        {
+          "zh": "电能",
+          "pinyin": "diànnéng",
+          "ja": "電気エネルギー",
+          "example": {
+            "zh": "与电池储存电能的方式不同，储热技术的主要目的是把热量保存起来，在需要的时候再使用。",
+            "pinyin": "Yǔ diànchí chǔcún diànnéng de fāngshì bùtóng, chǔrè jìshù de zhǔyào mùdì shì bǎ rèliàng bǎocún qǐlái, zài xūyào de shíhou zài shǐyòng.",
+            "ja": "電池が電気エネルギーを蓄える方式とは異なり、蓄熱技術の主な目的は熱を保存し、必要なときに使うことだ。"
+          }
+        },
+        {
+          "zh": "加热",
+          "pinyin": "jiārè",
+          "ja": "加熱する",
+          "example": {
+            "zh": "例如，一家工厂可以利用生产过程中产生的多余热量，把水加热并储存在大型容器中。",
+            "pinyin": "Lìrú, yì jiā gōngchǎng kěyǐ lìyòng shēngchǎn guòchéng zhōng chǎnshēng de duōyú rèliàng, bǎ shuǐ jiārè bìng chǔcún zài dàxíng róngqì zhōng.",
+            "ja": "例えば、工場では生産工程で発生する余分な熱を利用して水を加熱し、大型容器に蓄えることができる。"
+          }
+        },
+        {
+          "zh": "容器",
+          "pinyin": "róngqì",
+          "ja": "容器",
+          "example": {
+            "zh": "例如，一家工厂可以利用生产过程中产生的多余热量，把水加热并储存在大型容器中。",
+            "pinyin": "Lìrú, yì jiā gōngchǎng kěyǐ lìyòng shēngchǎn guòchéng zhōng chǎnshēng de duōyú rèliàng, bǎ shuǐ jiārè bìng chǔcún zài dàxíng róngqì zhōng.",
+            "ja": "例えば、工場では生産工程で発生する余分な熱を利用して水を加熱し、大型容器に蓄えることができる。"
+          }
+        },
+        {
+          "zh": "特殊",
+          "pinyin": "tèshū",
+          "ja": "特殊な",
+          "example": {
+            "zh": "除了水以外，有些特殊材料在从固体变成液体的过程中，也能够吸收大量热量。",
+            "pinyin": "Chúle shuǐ yǐwài, yǒuxiē tèshū cáiliào zài cóng gùtǐ biàn chéng yètǐ de guòchéng zhōng, yě nénggòu xīshōu dàliàng rèliàng.",
+            "ja": "水以外にも、固体から液体に変化する過程で大量の熱を吸収できる特殊な材料がある。"
+          }
+        },
+        {
+          "zh": "固体",
+          "pinyin": "gùtǐ",
+          "ja": "固体",
+          "example": {
+            "zh": "除了水以外，有些特殊材料在从固体变成液体的过程中，也能够吸收大量热量。",
+            "pinyin": "Chúle shuǐ yǐwài, yǒuxiē tèshū cáiliào zài cóng gùtǐ biàn chéng yètǐ de guòchéng zhōng, yě nénggòu xīshōu dàliàng rèliàng.",
+            "ja": "水以外にも、固体から液体に変化する過程で大量の熱を吸収できる特殊な材料がある。"
+          }
+        },
+        {
+          "zh": "液体",
+          "pinyin": "yètǐ",
+          "ja": "液体",
+          "example": {
+            "zh": "除了水以外，有些特殊材料在从固体变成液体的过程中，也能够吸收大量热量。",
+            "pinyin": "Chúle shuǐ yǐwài, yǒuxiē tèshū cáiliào zài cóng gùtǐ biàn chéng yètǐ de guòchéng zhōng, yě nénggòu xīshōu dàliàng rèliàng.",
+            "ja": "水以外にも、固体から液体に変化する過程で大量の熱を吸収できる特殊な材料がある。"
+          }
+        },
+        {
+          "zh": "难免",
+          "pinyin": "nánmiǎn",
+          "ja": "避けられない",
+          "example": {
+            "zh": "不过，储热设备并不能创造新的能源，而且在储存过程中难免会发生热量损失。",
+            "pinyin": "Búguò, chǔrè shèbèi bìng bù néng chuàngzào xīn de néngyuán, érqiě zài chǔcún guòchéng zhōng nánmiǎn huì fāshēng rèliàng sǔnshī.",
+            "ja": "ただし、蓄熱設備は新しいエネルギーを生み出せるわけではなく、貯蔵中の熱損失も避けられない。"
+          }
+        },
+        {
+          "zh": "保温",
+          "pinyin": "bǎowēn",
+          "ja": "保温、断熱",
+          "example": {
+            "zh": "因此，工程师需要根据实际需求，合理选择材料、储存容量和保温方式。",
+            "pinyin": "Yīncǐ, gōngchéngshī xūyào gēnjù shíjì xūqiú, hélǐ xuǎnzé cáiliào, chǔcún róngliàng hé bǎowēn fāngshì.",
+            "ja": "そのため技術者は実際の需要に応じて、材料、貯蔵容量、断熱方式を合理的に選ぶ必要がある。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "消耗",
+          "pinyin": "xiāohào",
+          "ja": "消費する"
+        },
+        {
+          "zh": "储存",
+          "pinyin": "chǔcún",
+          "ja": "貯蔵する"
+        },
+        {
+          "zh": "热量",
+          "pinyin": "rèliàng",
+          "ja": "熱量"
+        },
+        {
+          "zh": "电池",
+          "pinyin": "diànchí",
+          "ja": "電池"
+        },
+        {
+          "zh": "电能",
+          "pinyin": "diànnéng",
+          "ja": "電気エネルギー"
+        },
+        {
+          "zh": "储热",
+          "pinyin": "chǔrè",
+          "ja": "蓄熱"
+        },
+        {
+          "zh": "多余",
+          "pinyin": "duōyú",
+          "ja": "余分な"
+        },
+        {
+          "zh": "加热",
+          "pinyin": "jiārè",
+          "ja": "加熱する"
+        },
+        {
+          "zh": "容器",
+          "pinyin": "róngqì",
+          "ja": "容器"
+        },
+        {
+          "zh": "从而",
+          "pinyin": "cóng'ér",
+          "ja": "それによって"
+        },
+        {
+          "zh": "额外",
+          "pinyin": "éwài",
+          "ja": "追加の"
+        },
+        {
+          "zh": "特殊",
+          "pinyin": "tèshū",
+          "ja": "特殊な"
+        },
+        {
+          "zh": "固体",
+          "pinyin": "gùtǐ",
+          "ja": "固体"
+        },
+        {
+          "zh": "液体",
+          "pinyin": "yètǐ",
+          "ja": "液体"
+        },
+        {
+          "zh": "吸收",
+          "pinyin": "xīshōu",
+          "ja": "吸収する"
+        },
+        {
+          "zh": "释放",
+          "pinyin": "shìfàng",
+          "ja": "放出する"
+        },
+        {
+          "zh": "优势",
+          "pinyin": "yōushì",
+          "ja": "優位性、利点"
+        },
+        {
+          "zh": "范围",
+          "pinyin": "fànwéi",
+          "ja": "範囲"
+        },
+        {
+          "zh": "难免",
+          "pinyin": "nánmiǎn",
+          "ja": "避けられない"
+        },
+        {
+          "zh": "损失",
+          "pinyin": "sǔnshī",
+          "ja": "損失"
+        },
+        {
+          "zh": "容量",
+          "pinyin": "róngliàng",
+          "ja": "容量"
+        },
+        {
+          "zh": "保温",
+          "pinyin": "bǎowēn",
+          "ja": "保温、断熱"
+        },
+        {
+          "zh": "运行",
+          "pinyin": "yùnxíng",
+          "ja": "運転する"
+        },
+        {
+          "zh": "高峰",
+          "pinyin": "gāofēng",
+          "ja": "ピーク"
+        },
+        {
+          "zh": "时段",
+          "pinyin": "shíduàn",
+          "ja": "時間帯"
+        },
+        {
+          "zh": "引进",
+          "pinyin": "yǐnjìn",
+          "ja": "導入する"
+        },
+        {
+          "zh": "综合",
+          "pinyin": "zōnghé",
+          "ja": "総合する"
+        },
+        {
+          "zh": "寿命",
+          "pinyin": "shòumìng",
+          "ja": "寿命"
+        },
+        {
+          "zh": "效益",
+          "pinyin": "xiàoyì",
+          "ja": "効果、利益"
+        },
+        {
+          "zh": "差异",
+          "pinyin": "chāyì",
+          "ja": "差異"
         }
       ]
     }
