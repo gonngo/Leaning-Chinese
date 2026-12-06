@@ -150,6 +150,9 @@ def merge_materials(existing, incoming):
     ids = {batch_id(b) for b in result['batches']}
     by_id = {batch_id(b): b for b in result['batches']}
     words = {word_key(w['zh']) for b in result['batches'] for w in b['vocabulary']}
+    source_sentences = [(word_key(s['zh']), s)
+                        for batch in [*incoming, *existing['batches']]
+                        for s in batch['sentences']]
     stats = {'addedLessons': 0, 'addedSentences': 0, 'addedWords': 0, 'updatedLessons': 0}
     for original in sorted(incoming, key=lambda b: b['date']):
         known = batch_id(original) in ids
@@ -166,6 +169,8 @@ def merge_materials(existing, incoming):
             key = word_key(word['zh'])
             if key in words:
                 continue
+            if word['example'] is None:
+                word['example'] = next((sentence.copy() for text, sentence in source_sentences if key in text), None)
             if word['example'] is None:
                 raise ValueError('New word has no source example: ' + word['zh'])
             words.add(key)
@@ -206,7 +211,10 @@ def main():
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
             summary.write(f"## HSK5 shared lesson import\n\nSource latest: {stats['sourceLatestDate']}\n\n"
                           f"Added {stats['addedLessons']} lessons, {stats['addedSentences']} sentences, "
-                          f"{stats['addedWords']} new words.\n\nUpdated source vocabulary lists for {stats['updatedLessons']} existing lessons.\n\nOnly material visible in the shared chat is available.\n")
+                          f"{stats['addedWords']} new words.\n\nUpdated source vocabulary lists for {stats['updatedLessons']} existing lessons.\n\n"
+                          f"Latest material in the app data: {stats['latestDate']}.\n\n")
+            if stats['sourceLatestDate'] < stats['latestDate']:
+                summary.write("The shared ChatGPT snapshot is older than the app data. Update the shared link in ChatGPT before relying on it for newer lessons.\n")
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
             output.write(f"changed={'true' if changed else 'false'}\n")

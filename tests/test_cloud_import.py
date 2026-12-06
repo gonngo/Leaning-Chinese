@@ -120,6 +120,14 @@ class CloudImportTests(unittest.TestCase):
             module.merge_materials(original, [incoming])
         self.assertEqual(original, before)
 
+    def test_missing_example_uses_a_sentence_from_another_lesson(self):
+        incoming = batch('2026-11-23', '提高')
+        incoming['sentences'] = [{'zh': '今天学习。', 'pinyin': 'Jīntiān xuéxí.', 'ja': '今日は勉強する。'}]
+        incoming['vocabulary'][0]['example'] = None
+        result, stats = module.merge_materials(document(), [incoming])
+        self.assertEqual(stats['addedWords'], 1)
+        self.assertEqual(result['batches'][1]['vocabulary'][0]['example'], SENTENCE)
+
     def test_incomplete_source_rejected(self):
         with self.assertRaises(ValueError):
             module.parse_sources([source('2026年11月23日').replace('1 / 1', '1 / 20')])

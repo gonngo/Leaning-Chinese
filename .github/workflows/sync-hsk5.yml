@@ -25,8 +25,9 @@ concurrency:
 jobs:
   check-source:
     name: Check public ChatGPT source
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -34,17 +35,22 @@ jobs:
       - uses: actions/setup-node@v7.1.0
         with:
           node-version: '22'
-      - name: Verify import and listener behavior
-        run: |
-          python3 -m unittest discover -s tests -p test_cloud_import.py
-          node tests/listener.test.cjs
       - name: Install browser dependency
         run: npm install --ignore-scripts --no-package-lock
       - name: Install Chromium
         # Use the runner's existing system libraries; the source step verifies launch.
         run: npx playwright install chromium
       - name: Read shared lessons without a PC session
-        run: node scripts/cloud-source.mjs
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/cloud-source.mjs; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep 10
+            fi
+          done
+          exit 1
       - name: Keep source check result
         if: always()
         uses: actions/upload-artifact@v7.0.2
@@ -56,6 +62,7 @@ jobs:
   publish:
     name: Import new material and publish
     needs: check-source
+    if: ${{ !cancelled() && (github.event_name == 'push' || needs.check-source.result == 'success') }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
@@ -73,23 +80,42 @@ jobs:
         with:
           node-version: '22'
       - uses: actions/download-artifact@v8.0.2
+        if: github.event_name != 'push'
         with:
           name: hsk5-source-check
           path: _cloud-import
       - name: Validate and merge only unseen lessons and words
+        if: github.event_name != 'push'
         id: merge
         run: python3 scripts/import_materials.py --source _cloud-import/source-lessons.json
-      - name: Verify merged materials work in the listener
-        run: node tests/listener.test.cjs
+      - name: Verify materials and listener behavior
+        run: |
+          python3 -m unittest discover -s tests -p test_cloud_import.py
+          node tests/listener.test.cjs
+      - name: Check whether GitHub Pages needs an update
+        id: release
+        env:
+          EVENT: ${{ github.event_name }}
+          IMPORT_CHANGED: ${{ steps.merge.outputs.changed }}
+        run: |
+          if [ "$EVENT" = 'schedule' ] && [ "$IMPORT_CHANGED" != 'true' ] &&
+            curl --fail --silent --show-error --max-time 20 \
+              --output "$RUNNER_TEMP/hsk5-published.json" \
+              "https://gonngo.github.io/Leaning-Chinese/daily-materials.json?run=$GITHUB_RUN_ID" &&
+            cmp -s daily-materials.json "$RUNNER_TEMP/hsk5-published.json"; then
+            echo 'needed=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'needed=true' >> "$GITHUB_OUTPUT"
+          fi
       - name: Restore synthesized audio
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         uses: actions/cache@v4
         with:
           path: .hsk5-audio-cache
           key: hsk5-audio-v1-${{ runner.os }}-${{ hashFiles('scripts/build_audio.py', 'daily-materials.json') }}
           restore-keys: hsk5-audio-v1-${{ runner.os }}-
       - name: Build continuous audio for iPhone playback
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         run: |
           python3 -m venv "$RUNNER_TEMP/hsk5-tts"
           source "$RUNNER_TEMP/hsk5-tts/bin/activate"
@@ -107,22 +133,22 @@ jobs:
           git commit -m 'Import new HSK5 shared lessons'
           git push origin HEAD:main
       - name: Prepare public files
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         run: |
           cp daily-materials.json .nojekyll _site/
       - name: Configure Pages
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         uses: actions/configure-pages@v5
       - name: Upload public site
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - name: Allow Pages to index the audio artifact
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         run: sleep 15
       - name: Deploy to GitHub Pages
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         id: deployment
         continue-on-error: true
         uses: actions/deploy-pages@v4
@@ -131,5 +157,5 @@ jobs:
         id: deployment_retry
         uses: actions/deploy-pages@v4
       - name: Verify published materials
-        if: steps.merge.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.release.outputs.needed == 'true'
         run: python3 scripts/verify_deployment.py
