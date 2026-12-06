@@ -635,10 +635,14 @@ let screenOffManifest = JSON.parse($('initialAudioData').textContent);
 let screenOffLoading = false;
 let screenOffKey = '';
 let mediaPlayback = null;
+let pendingPackPlayback = null;
+let retryShuffleSpeech = null;
 const audioPacks = new Map();
 const failedWordAudio = new Set();
 const mp3FrameSeconds = 576 / 22050;
 const quietClipFrames = 8;
+// A short silent WAV lets Safari start this audio element in the user's tap.
+const audioPrimer = 'data:audio/wav;base64,UklGRkQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
 
 function audioSignature(rows) {
  const source = JSON.stringify(rows.map(row => [row.zh, row.ja ?? '']));
@@ -729,16 +733,19 @@ function startPublishedNetworkAudio(mode,choice,rows,tracks,index=0,fallbackSpee
 
 function stopScreenOffAudio() {
  const blobUrl = mediaPlayback?.blobUrl;
+ const discardSource = blobUrl || pendingPackPlayback?.priming;
  mediaPlayback = null;
+ pendingPackPlayback = null;
+ retryShuffleSpeech = null;
  screenOffAudio.hidden = true;
  if(systemMediaSession)systemMediaSession.playbackState='none';
  if(!screenOffAudio.paused)screenOffAudio.pause();
  if (!screenOffAudio.hasAttribute('src')) return;
  if (screenOffAudio.currentTime !== 0) screenOffAudio.currentTime = 0;
- if (blobUrl) {
+ if (discardSource) {
   screenOffAudio.removeAttribute('src');
   screenOffAudio.load();
-  URL.revokeObjectURL(blobUrl);
+  if (blobUrl) URL.revokeObjectURL(blobUrl);
  }
 }
 
@@ -826,7 +833,12 @@ function playFromPack(mode, choice, rows, index=0, translationOnly=false, biling
  const settings={repeat:translationOnly?1:store.settings.repeat,gap:store.settings.gap,rate:store.settings.rate,bilingual,translationOnly};
  const start=blob=>{
   if (token!==generation) return;
-  if (!blob) {say('音声を取得できませんでした。通信を確認して、もう一度再生してください。');return;}
+  if (!blob) {
+   if (fallbackSpeech) fallbackSpeech();
+   else stop('音声を取得できませんでした。通信を確認して、もう一度再生してください。');
+   return;
+  }
+  pendingPackPlayback=null;
   const audio=composePublishedAudio(blob,pack,clips,rows,settings);
   const blobUrl=URL.createObjectURL(audio.blob);
   const session={mode,choice,index,rows,offsets:audio.offsets,cues:audio.cues,repeat:settings.repeat,blobUrl,fallbackSpeech};
@@ -840,10 +852,10 @@ function playFromPack(mode, choice, rows, index=0, translationOnly=false, biling
  };
  if (entry.blob) start(entry.blob);
  else {
-  if(prefersBackgroundAudio&&(choice==='words'||choice==='examples')) {
-   // Give the same audio element the tap before its selected recording is ready.
-   screenOffAudio.removeAttribute('src');
-   screenOffAudio.load();
+  const priming=prefersBackgroundAudio&&(choice==='words'||choice==='examples');
+  pendingPackPlayback={mode,priming};
+  if(priming) {
+   screenOffAudio.src=audioPrimer;
    configureAudioSession(true);
    screenOffAudio.play().catch(()=>{});
   }
@@ -915,12 +927,31 @@ function shuffleWords(words) {
 }
 
 function playShuffledWordBank() {
+ if (pendingPackPlayback?.mode==='bank-shuffle') return;
+ if (mediaPlayback?.mode==='bank-shuffle'&&screenOffAudio.paused) {playPreparedAudio(mediaPlayback);return;}
+ if (isPaused&&playback?.shuffled) {resumeSpeech();return;}
+ if (retryShuffleSpeech) {
+  const retry=retryShuffleSpeech;
+  retryShuffleSpeech=null;
+  retry();
+  return;
+ }
  const words=shuffleWords(filteredWords());
- const choice=store.settings.wordAudioMode==='example'?'examples':'words';
+ const mode=store.settings.wordAudioMode;
+ const choice=mode==='example'?'examples':'words';
  const rows=wordBankRows(choice,words);
+ const speak=()=>playWordBank(words,mode,prefersBackgroundAudio,true);
+ const fallback=()=>{
+  if (supported&&prefersBackgroundAudio&&!navigator.userActivation?.isActive) {
+   stop('録音を再生できませんでした。「ランダム再生」を押すと端末の音声で聴けます。');
+   retryShuffleSpeech=speak;
+   return;
+  }
+  speak();
+ };
  const canUsePack=canPlayRecordedAudio&&(prefersBackgroundAudio||!store.settings.voice&&!store.settings.jaVoice);
- if(canUsePack&&playFromPack('bank-shuffle',choice,rows,0,false,true,true))return;
- playWordBank(words,undefined,prefersBackgroundAudio,true);
+ if(canUsePack&&playFromPack('bank-shuffle',choice,rows,0,false,true,true,fallback))return;
+ speak();
 }
 
 function publishedWordBankRows(choice) {
@@ -999,7 +1030,11 @@ function playPreparedAudio(session) {
  configureAudioSession(prefersBackgroundAudio&&navigator.userActivation?.isActive);
  screenOffAudio.play().catch(error => {
   if (mediaPlayback !== session) return;
-  if(error.name==='NotAllowedError') {say('音声の準備ができました。「再生」をもう一度押してください。');updatePlaybackButtons();return;}
+  if(error.name==='NotAllowedError') {
+   say(session.mode==='bank-shuffle'?'音声の準備ができました。「ランダム再生」をもう一度押してください。':'音声の準備ができました。「再生」をもう一度押してください。');
+   updatePlaybackButtons();
+   return;
+  }
   if(recoverMedia(session))return;
   stop('音声を再生できませんでした。通信を確認して「連続再生」を押してください。');
  });
@@ -1101,7 +1136,7 @@ if(systemMediaSession?.setActionHandler){
  }
 }
 screenOffAudio.addEventListener('play', () => {
- if(!screenOffAudio.hasAttribute('src'))return;
+ if(pendingPackPlayback||!screenOffAudio.hasAttribute('src'))return;
  if (!mediaPlayback) stop(undefined, true);
  if (systemMediaSession && typeof MediaMetadata === 'function') {
   systemMediaSession.metadata = new MediaMetadata({
@@ -1115,13 +1150,13 @@ screenOffAudio.addEventListener('play', () => {
  }
 });
 screenOffAudio.addEventListener('playing', () => {
- if(!screenOffAudio.hasAttribute('src')||screenOffAudio.paused)return;
+ if(pendingPackPlayback||!screenOffAudio.hasAttribute('src')||screenOffAudio.paused)return;
  if(systemMediaSession)systemMediaSession.playbackState='playing';
  if(!mediaPlayback)return;
  say(mediaPlayback.mode==='bank-shuffle'?'ランダム再生中 · 画面オフ用音声':'再生中 · 画面オフ用音声');
 });
 screenOffAudio.addEventListener('pause', () => {
- if (!screenOffAudio.hasAttribute('src') || !screenOffAudio.paused || screenOffAudio.ended) return;
+ if (pendingPackPlayback || !screenOffAudio.hasAttribute('src') || !screenOffAudio.paused || screenOffAudio.ended) return;
  if(systemMediaSession&&(mediaPlayback||!screenOffAudio.hidden))systemMediaSession.playbackState='paused';
  if(!mediaPlayback)return;
  updatePlaybackButtons();
@@ -1133,7 +1168,7 @@ screenOffAudio.addEventListener('ended', () => {
  stop('再生が終わりました。');
 });
 screenOffAudio.addEventListener('error', () => {
- if(!screenOffAudio.error||recoverMedia(mediaPlayback))return;
+ if(pendingPackPlayback||!screenOffAudio.error||recoverMedia(mediaPlayback))return;
  if (mediaPlayback) stop('音声を読み込めませんでした。通信を確認してください。');
  if (screenOffAudio.hasAttribute('src')) screenOffStatus.textContent = '音声を読み込めませんでした。通信を確認してページを再読み込みしてください。';
 });
@@ -1228,7 +1263,7 @@ $('lessonVocabularyPlayAll').onclick=()=>playPublishedTrack('important',playLess
 $('stop').onclick=()=>stop('停止しました。');$('prev').onclick=()=>stepSentence(-1);$('next').onclick=()=>stepSentence(1);
 for(const id of ['pause','lessonVocabularyPause','wordAudioPause'])$(id).onclick=togglePlaybackPause;
 for(const id of ['lessonVocabularyStop','wordAudioStop'])$(id).onclick=()=>stop('停止しました。');
-$('wordAudioMode').onchange=()=>{store.settings.wordAudioMode=$('wordAudioMode').value==='example'?'example':'word';persist();renderWords();prewarmAudioPack();if(mediaPlayback)say('読み上げる内容は次回の連続再生から変わります。');else if(!isPlaying)say('読み上げる内容を切り替えました。')};
+$('wordAudioMode').onchange=()=>{retryShuffleSpeech=null;store.settings.wordAudioMode=$('wordAudioMode').value==='example'?'example':'word';persist();renderWords();prewarmAudioPack();if(mediaPlayback)say('読み上げる内容は次回の連続再生から変わります。');else if(!isPlaying)say('読み上げる内容を切り替えました。')};
 function addEditRow(s={zh:'',pinyin:'',ja:''}){
  const row=el('div','editrow'),head=el('div','row-head'),remove=el('button','danger','この文を削除');remove.type='button';remove.onclick=()=>row.remove();head.append(el('span','','練習する文'),remove);row.append(head);
  for(const [key,name] of [['zh','中国語（必須）'],['pinyin','ピンイン'],['ja','和訳']]){const l=el('label','',name),t=el('textarea');t.dataset.field=key;t.value=s[key]||'';t.maxLength=key==='zh'?5000:10000;l.append(t);row.append(l)}$('editRows').append(row);

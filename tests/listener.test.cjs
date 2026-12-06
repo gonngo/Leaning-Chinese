@@ -91,6 +91,7 @@ function publishedAudioHarness(userAgent = 'iPhone') {
   const rows=[{zh:'你好',ja:'こんにちは'},{zh:'再见',ja:'さようなら'}];
   const chinese='111111111111111111111111.mp3', bilingual='222222222222222222222222.mp3';
   const settings={rate:.8,readJapanese:false,wordAudioMode:'word',repeat:1,gap:1000},store={settings};
+  const supported=true;
   const events={},messages=[],calls=[];
   const audio={paused:true,hidden:true,currentTime:0,src:'',addEventListener(name,fn){events[name]=fn},hasAttribute(){return Boolean(this.src)},getAttribute(){return this.src},removeAttribute(){this.src=''},load(){this.paused=true},play(){this.paused=false;calls.push([this.src,this.currentTime]);events.play();return Promise.resolve()},pause(){this.paused=true;events.pause?.()}};
   const track={querySelector:()=>null};
@@ -100,7 +101,7 @@ function publishedAudioHarness(userAgent = 'iPhone') {
   let generation=0;
   let selected='test',activeTab='listen',publishedDaily;
   function lesson(){return {id:'test',sentences:rows}}
-  function stop(message,keepMedia){generation++;if(!keepMedia)stopScreenOffAudio()}
+  function stop(message,keepMedia){generation++;if(!keepMedia)stopScreenOffAudio();if(message)say(message)}
   function say(message){messages.push(message)}
   function updatePlaybackButtons(){}
   function showNowReading(...args){readings.push(args)}
@@ -203,19 +204,79 @@ check('Standard word-bank playback uses seekable AAC with an MP3 alternative',()
  assert.equal(run('fellBack'),false);
  assert.equal(run('mediaPlayback.mode'),'bank');
 });
-check('A cold word-bank pack reserves the audio tap and starts one media track without device speech',()=>{
+check('A cold word-bank pack starts valid media during the Safari tap, then starts the recording',()=>{
  const run=publishedAudioHarness();
- assert.equal(run(`
+ assert.match(run(`
   function filteredWords(){return [rows[1]]}
   let finishPack;
   screenOffManifest.packs={vocabulary:{words:{file:chinese,silence:[0,1],tracks:{words:{[audioSignature(filteredWords())]:[[1,3,10],[3,6,11]]}}}}};
   audioPacks.set(chinese,{blob:null,ready:{then(fn){finishPack=fn}}});
   playPublishedTrack('bank',()=>{throw Error('device speech cannot continue while locked')});
   calls[0][0]
- `),'');
+ `),/^data:audio\/wav;base64,UklGR/);
  assert.match(run(`finishPack(new Blob(['abcdef']));calls[1][0]`),/^blob:/);
  assert.equal(run('mediaPlayback.rows[0].zh'),'再见');
  assert.equal(run('audio.hidden'),false);
+});
+check('Cold shuffle uses a playable source to unlock Safari and resumes the same shuffled recording',()=>{
+ const run=publishedAudioHarness();
+ const result=JSON.parse(run(`
+  function filteredWords(){return rows}
+  const clips=Object.fromEntries(rows.map(row=>[audioSignature([row]),[[1,3,10],[3,6,11]]]));
+  screenOffManifest.packs={vocabulary:{words:{file:chinese,silence:[0,1],tracks:{words:clips}}}};
+  let finishPack;
+  audioPacks.set(chinese,{blob:null,ready:{then(fn){finishPack=fn}}});
+  let tapped=true,unlocked=false;
+  const play=audio.play.bind(audio);
+  audio.play=function(){
+   if(!this.src)return Promise.reject(Error('missing media source'));
+   if(tapped)unlocked=true;
+   if(!unlocked)return Promise.reject(Object.assign(Error('tap required'),{name:'NotAllowedError'}));
+   return play();
+  };
+  Math.random=()=>0;playShuffledWordBank();tapped=false;
+  const primer=calls[0]?.[0];
+  finishPack(new Blob(['abcdef']));
+  const source=calls[1]?.[0],first=mediaPlayback?.rows[0]?.headword;
+  audio.currentTime=.4;togglePlaybackPause();
+  tapped=true;Math.random=()=>.99;playShuffledWordBank();
+  JSON.stringify({primer,source,first,resumed:calls.at(-1)});
+ `));
+ assert.match(result.primer??'',/^data:audio\/wav;base64,UklGR/);
+ assert.match(result.source??'',/^blob:/);
+ assert.equal(result.first,'再见');
+ assert.deepEqual(result.resumed,[result.source,.4]);
+});
+check('Stopping a pending shuffle discards its primer and ignores a late pack',()=>{
+ const run=publishedAudioHarness();
+ assert.equal(run(`
+  function filteredWords(){return rows}
+  const clips=Object.fromEntries(rows.map(row=>[audioSignature([row]),[[1,3,10],[3,6,11]]]));
+  screenOffManifest.packs={vocabulary:{words:{file:chinese,silence:[0,1],tracks:{words:clips}}}};
+  let finishPack;
+  audioPacks.set(chinese,{blob:null,ready:{then(fn){finishPack=fn}}});
+  playShuffledWordBank();stop();finishPack(new Blob(['abcdef']));
+  !audio.src&&!mediaPlayback&&calls.length===1
+ `),true);
+});
+check('If a shuffled pack fails on Safari, the next tap reads the same queue with device speech',()=>{
+ const run=publishedAudioHarness();
+ const result=JSON.parse(run(`
+  function filteredWords(){return rows}
+  let spoken;
+  function playWordBank(words,mode,foreground,random){spoken={words:words.map(word=>word.zh),mode,foreground,random}}
+  const clips=Object.fromEntries(rows.map(row=>[audioSignature([row]),[[1,3,10],[3,6,11]]]));
+  screenOffManifest.packs={vocabulary:{words:{file:chinese,silence:[0,1],tracks:{words:clips}}}};
+  let finishPack;
+  audioPacks.set(chinese,{blob:null,ready:{then(fn){finishPack=fn}}});
+  Math.random=()=>0;playShuffledWordBank();
+  finishPack(null);
+  const message=messages.at(-1);
+  Math.random=()=>.99;playShuffledWordBank();
+  JSON.stringify({message,spoken});
+ `));
+ assert.match(result.message,/端末の音声/);
+ assert.deepEqual(result.spoken,{words:['再见','你好'],mode:'word',foreground:true,random:true});
 });
 check('Screen and lock-screen controls pause, resume and stop the same recording',()=>{
  const run=publishedAudioHarness();
