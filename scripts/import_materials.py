@@ -11,6 +11,7 @@ import unicodedata
 SOURCE_ID = '6ae7a9a1-1458-83ec-8b1f-9cd502359f90'
 SOURCE_URL = 'https://chatgpt.com/share/6b03eff6-6970-83ec-851b-4e539558a317'
 SENTENCE_HEADING = '② 一文ずつ：ピンイン・日本語訳'
+JAPAN = dt.timezone(dt.timedelta(hours=9))
 
 
 def word_key(value):
@@ -73,7 +74,7 @@ def validate_data(data):
 
 
 def parse_sources(texts, today=None):
-    today = today or dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    today = today or dt.datetime.now(JAPAN).date()
     previous = None
     batches = []
     for text in texts:
@@ -144,6 +145,50 @@ def parse_sources(texts, today=None):
     return batches
 
 
+def parse_notion_sources(lessons, today=None):
+    """Validate the exact lesson data saved by the generating ChatGPT task."""
+    today = today or dt.datetime.now(JAPAN).date()
+    if not isinstance(lessons, list):
+        raise ValueError('Notion lessons must be a list')
+    batches, days = [], set()
+    for lesson in lessons:
+        date = dt.date.fromisoformat(lesson['date'])
+        if date > today or date in days:
+            raise ValueError(f'Duplicate or future Notion lesson date: {date}')
+        days.add(date)
+        title = 'ChatGPT · ' + lesson['title'].strip()
+        require_text(title, 80)
+        if title == 'ChatGPT · ':
+            raise ValueError(f'Missing Notion lesson title: {date}')
+        sentences = lesson['sentences']
+        if not isinstance(sentences, list) or not 1 <= len(sentences) <= 1000:
+            raise ValueError(f'Invalid Notion sentence count: {date}')
+        clean_sentences = []
+        for sentence in sentences:
+            validate_sentence(sentence)
+            clean_sentences.append({field: sentence[field] for field in ('zh', 'pinyin', 'ja')})
+        words = lesson['vocabulary']
+        validate_lesson_vocabulary(words)
+        if len(words) != 30 or len({word_key(w['zh']) for w in words}) != 30:
+            raise ValueError(f'Expected 30 distinct vocabulary entries: {date}')
+        vocabulary = []
+        for word in words:
+            entry = {field: word[field] for field in ('zh', 'pinyin', 'ja')}
+            key = word_key(word['zh'])
+            example = word.get('example') or next((s for s in clean_sentences if key in word_key(s['zh'])), None)
+            if example is not None:
+                validate_sentence(example)
+                if key not in word_key(example['zh']):
+                    raise ValueError(f'Notion example does not contain the word: {date}')
+                example = {field: example[field] for field in ('zh', 'pinyin', 'ja')}
+            vocabulary.append({**entry, 'example': example})
+        batches.append({'id': f'daily-chatgpt-{SOURCE_ID}-{date}', 'date': date.isoformat(),
+                        'title': title, 'sentences': clean_sentences, 'vocabulary': vocabulary,
+                        'lessonVocabulary': [{field: word[field] for field in ('zh', 'pinyin', 'ja')}
+                                             for word in vocabulary]})
+    return batches
+
+
 def merge_materials(existing, incoming):
     validate_data(existing)
     result = copy.deepcopy(existing)
@@ -188,18 +233,20 @@ def merge_materials(existing, incoming):
     result['updatedAt'] = max(b['date'] for b in result['batches'])
     validate_data(result)
     stats['latestDate'] = result['updatedAt']
-    stats['sourceLatestDate'] = max(b['date'] for b in incoming)
+    stats['sourceLatestDate'] = max((b['date'] for b in incoming), default=None)
     return result, stats
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--source', required=True)
+    parser.add_argument('--source-format', choices=('share', 'notion'), default='share')
     parser.add_argument('--data', default='daily-materials.json')
     args = parser.parse_args()
     target = Path(args.data)
     existing = json.loads(target.read_text(encoding='utf-8-sig'))
-    incoming = parse_sources(json.loads(Path(args.source).read_text(encoding='utf-8-sig')))
+    source = json.loads(Path(args.source).read_text(encoding='utf-8-sig'))
+    incoming = parse_notion_sources(source) if args.source_format == 'notion' else parse_sources(source)
     result, stats = merge_materials(existing, incoming)
     changed = bool(stats['addedLessons'] or stats['updatedLessons'] or stats['addedWords'])
     if changed:
@@ -209,11 +256,12 @@ def main():
     print(json.dumps(stats, ensure_ascii=True))
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
-            summary.write(f"## HSK5 shared lesson import\n\nSource latest: {stats['sourceLatestDate']}\n\n"
+            summary.write(f"## HSK5 lesson import\n\nSource: {args.source_format}\n\n"
+                          f"Latest incoming lesson: {stats['sourceLatestDate'] or 'none'}\n\n"
                           f"Added {stats['addedLessons']} lessons, {stats['addedSentences']} sentences, "
                           f"{stats['addedWords']} new words.\n\nUpdated source vocabulary lists for {stats['updatedLessons']} existing lessons.\n\n"
                           f"Latest material in the app data: {stats['latestDate']}.\n\n")
-            if stats['sourceLatestDate'] < stats['latestDate']:
+            if args.source_format == 'share' and stats['sourceLatestDate'] < stats['latestDate']:
                 summary.write("The shared ChatGPT snapshot is older than the app data. Update the shared link in ChatGPT before relying on it for newer lessons.\n")
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:

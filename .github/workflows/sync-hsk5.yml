@@ -24,23 +24,44 @@ concurrency:
 
 jobs:
   check-source:
-    name: Check public ChatGPT source
+    name: Check for new ChatGPT materials
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      format: ${{ steps.source.outputs.format }}
     steps:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
+      - name: Choose the configured source
+        id: source
+        env:
+          HSK5_NOTION_SOURCE: ${{ secrets.HSK5_NOTION_SOURCE }}
+        run: |
+          if [ -n "$HSK5_NOTION_SOURCE" ]; then
+            echo 'format=notion' >> "$GITHUB_OUTPUT"
+          else
+            echo 'format=share' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Read the private Notion inbox
+        if: steps.source.outputs.format == 'notion'
+        env:
+          HSK5_NOTION_SOURCE: ${{ secrets.HSK5_NOTION_SOURCE }}
+        run: python3 scripts/read_notion_lessons.py
       - uses: actions/setup-node@v7.1.0
+        if: steps.source.outputs.format == 'share'
         with:
           node-version: '22'
       - name: Install browser dependency
+        if: steps.source.outputs.format == 'share'
         run: npm install --ignore-scripts --no-package-lock
       - name: Install Chromium
+        if: steps.source.outputs.format == 'share'
         # Use the runner's existing system libraries; the source step verifies launch.
         run: npx playwright install chromium
       - name: Read shared lessons without a PC session
+        if: steps.source.outputs.format == 'share'
         run: |
           for attempt in 1 2 3; do
             if node scripts/cloud-source.mjs; then
@@ -87,7 +108,9 @@ jobs:
       - name: Validate and merge only unseen lessons and words
         if: github.event_name != 'push'
         id: merge
-        run: python3 scripts/import_materials.py --source _cloud-import/source-lessons.json
+        env:
+          SOURCE_FORMAT: ${{ needs.check-source.outputs.format }}
+        run: python3 scripts/import_materials.py --source _cloud-import/source-lessons.json --source-format "$SOURCE_FORMAT"
       - name: Verify materials and listener behavior
         run: |
           python3 -m unittest discover -s tests -p test_cloud_import.py

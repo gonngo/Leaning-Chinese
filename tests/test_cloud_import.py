@@ -7,10 +7,13 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+import sys
 
 spec = importlib.util.spec_from_file_location('import_materials', Path(__file__).resolve().parents[1] / 'scripts/import_materials.py')
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from read_notion_lessons import collect_lessons, read_day
 SENTENCE = {'zh': '我们提高效率。', 'pinyin': 'Wǒmen tígāo xiàolǜ.', 'ja': '私たちは効率を高める。'}
 
 
@@ -21,6 +24,12 @@ def batch(day, word='效率'):
 
 def document():
     return {'version': 1, 'updatedAt': '2026-11-22', 'batches': [batch('2026-11-22')]}
+
+
+def notion_lesson(day):
+    return {'date': day, 'title': '学習', 'sentences': [SENTENCE.copy()],
+            'vocabulary': [{'zh': f'词{i}', 'pinyin': 'cí', 'ja': '単語'} for i in range(29)] +
+                          [{'zh': '效率', 'pinyin': 'xiàolǜ', 'ja': '効率'}]}
 
 
 def source(date):
@@ -50,6 +59,46 @@ Wǒmen tígāo xiàolǜ.
 
 
 class CloudImportTests(unittest.TestCase):
+    def test_notion_preserves_text_and_excludes_private_metadata(self):
+        source = notion_lesson('2026-11-23')
+        source['sentences'][0]['private_note'] = 'not for publication'
+        source['sourceUrl'] = 'https://app.notion.com/private'
+        result = module.parse_notion_sources([source], dt.date(2026, 11, 23))[0]
+        self.assertEqual(result['sentences'], [SENTENCE])
+        self.assertEqual(result['vocabulary'][-1]['example'], SENTENCE)
+        self.assertEqual(len(result['lessonVocabulary']), 30)
+        self.assertNotIn('sourceUrl', result)
+
+    def test_notion_inbox_skips_imported_dates_and_reads_unpublished_days(self):
+        existing = document()
+        existing['batches'][0]['id'] = 'daily-chatgpt-' + module.SOURCE_ID + '-2026-11-22'
+        day = notion_lesson('2026-11-23')
+        payload = json.dumps(day)
+        def children(page_id):
+            if page_id == 'inbox':
+                return [
+                    {'type': 'child_page', 'id': 'new', 'child_page': {'title': '2026-11-23'}},
+                    {'type': 'child_page', 'id': 'old', 'child_page': {'title': '2026-11-22'}},
+                    {'type': 'child_page', 'id': 'later', 'child_page': {'title': '2026-11-24'}},
+                ]
+            self.assertEqual(page_id, 'new')
+            return [{'type': 'code', 'code': {'language': 'json',
+                     'rich_text': [{'plain_text': payload[:100]}, {'plain_text': payload[100:]}]}}]
+        self.assertEqual(collect_lessons(children, 'inbox', existing, dt.date(2026, 11, 23)), [day])
+
+    def test_notion_inbox_rejects_mismatched_or_incomplete_data(self):
+        source = notion_lesson('2026-11-23')
+        block = {'type': 'code', 'code': {'language': 'json', 'rich_text': [{'plain_text': json.dumps(source)}]}}
+        with self.assertRaises(ValueError):
+            read_day([block], '2026-11-24')
+        source['vocabulary'].pop()
+        with self.assertRaises(ValueError):
+            module.parse_notion_sources([source], dt.date(2026, 11, 23))
+        original = document()
+        result, stats = module.merge_materials(original, module.parse_notion_sources([]))
+        self.assertEqual(result, original)
+        self.assertIsNone(stats['sourceLatestDate'])
+
     def test_source_parse_and_history_merge(self):
         incoming = module.parse_sources([source('2026年11月23日')], today=dt.date(2026, 11, 23))
         original = document()
