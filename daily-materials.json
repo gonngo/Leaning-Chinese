@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "batches": [
     {
       "date": "2026-11-23",
@@ -16240,6 +16240,317 @@
           "zh": "差异",
           "pinyin": "chāyì",
           "ja": "差異"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-08",
+      "date": "2026-12-08",
+      "title": "ChatGPT · 提取练习：为什么主动回忆比反复阅读更有效？",
+      "sentences": [
+        {
+          "zh": "很多人在学习外语时，习惯反复阅读同一篇文章，希望通过增加阅读次数来提高记忆效果。",
+          "pinyin": "Hěn duō rén zài xuéxí wàiyǔ shí, xíguàn fǎnfù yuèdú tóng yì piān wénzhāng, xīwàng tōngguò zēngjiā yuèdú cìshù lái tígāo jìyì xiàoguǒ.",
+          "ja": "多くの人は外国語を学ぶ際、同じ文章を繰り返し読み、読む回数を増やして記憶の効果を高めようとする。"
+        },
+        {
+          "zh": "然而，熟悉一篇文章并不意味着我们能够独立地回忆起其中的内容。",
+          "pinyin": "Rán'ér, shúxī yì piān wénzhāng bìng bù yìwèizhe wǒmen nénggòu dúlì de huíyì qǐ qízhōng de nèiróng.",
+          "ja": "しかし、文章に慣れているからといって、その内容を自力で思い出せるとは限らない。"
+        },
+        {
+          "zh": "一种值得尝试的学习方法，是在阅读之后合上书本，主动回忆刚刚学过的知识。",
+          "pinyin": "Yì zhǒng zhíde chángshì de xuéxí fāngfǎ, shì zài yuèdú zhīhòu hé shàng shūběn, zhǔdòng huíyì gānggāng xué guo de zhīshi.",
+          "ja": "試す価値のある学習法は、読んだ後に本を閉じ、学んだばかりの知識を積極的に思い出すことだ。"
+        },
+        {
+          "zh": "这种方法被称为提取练习，它的重点不是再次接受信息，而是努力从记忆中寻找答案。",
+          "pinyin": "Zhè zhǒng fāngfǎ bèi chēngwéi tíqǔ liànxí, tā de zhòngdiǎn bú shì zàicì jiēshòu xìnxī, ér shì nǔlì cóng jìyì zhōng xúnzhǎo dá'àn.",
+          "ja": "この方法は検索練習と呼ばれ、再び情報を受け取るのではなく、記憶の中から答えを探すことに重点がある。"
+        },
+        {
+          "zh": "例如，学完十个新单词以后，我们可以先遮住中文，根据日语解释说出相应的单词。",
+          "pinyin": "Lìrú, xué wán shí ge xīn dāncí yǐhòu, wǒmen kěyǐ xiān zhēzhù Zhōngwén, gēnjù Rìyǔ jiěshì shuō chū xiāngyìng de dāncí.",
+          "ja": "例えば、新しい単語を10個学んだ後、中国語を隠し、日本語の説明をもとに対応する単語を言ってみる。"
+        },
+        {
+          "zh": "如果无法准确回答，就应该及时核对答案，发现并纠正自己的错误。",
+          "pinyin": "Rúguǒ wúfǎ zhǔnquè huídá, jiù yīnggāi jíshí héduì dá'àn, fāxiàn bìng jiūzhèng zìjǐ de cuòwù.",
+          "ja": "正確に答えられなければ、速やかに答えを照合し、自分の誤りを発見して修正すべきだ。"
+        },
+        {
+          "zh": "虽然这个过程比单纯阅读更加费力，但适当的困难有助于加强长期记忆。",
+          "pinyin": "Suīrán zhège guòchéng bǐ dānchún yuèdú gèngjiā fèilì, dàn shìdàng de kùnnan yǒuzhù yú jiāqiáng chángqī jìyì.",
+          "ja": "この過程は単に読むよりも労力がかかるが、適度な難しさは長期記憶の強化に役立つ。"
+        },
+        {
+          "zh": "此外，把复习安排在不同的日期，通常比在一天之内集中学习更有利于长期掌握知识。",
+          "pinyin": "Cǐwài, bǎ fùxí ānpái zài bùtóng de rìqī, tōngcháng bǐ zài yì tiān zhī nèi jízhōng xuéxí gèng yǒulì yú chángqī zhǎngwò zhīshi.",
+          "ja": "さらに、復習を異なる日に分けることは、通常、一日に集中して学ぶより長期的な知識の習得に有利だ。"
+        },
+        {
+          "zh": "我们可以根据遗忘的程度调整复习间隔，而不必机械地重复所有内容。",
+          "pinyin": "Wǒmen kěyǐ gēnjù yíwàng de chéngdù tiáozhěng fùxí jiàngé, ér búbì jīxiè de chóngfù suǒyǒu nèiróng.",
+          "ja": "忘れた程度に応じて復習間隔を調整でき、すべての内容を機械的に繰り返す必要はない。"
+        },
+        {
+          "zh": "对于已经熟练掌握的单词，可以适当延长间隔，把更多时间分配给容易忘记的单词。",
+          "pinyin": "Duìyú yǐjīng shúliàn zhǎngwò de dāncí, kěyǐ shìdàng yáncháng jiàngé, bǎ gèng duō shíjiān fēnpèi gěi róngyì wàngjì de dāncí.",
+          "ja": "すでに十分に習得した単語は間隔を適度に延ばし、忘れやすい単語により多くの時間を配分できる。"
+        },
+        {
+          "zh": "这种思路也适用于工作中的技术培训，例如让员工在不看资料的情况下解释设备的基本原理。",
+          "pinyin": "Zhè zhǒng sīlù yě shìyòng yú gōngzuò zhōng de jìshù péixùn, lìrú ràng yuángōng zài bú kàn zīliào de qíngkuàng xià jiěshì shèbèi de jīběn yuánlǐ.",
+          "ja": "この考え方は職場の技術研修にも適用でき、例えば従業員に資料を見ずに設備の基本原理を説明してもらう。"
+        },
+        {
+          "zh": "不过，涉及安全的实际操作仍然必须遵守规定，并按照正式的操作程序进行。",
+          "pinyin": "Búguò, shèjí ānquán de shíjì cāozuò réngrán bìxū zūnshǒu guīdìng, bìng ànzhào zhèngshì de cāozuò chéngxù jìnxíng.",
+          "ja": "ただし、安全に関わる実際の操作では、引き続き規則を守り、正式な操作手順に従わなければならない。"
+        },
+        {
+          "zh": "学习的目的不仅是记住信息，更重要的是能够在合适的场合灵活运用所学的知识。",
+          "pinyin": "Xuéxí de mùdì bùjǐn shì jìzhù xìnxī, gèng zhòngyào de shì nénggòu zài héshì de chǎnghé línghuó yùnyòng suǒ xué de zhīshi.",
+          "ja": "学習の目的は情報を覚えることだけではなく、適切な場面で学んだ知識を柔軟に活用できることの方が重要だ。"
+        },
+        {
+          "zh": "与其一味追求学习时间的增加，不如关注自己究竟能够回忆和运用多少知识。",
+          "pinyin": "Yǔqí yíwèi zhuīqiú xuéxí shíjiān de zēngjiā, bùrú guānzhù zìjǐ jiūjìng nénggòu huíyì hé yùnyòng duōshao zhīshi.",
+          "ja": "ひたすら学習時間を増やすよりも、実際にどれほどの知識を思い出し活用できるかに注目した方がよい。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "重点",
+          "pinyin": "zhòngdiǎn",
+          "ja": "重点",
+          "example": {
+            "zh": "这种方法被称为提取练习，它的重点不是再次接受信息，而是努力从记忆中寻找答案。",
+            "pinyin": "Zhè zhǒng fāngfǎ bèi chēngwéi tíqǔ liànxí, tā de zhòngdiǎn bú shì zàicì jiēshòu xìnxī, ér shì nǔlì cóng jìyì zhōng xúnzhǎo dá'àn.",
+            "ja": "この方法は検索練習と呼ばれ、再び情報を受け取るのではなく、記憶の中から答えを探すことに重点がある。"
+          }
+        },
+        {
+          "zh": "遮住",
+          "pinyin": "zhēzhù",
+          "ja": "覆い隠す",
+          "example": {
+            "zh": "例如，学完十个新单词以后，我们可以先遮住中文，根据日语解释说出相应的单词。",
+            "pinyin": "Lìrú, xué wán shí ge xīn dāncí yǐhòu, wǒmen kěyǐ xiān zhēzhù Zhōngwén, gēnjù Rìyǔ jiěshì shuō chū xiāngyìng de dāncí.",
+            "ja": "例えば、新しい単語を10個学んだ後、中国語を隠し、日本語の説明をもとに対応する単語を言ってみる。"
+          }
+        },
+        {
+          "zh": "核对",
+          "pinyin": "héduì",
+          "ja": "照合する",
+          "example": {
+            "zh": "如果无法准确回答，就应该及时核对答案，发现并纠正自己的错误。",
+            "pinyin": "Rúguǒ wúfǎ zhǔnquè huídá, jiù yīnggāi jíshí héduì dá'àn, fāxiàn bìng jiūzhèng zìjǐ de cuòwù.",
+            "ja": "正確に答えられなければ、速やかに答えを照合し、自分の誤りを発見して修正すべきだ。"
+          }
+        },
+        {
+          "zh": "纠正",
+          "pinyin": "jiūzhèng",
+          "ja": "訂正する",
+          "example": {
+            "zh": "如果无法准确回答，就应该及时核对答案，发现并纠正自己的错误。",
+            "pinyin": "Rúguǒ wúfǎ zhǔnquè huídá, jiù yīnggāi jíshí héduì dá'àn, fāxiàn bìng jiūzhèng zìjǐ de cuòwù.",
+            "ja": "正確に答えられなければ、速やかに答えを照合し、自分の誤りを発見して修正すべきだ。"
+          }
+        },
+        {
+          "zh": "费力",
+          "pinyin": "fèilì",
+          "ja": "労力がかかる",
+          "example": {
+            "zh": "虽然这个过程比单纯阅读更加费力，但适当的困难有助于加强长期记忆。",
+            "pinyin": "Suīrán zhège guòchéng bǐ dānchún yuèdú gèngjiā fèilì, dàn shìdàng de kùnnan yǒuzhù yú jiāqiáng chángqī jìyì.",
+            "ja": "この過程は単に読むよりも労力がかかるが、適度な難しさは長期記憶の強化に役立つ。"
+          }
+        },
+        {
+          "zh": "机械",
+          "pinyin": "jīxiè",
+          "ja": "機械的な",
+          "example": {
+            "zh": "我们可以根据遗忘的程度调整复习间隔，而不必机械地重复所有内容。",
+            "pinyin": "Wǒmen kěyǐ gēnjù yíwàng de chéngdù tiáozhěng fùxí jiàngé, ér búbì jīxiè de chóngfù suǒyǒu nèiróng.",
+            "ja": "忘れた程度に応じて復習間隔を調整でき、すべての内容を機械的に繰り返す必要はない。"
+          }
+        },
+        {
+          "zh": "熟练",
+          "pinyin": "shúliàn",
+          "ja": "熟練した",
+          "example": {
+            "zh": "对于已经熟练掌握的单词，可以适当延长间隔，把更多时间分配给容易忘记的单词。",
+            "pinyin": "Duìyú yǐjīng shúliàn zhǎngwò de dāncí, kěyǐ shìdàng yáncháng jiàngé, bǎ gèng duō shíjiān fēnpèi gěi róngyì wàngjì de dāncí.",
+            "ja": "すでに十分に習得した単語は間隔を適度に延ばし、忘れやすい単語により多くの時間を配分できる。"
+          }
+        },
+        {
+          "zh": "遵守",
+          "pinyin": "zūnshǒu",
+          "ja": "遵守する",
+          "example": {
+            "zh": "不过，涉及安全的实际操作仍然必须遵守规定，并按照正式的操作程序进行。",
+            "pinyin": "Búguò, shèjí ānquán de shíjì cāozuò réngrán bìxū zūnshǒu guīdìng, bìng ànzhào zhèngshì de cāozuò chéngxù jìnxíng.",
+            "ja": "ただし、安全に関わる実際の操作では、引き続き規則を守り、正式な操作手順に従わなければならない。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "反复",
+          "pinyin": "fǎnfù",
+          "ja": "繰り返し"
+        },
+        {
+          "zh": "次数",
+          "pinyin": "cìshù",
+          "ja": "回数"
+        },
+        {
+          "zh": "记忆",
+          "pinyin": "jìyì",
+          "ja": "記憶"
+        },
+        {
+          "zh": "熟悉",
+          "pinyin": "shúxī",
+          "ja": "よく知っている"
+        },
+        {
+          "zh": "独立",
+          "pinyin": "dúlì",
+          "ja": "独立して"
+        },
+        {
+          "zh": "回忆",
+          "pinyin": "huíyì",
+          "ja": "思い出す"
+        },
+        {
+          "zh": "尝试",
+          "pinyin": "chángshì",
+          "ja": "試す"
+        },
+        {
+          "zh": "主动",
+          "pinyin": "zhǔdòng",
+          "ja": "積極的に"
+        },
+        {
+          "zh": "提取",
+          "pinyin": "tíqǔ",
+          "ja": "取り出す"
+        },
+        {
+          "zh": "重点",
+          "pinyin": "zhòngdiǎn",
+          "ja": "重点"
+        },
+        {
+          "zh": "遮住",
+          "pinyin": "zhēzhù",
+          "ja": "覆い隠す"
+        },
+        {
+          "zh": "相应",
+          "pinyin": "xiāngyìng",
+          "ja": "対応する"
+        },
+        {
+          "zh": "准确",
+          "pinyin": "zhǔnquè",
+          "ja": "正確な"
+        },
+        {
+          "zh": "核对",
+          "pinyin": "héduì",
+          "ja": "照合する"
+        },
+        {
+          "zh": "纠正",
+          "pinyin": "jiūzhèng",
+          "ja": "訂正する"
+        },
+        {
+          "zh": "单纯",
+          "pinyin": "dānchún",
+          "ja": "単に"
+        },
+        {
+          "zh": "费力",
+          "pinyin": "fèilì",
+          "ja": "労力がかかる"
+        },
+        {
+          "zh": "适当",
+          "pinyin": "shìdàng",
+          "ja": "適度な"
+        },
+        {
+          "zh": "加强",
+          "pinyin": "jiāqiáng",
+          "ja": "強化する"
+        },
+        {
+          "zh": "集中",
+          "pinyin": "jízhōng",
+          "ja": "集中する"
+        },
+        {
+          "zh": "掌握",
+          "pinyin": "zhǎngwò",
+          "ja": "習得する"
+        },
+        {
+          "zh": "遗忘",
+          "pinyin": "yíwàng",
+          "ja": "忘れる"
+        },
+        {
+          "zh": "间隔",
+          "pinyin": "jiàngé",
+          "ja": "間隔"
+        },
+        {
+          "zh": "机械",
+          "pinyin": "jīxiè",
+          "ja": "機械的な"
+        },
+        {
+          "zh": "熟练",
+          "pinyin": "shúliàn",
+          "ja": "熟練した"
+        },
+        {
+          "zh": "延长",
+          "pinyin": "yáncháng",
+          "ja": "延ばす"
+        },
+        {
+          "zh": "分配",
+          "pinyin": "fēnpèi",
+          "ja": "配分する"
+        },
+        {
+          "zh": "培训",
+          "pinyin": "péixùn",
+          "ja": "研修"
+        },
+        {
+          "zh": "遵守",
+          "pinyin": "zūnshǒu",
+          "ja": "遵守する"
+        },
+        {
+          "zh": "灵活",
+          "pinyin": "línghuó",
+          "ja": "柔軟な"
         }
       ]
     }
