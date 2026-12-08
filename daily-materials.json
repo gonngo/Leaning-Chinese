@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "batches": [
     {
       "date": "2026-11-23",
@@ -16551,6 +16551,347 @@
           "zh": "灵活",
           "pinyin": "línghuó",
           "ja": "柔軟な"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-09",
+      "date": "2026-12-09",
+      "title": "ChatGPT · 维修权：为什么产品应该更容易修理？",
+      "sentences": [
+        {
+          "zh": "随着电子产品的普及，越来越多的人开始关注维修的权利。",
+          "pinyin": "Suízhe diànzǐ chǎnpǐn de pǔjí, yuè lái yuè duō de rén kāishǐ guānzhù wéixiū de quánlì.",
+          "ja": "電子製品の普及に伴い、修理する権利に注目する人が増えている。"
+        },
+        {
+          "zh": "过去，一部手机出现故障以后，消费者往往只能把它送到指定的维修中心。",
+          "pinyin": "Guòqù, yí bù shǒujī chūxiàn gùzhàng yǐhòu, xiāofèizhě wǎngwǎng zhǐ néng bǎ tā sòng dào zhǐdìng de wéixiū zhōngxīn.",
+          "ja": "以前は携帯電話が故障すると、消費者は指定の修理センターに送るしかないことが多かった。"
+        },
+        {
+          "zh": "如果维修费用过高，或者市场上缺少合适的零件，人们就可能直接购买新产品。",
+          "pinyin": "Rúguǒ wéixiū fèiyòng guò gāo, huòzhě shìchǎng shàng quēshǎo héshì de língjiàn, rénmen jiù kěnéng zhíjiē gòumǎi xīn chǎnpǐn.",
+          "ja": "修理費用が高すぎたり、市場に適切な部品が不足していたりすると、人々は新品を買うことがある。"
+        },
+        {
+          "zh": "这种消费方式不仅增加了家庭的经济负担，也产生了大量电子垃圾。",
+          "pinyin": "Zhè zhǒng xiāofèi fāngshì bùjǐn zēngjiā le jiātíng de jīngjì fùdān, yě chǎnshēng le dàliàng diànzǐ lājī.",
+          "ja": "この消費方式は家計の負担を増やすだけでなく、大量の電子ごみも生み出す。"
+        },
+        {
+          "zh": "为了改善这一现象，一些国家和地区正在推动与维修权有关的政策。",
+          "pinyin": "Wèile gǎishàn zhè yì xiànxiàng, yìxiē guójiā hé dìqū zhèngzài tuīdòng yǔ wéixiūquán yǒuguān de zhèngcè.",
+          "ja": "この状況を改善するため、一部の国や地域では修理する権利に関する政策を推進している。"
+        },
+        {
+          "zh": "这些政策的目的之一，是让消费者更容易获得必要的零件、工具和维修资料。",
+          "pinyin": "Zhèxiē zhèngcè de mùdì zhī yī, shì ràng xiāofèizhě gèng róngyì huòdé bìyào de língjiàn, gōngjù hé wéixiū zīliào.",
+          "ja": "政策の目的の一つは、消費者が必要な部品、工具、修理資料を入手しやすくすることだ。"
+        },
+        {
+          "zh": "对于制造企业来说，这意味着在设计阶段就需要考虑产品是否容易拆卸和更换零件。",
+          "pinyin": "Duìyú zhìzào qǐyè lái shuō, zhè yìwèizhe zài shèjì jiēduàn jiù xūyào kǎolǜ chǎnpǐn shìfǒu róngyì chāixiè hé gēnghuàn língjiàn.",
+          "ja": "製造企業にとっては、設計段階から製品の分解や部品交換のしやすさを考慮する必要があるということだ。"
+        },
+        {
+          "zh": "例如，如果电池能够单独更换，整个设备的使用寿命就有可能得到延长。",
+          "pinyin": "Lìrú, rúguǒ diànchí nénggòu dāndú gēnghuàn, zhěnggè shèbèi de shǐyòng shòumìng jiù yǒu kěnéng dédào yáncháng.",
+          "ja": "例えば、電池を単独で交換できれば、機器全体の使用寿命を延ばせる可能性がある。"
+        },
+        {
+          "zh": "不过，提高维修的便利性也可能带来新的挑战，例如如何保证产品的防水性能和使用安全。",
+          "pinyin": "Búguò, tígāo wéixiū de biànlìxìng yě kěnéng dàilái xīn de tiǎozhàn, lìrú rúhé bǎozhèng chǎnpǐn de fángshuǐ xìngnéng hé shǐyòng ānquán.",
+          "ja": "ただし、修理の利便性向上は、防水性能や使用時の安全性をどう確保するかなど、新たな課題ももたらし得る。"
+        },
+        {
+          "zh": "因此，企业必须在成本、质量和维修需求之间寻找合理的平衡。",
+          "pinyin": "Yīncǐ, qǐyè bìxū zài chéngběn, zhìliàng hé wéixiū xūqiú zhījiān xúnzhǎo hélǐ de pínghéng.",
+          "ja": "そのため企業はコスト、品質、修理需要の間で合理的なバランスを探さなければならない。"
+        },
+        {
+          "zh": "从经济角度来看，维修服务的发展也能够创造新的就业机会，并促进相关行业的竞争。",
+          "pinyin": "Cóng jīngjì jiǎodù lái kàn, wéixiū fúwù de fāzhǎn yě nénggòu chuàngzào xīn de jiùyè jīhuì, bìng cùjìn xiāngguān hángyè de jìngzhēng.",
+          "ja": "経済的な観点では、修理サービスの発展は新たな雇用機会を生み、関連業界の競争も促進できる。"
+        },
+        {
+          "zh": "当然，并不是所有旧设备都值得维修，因为有些新设备的能源利用效率更高。",
+          "pinyin": "Dāngrán, bìng bú shì suǒyǒu jiù shèbèi dōu zhíde wéixiū, yīnwèi yǒuxiē xīn shèbèi de néngyuán lìyòng xiàolǜ gèng gāo.",
+          "ja": "もちろん、すべての古い機器に修理する価値があるわけではない。新しい機器の方がエネルギー利用効率が高い場合もあるからだ。"
+        },
+        {
+          "zh": "消费者应该综合比较维修费用、剩余寿命以及未来的运行成本，再决定是否更换设备。",
+          "pinyin": "Xiāofèizhě yīnggāi zōnghé bǐjiào wéixiū fèiyòng, shèngyú shòumìng yǐjí wèilái de yùnxíng chéngběn, zài juédìng shìfǒu gēnghuàn shèbèi.",
+          "ja": "消費者は修理費用、残存寿命、将来の運転費用を総合的に比較してから、機器を交換するか決めるべきだ。"
+        },
+        {
+          "zh": "真正的进步不仅体现在新产品的开发上，也体现在我们能否更加充分地利用已经拥有的资源。",
+          "pinyin": "Zhēnzhèng de jìnbù bùjǐn tǐxiàn zài xīn chǎnpǐn de kāifā shàng, yě tǐxiàn zài wǒmen néngfǒu gèngjiā chōngfèn de lìyòng yǐjīng yōngyǒu de zīyuán.",
+          "ja": "真の進歩は新製品の開発だけでなく、すでに持っている資源をより十分に活用できるかにも表れる。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "缺少",
+          "pinyin": "quēshǎo",
+          "ja": "不足する",
+          "example": {
+            "zh": "如果维修费用过高，或者市场上缺少合适的零件，人们就可能直接购买新产品。",
+            "pinyin": "Rúguǒ wéixiū fèiyòng guò gāo, huòzhě shìchǎng shàng quēshǎo héshì de língjiàn, rénmen jiù kěnéng zhíjiē gòumǎi xīn chǎnpǐn.",
+            "ja": "修理費用が高すぎたり、市場に適切な部品が不足していたりすると、人々は新品を買うことがある。"
+          }
+        },
+        {
+          "zh": "垃圾",
+          "pinyin": "lājī",
+          "ja": "ごみ",
+          "example": {
+            "zh": "这种消费方式不仅增加了家庭的经济负担，也产生了大量电子垃圾。",
+            "pinyin": "Zhè zhǒng xiāofèi fāngshì bùjǐn zēngjiā le jiātíng de jīngjì fùdān, yě chǎnshēng le dàliàng diànzǐ lājī.",
+            "ja": "この消費方式は家計の負担を増やすだけでなく、大量の電子ごみも生み出す。"
+          }
+        },
+        {
+          "zh": "推动",
+          "pinyin": "tuīdòng",
+          "ja": "推進する",
+          "example": {
+            "zh": "为了改善这一现象，一些国家和地区正在推动与维修权有关的政策。",
+            "pinyin": "Wèile gǎishàn zhè yì xiànxiàng, yìxiē guójiā hé dìqū zhèngzài tuīdòng yǔ wéixiūquán yǒuguān de zhèngcè.",
+            "ja": "この状況を改善するため、一部の国や地域では修理する権利に関する政策を推進している。"
+          }
+        },
+        {
+          "zh": "资料",
+          "pinyin": "zīliào",
+          "ja": "資料",
+          "example": {
+            "zh": "这些政策的目的之一，是让消费者更容易获得必要的零件、工具和维修资料。",
+            "pinyin": "Zhèxiē zhèngcè de mùdì zhī yī, shì ràng xiāofèizhě gèng róngyì huòdé bìyào de língjiàn, gōngjù hé wéixiū zīliào.",
+            "ja": "政策の目的の一つは、消費者が必要な部品、工具、修理資料を入手しやすくすることだ。"
+          }
+        },
+        {
+          "zh": "制造",
+          "pinyin": "zhìzào",
+          "ja": "製造する",
+          "example": {
+            "zh": "对于制造企业来说，这意味着在设计阶段就需要考虑产品是否容易拆卸和更换零件。",
+            "pinyin": "Duìyú zhìzào qǐyè lái shuō, zhè yìwèizhe zài shèjì jiēduàn jiù xūyào kǎolǜ chǎnpǐn shìfǒu róngyì chāixiè hé gēnghuàn língjiàn.",
+            "ja": "製造企業にとっては、設計段階から製品の分解や部品交換のしやすさを考慮する必要があるということだ。"
+          }
+        },
+        {
+          "zh": "阶段",
+          "pinyin": "jiēduàn",
+          "ja": "段階",
+          "example": {
+            "zh": "对于制造企业来说，这意味着在设计阶段就需要考虑产品是否容易拆卸和更换零件。",
+            "pinyin": "Duìyú zhìzào qǐyè lái shuō, zhè yìwèizhe zài shèjì jiēduàn jiù xūyào kǎolǜ chǎnpǐn shìfǒu róngyì chāixiè hé gēnghuàn língjiàn.",
+            "ja": "製造企業にとっては、設計段階から製品の分解や部品交換のしやすさを考慮する必要があるということだ。"
+          }
+        },
+        {
+          "zh": "拆卸",
+          "pinyin": "chāixiè",
+          "ja": "分解する",
+          "example": {
+            "zh": "对于制造企业来说，这意味着在设计阶段就需要考虑产品是否容易拆卸和更换零件。",
+            "pinyin": "Duìyú zhìzào qǐyè lái shuō, zhè yìwèizhe zài shèjì jiēduàn jiù xūyào kǎolǜ chǎnpǐn shìfǒu róngyì chāixiè hé gēnghuàn língjiàn.",
+            "ja": "製造企業にとっては、設計段階から製品の分解や部品交換のしやすさを考慮する必要があるということだ。"
+          }
+        },
+        {
+          "zh": "单独",
+          "pinyin": "dāndú",
+          "ja": "単独で",
+          "example": {
+            "zh": "例如，如果电池能够单独更换，整个设备的使用寿命就有可能得到延长。",
+            "pinyin": "Lìrú, rúguǒ diànchí nénggòu dāndú gēnghuàn, zhěnggè shèbèi de shǐyòng shòumìng jiù yǒu kěnéng dédào yáncháng.",
+            "ja": "例えば、電池を単独で交換できれば、機器全体の使用寿命を延ばせる可能性がある。"
+          }
+        },
+        {
+          "zh": "便利性",
+          "pinyin": "biànlìxìng",
+          "ja": "利便性",
+          "example": {
+            "zh": "不过，提高维修的便利性也可能带来新的挑战，例如如何保证产品的防水性能和使用安全。",
+            "pinyin": "Búguò, tígāo wéixiū de biànlìxìng yě kěnéng dàilái xīn de tiǎozhàn, lìrú rúhé bǎozhèng chǎnpǐn de fángshuǐ xìngnéng hé shǐyòng ānquán.",
+            "ja": "ただし、修理の利便性向上は、防水性能や使用時の安全性をどう確保するかなど、新たな課題ももたらし得る。"
+          }
+        },
+        {
+          "zh": "促进",
+          "pinyin": "cùjìn",
+          "ja": "促進する",
+          "example": {
+            "zh": "从经济角度来看，维修服务的发展也能够创造新的就业机会，并促进相关行业的竞争。",
+            "pinyin": "Cóng jīngjì jiǎodù lái kàn, wéixiū fúwù de fāzhǎn yě nénggòu chuàngzào xīn de jiùyè jīhuì, bìng cùjìn xiāngguān hángyè de jìngzhēng.",
+            "ja": "経済的な観点では、修理サービスの発展は新たな雇用機会を生み、関連業界の競争も促進できる。"
+          }
+        },
+        {
+          "zh": "剩余",
+          "pinyin": "shèngyú",
+          "ja": "残りの",
+          "example": {
+            "zh": "消费者应该综合比较维修费用、剩余寿命以及未来的运行成本，再决定是否更换设备。",
+            "pinyin": "Xiāofèizhě yīnggāi zōnghé bǐjiào wéixiū fèiyòng, shèngyú shòumìng yǐjí wèilái de yùnxíng chéngběn, zài juédìng shìfǒu gēnghuàn shèbèi.",
+            "ja": "消費者は修理費用、残存寿命、将来の運転費用を総合的に比較してから、機器を交換するか決めるべきだ。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "普及",
+          "pinyin": "pǔjí",
+          "ja": "普及"
+        },
+        {
+          "zh": "关注",
+          "pinyin": "guānzhù",
+          "ja": "注目する"
+        },
+        {
+          "zh": "维修",
+          "pinyin": "wéixiū",
+          "ja": "修理する"
+        },
+        {
+          "zh": "权利",
+          "pinyin": "quánlì",
+          "ja": "権利"
+        },
+        {
+          "zh": "故障",
+          "pinyin": "gùzhàng",
+          "ja": "故障"
+        },
+        {
+          "zh": "消费者",
+          "pinyin": "xiāofèizhě",
+          "ja": "消費者"
+        },
+        {
+          "zh": "指定",
+          "pinyin": "zhǐdìng",
+          "ja": "指定する"
+        },
+        {
+          "zh": "缺少",
+          "pinyin": "quēshǎo",
+          "ja": "不足する"
+        },
+        {
+          "zh": "零件",
+          "pinyin": "língjiàn",
+          "ja": "部品"
+        },
+        {
+          "zh": "负担",
+          "pinyin": "fùdān",
+          "ja": "負担"
+        },
+        {
+          "zh": "垃圾",
+          "pinyin": "lājī",
+          "ja": "ごみ"
+        },
+        {
+          "zh": "改善",
+          "pinyin": "gǎishàn",
+          "ja": "改善する"
+        },
+        {
+          "zh": "推动",
+          "pinyin": "tuīdòng",
+          "ja": "推進する"
+        },
+        {
+          "zh": "政策",
+          "pinyin": "zhèngcè",
+          "ja": "政策"
+        },
+        {
+          "zh": "资料",
+          "pinyin": "zīliào",
+          "ja": "資料"
+        },
+        {
+          "zh": "制造",
+          "pinyin": "zhìzào",
+          "ja": "製造する"
+        },
+        {
+          "zh": "阶段",
+          "pinyin": "jiēduàn",
+          "ja": "段階"
+        },
+        {
+          "zh": "拆卸",
+          "pinyin": "chāixiè",
+          "ja": "分解する"
+        },
+        {
+          "zh": "更换",
+          "pinyin": "gēnghuàn",
+          "ja": "交換する"
+        },
+        {
+          "zh": "单独",
+          "pinyin": "dāndú",
+          "ja": "単独で"
+        },
+        {
+          "zh": "寿命",
+          "pinyin": "shòumìng",
+          "ja": "寿命"
+        },
+        {
+          "zh": "便利性",
+          "pinyin": "biànlìxìng",
+          "ja": "利便性"
+        },
+        {
+          "zh": "挑战",
+          "pinyin": "tiǎozhàn",
+          "ja": "課題、挑戦"
+        },
+        {
+          "zh": "性能",
+          "pinyin": "xìngnéng",
+          "ja": "性能"
+        },
+        {
+          "zh": "平衡",
+          "pinyin": "pínghéng",
+          "ja": "バランス"
+        },
+        {
+          "zh": "就业",
+          "pinyin": "jiùyè",
+          "ja": "就業、雇用"
+        },
+        {
+          "zh": "促进",
+          "pinyin": "cùjìn",
+          "ja": "促進する"
+        },
+        {
+          "zh": "剩余",
+          "pinyin": "shèngyú",
+          "ja": "残りの"
+        },
+        {
+          "zh": "体现",
+          "pinyin": "tǐxiàn",
+          "ja": "表れる"
+        },
+        {
+          "zh": "充分",
+          "pinyin": "chōngfèn",
+          "ja": "十分に"
         }
       ]
     }
