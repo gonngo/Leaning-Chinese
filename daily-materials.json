@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "batches": [
     {
       "date": "2026-11-23",
@@ -16892,6 +16892,367 @@
           "zh": "充分",
           "pinyin": "chōngfèn",
           "ja": "十分に"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-10",
+      "date": "2026-12-10",
+      "title": "ChatGPT · 减少食品浪费：从需求预测到日常习惯",
+      "sentences": [
+        {
+          "zh": "在许多城市，商店和餐厅每天都会剩下一些没有卖出去的食品。",
+          "pinyin": "Zài xǔduō chéngshì, shāngdiàn hé cāntīng měitiān dōu huì shèng xià yìxiē méiyǒu mài chūqu de shípǐn.",
+          "ja": "多くの都市では、店やレストランで毎日売れ残った食品が発生する。"
+        },
+        {
+          "zh": "这些食品虽然仍然可以安全食用，却可能因为接近保质期而被扔掉。",
+          "pinyin": "Zhèxiē shípǐn suīrán réngrán kěyǐ ānquán shíyòng, què kěnéng yīnwèi jiējìn bǎozhìqī ér bèi rēngdiào.",
+          "ja": "これらの食品はまだ安全に食べられるにもかかわらず、品質保持期限が近いために捨てられることがある。"
+        },
+        {
+          "zh": "为了减少浪费，一些企业开始通过手机平台以较低的价格出售当天剩余的食品。",
+          "pinyin": "Wèile jiǎnshǎo làngfèi, yìxiē qǐyè kāishǐ tōngguò shǒujī píngtái yǐ jiào dī de jiàgé chūshòu dàngtiān shèngyú de shípǐn.",
+          "ja": "廃棄を減らすため、一部の企業はスマホのプラットフォームを通じて、その日の余剰食品を比較的安い価格で販売し始めている。"
+        },
+        {
+          "zh": "消费者可以提前预约，并在规定的时间内到店领取。",
+          "pinyin": "Xiāofèizhě kěyǐ tíqián yùyuē, bìng zài guīdìng de shíjiān nèi dào diàn lǐngqǔ.",
+          "ja": "消費者は事前に予約し、指定された時間内に店で受け取ることができる。"
+        },
+        {
+          "zh": "这种模式既能帮助商家挽回部分损失，又能让顾客节省日常开支。",
+          "pinyin": "Zhè zhǒng móshì jì néng bāngzhù shāngjiā wǎnhuí bùfen sǔnshī, yòu néng ràng gùkè jiéshěng rìcháng kāizhī.",
+          "ja": "この仕組みは店舗の損失を一部取り戻す助けになると同時に、客の日常的な出費も抑えられる。"
+        },
+        {
+          "zh": "然而，仅仅依靠降价销售，并不能从根本上解决食品过剩的问题。",
+          "pinyin": "Rán'ér, jǐnjǐn yīkào jiàngjià xiāoshòu, bìng bù néng cóng gēnběn shàng jiějué shípǐn guòshèng de wèntí.",
+          "ja": "しかし、値下げ販売だけに頼っても、食品の過剰供給という問題を根本から解決することはできない。"
+        },
+        {
+          "zh": "商家还需要根据过去的销售记录、天气变化以及节假日等因素预测需求。",
+          "pinyin": "Shāngjiā hái xūyào gēnjù guòqù de xiāoshòu jìlù, tiānqì biànhuà yǐjí jiéjiàrì děng yīnsù yùcè xūqiú.",
+          "ja": "店舗は過去の販売記録、天候の変化、祝休日などの要因に基づいて需要を予測する必要もある。"
+        },
+        {
+          "zh": "如果预测结果比较准确，就可以合理调整采购数量和生产计划。",
+          "pinyin": "Rúguǒ yùcè jiéguǒ bǐjiào zhǔnquè, jiù kěyǐ hélǐ tiáozhěng cǎigòu shùliàng hé shēngchǎn jìhuà.",
+          "ja": "予測結果が比較的正確なら、仕入れ数量や生産計画を合理的に調整できる。"
+        },
+        {
+          "zh": "与此同时，企业必须严格管理食品的储存条件，不能为了减少损失而忽视安全。",
+          "pinyin": "Yǔcǐ tóngshí, qǐyè bìxū yángé guǎnlǐ shípǐn de chǔcún tiáojiàn, bù néng wèile jiǎnshǎo sǔnshī ér hūshì ānquán.",
+          "ja": "同時に、企業は食品の保管条件を厳格に管理し、損失を減らすために安全を軽視してはならない。"
+        },
+        {
+          "zh": "对于普通家庭来说，养成购买前检查冰箱的习惯，也是一种简单而有效的办法。",
+          "pinyin": "Duìyú pǔtōng jiātíng lái shuō, yǎngchéng gòumǎi qián jiǎnchá bīngxiāng de xíguàn, yě shì yì zhǒng jiǎndān ér yǒuxiào de bànfǎ.",
+          "ja": "一般家庭にとっては、買い物前に冷蔵庫を確認する習慣を身につけることも、簡単で効果的な方法だ。"
+        },
+        {
+          "zh": "减少食品浪费不仅能够降低经济成本，还可以避免在生产和运输过程中消耗的资源被白白浪费。",
+          "pinyin": "Jiǎnshǎo shípǐn làngfèi bùjǐn nénggòu jiàngdī jīngjì chéngběn, hái kěyǐ bìmiǎn zài shēngchǎn hé yùnshū guòchéng zhōng xiāohào de zīyuán bèi báibái làngfèi.",
+          "ja": "食品廃棄を減らすことは経済的コストを下げるだけでなく、生産や輸送で消費された資源が無駄になることも防げる。"
+        },
+        {
+          "zh": "真正有效的解决方案，需要技术、商业模式和个人行为共同发挥作用。",
+          "pinyin": "Zhēnzhèng yǒuxiào de jiějué fāng'àn, xūyào jìshù, shāngyè móshì hé gèrén xíngwéi gòngtóng fāhuī zuòyòng.",
+          "ja": "本当に効果的な解決策には、技術、ビジネスモデル、個人の行動が一体となって役割を果たすことが必要だ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "食用",
+          "pinyin": "shíyòng",
+          "ja": "食用にする",
+          "example": {
+            "zh": "这些食品虽然仍然可以安全食用，却可能因为接近保质期而被扔掉。",
+            "pinyin": "Zhèxiē shípǐn suīrán réngrán kěyǐ ānquán shíyòng, què kěnéng yīnwèi jiējìn bǎozhìqī ér bèi rēngdiào.",
+            "ja": "これらの食品はまだ安全に食べられるにもかかわらず、品質保持期限が近いために捨てられることがある。"
+          }
+        },
+        {
+          "zh": "接近",
+          "pinyin": "jiējìn",
+          "ja": "近づく",
+          "example": {
+            "zh": "这些食品虽然仍然可以安全食用，却可能因为接近保质期而被扔掉。",
+            "pinyin": "Zhèxiē shípǐn suīrán réngrán kěyǐ ānquán shíyòng, què kěnéng yīnwèi jiējìn bǎozhìqī ér bèi rēngdiào.",
+            "ja": "これらの食品はまだ安全に食べられるにもかかわらず、品質保持期限が近いために捨てられることがある。"
+          }
+        },
+        {
+          "zh": "保质期",
+          "pinyin": "bǎozhìqī",
+          "ja": "品質保持期限",
+          "example": {
+            "zh": "这些食品虽然仍然可以安全食用，却可能因为接近保质期而被扔掉。",
+            "pinyin": "Zhèxiē shípǐn suīrán réngrán kěyǐ ānquán shíyòng, què kěnéng yīnwèi jiējìn bǎozhìqī ér bèi rēngdiào.",
+            "ja": "これらの食品はまだ安全に食べられるにもかかわらず、品質保持期限が近いために捨てられることがある。"
+          }
+        },
+        {
+          "zh": "扔掉",
+          "pinyin": "rēngdiào",
+          "ja": "捨てる",
+          "example": {
+            "zh": "这些食品虽然仍然可以安全食用，却可能因为接近保质期而被扔掉。",
+            "pinyin": "Zhèxiē shípǐn suīrán réngrán kěyǐ ānquán shíyòng, què kěnéng yīnwèi jiējìn bǎozhìqī ér bèi rēngdiào.",
+            "ja": "これらの食品はまだ安全に食べられるにもかかわらず、品質保持期限が近いために捨てられることがある。"
+          }
+        },
+        {
+          "zh": "平台",
+          "pinyin": "píngtái",
+          "ja": "プラットフォーム",
+          "example": {
+            "zh": "为了减少浪费，一些企业开始通过手机平台以较低的价格出售当天剩余的食品。",
+            "pinyin": "Wèile jiǎnshǎo làngfèi, yìxiē qǐyè kāishǐ tōngguò shǒujī píngtái yǐ jiào dī de jiàgé chūshòu dàngtiān shèngyú de shípǐn.",
+            "ja": "廃棄を減らすため、一部の企業はスマホのプラットフォームを通じて、その日の余剰食品を比較的安い価格で販売し始めている。"
+          }
+        },
+        {
+          "zh": "预约",
+          "pinyin": "yùyuē",
+          "ja": "予約する",
+          "example": {
+            "zh": "消费者可以提前预约，并在规定的时间内到店领取。",
+            "pinyin": "Xiāofèizhě kěyǐ tíqián yùyuē, bìng zài guīdìng de shíjiān nèi dào diàn lǐngqǔ.",
+            "ja": "消費者は事前に予約し、指定された時間内に店で受け取ることができる。"
+          }
+        },
+        {
+          "zh": "领取",
+          "pinyin": "lǐngqǔ",
+          "ja": "受け取る",
+          "example": {
+            "zh": "消费者可以提前预约，并在规定的时间内到店领取。",
+            "pinyin": "Xiāofèizhě kěyǐ tíqián yùyuē, bìng zài guīdìng de shíjiān nèi dào diàn lǐngqǔ.",
+            "ja": "消費者は事前に予約し、指定された時間内に店で受け取ることができる。"
+          }
+        },
+        {
+          "zh": "商家",
+          "pinyin": "shāngjiā",
+          "ja": "商店・事業者",
+          "example": {
+            "zh": "这种模式既能帮助商家挽回部分损失，又能让顾客节省日常开支。",
+            "pinyin": "Zhè zhǒng móshì jì néng bāngzhù shāngjiā wǎnhuí bùfen sǔnshī, yòu néng ràng gùkè jiéshěng rìcháng kāizhī.",
+            "ja": "この仕組みは店舗の損失を一部取り戻す助けになると同時に、客の日常的な出費も抑えられる。"
+          }
+        },
+        {
+          "zh": "挽回",
+          "pinyin": "wǎnhuí",
+          "ja": "取り戻す",
+          "example": {
+            "zh": "这种模式既能帮助商家挽回部分损失，又能让顾客节省日常开支。",
+            "pinyin": "Zhè zhǒng móshì jì néng bāngzhù shāngjiā wǎnhuí bùfen sǔnshī, yòu néng ràng gùkè jiéshěng rìcháng kāizhī.",
+            "ja": "この仕組みは店舗の損失を一部取り戻す助けになると同時に、客の日常的な出費も抑えられる。"
+          }
+        },
+        {
+          "zh": "降价",
+          "pinyin": "jiàngjià",
+          "ja": "値下げする",
+          "example": {
+            "zh": "然而，仅仅依靠降价销售，并不能从根本上解决食品过剩的问题。",
+            "pinyin": "Rán'ér, jǐnjǐn yīkào jiàngjià xiāoshòu, bìng bù néng cóng gēnběn shàng jiějué shípǐn guòshèng de wèntí.",
+            "ja": "しかし、値下げ販売だけに頼っても、食品の過剰供給という問題を根本から解決することはできない。"
+          }
+        },
+        {
+          "zh": "根本",
+          "pinyin": "gēnběn",
+          "ja": "根本",
+          "example": {
+            "zh": "然而，仅仅依靠降价销售，并不能从根本上解决食品过剩的问题。",
+            "pinyin": "Rán'ér, jǐnjǐn yīkào jiàngjià xiāoshòu, bìng bù néng cóng gēnběn shàng jiějué shípǐn guòshèng de wèntí.",
+            "ja": "しかし、値下げ販売だけに頼っても、食品の過剰供給という問題を根本から解決することはできない。"
+          }
+        },
+        {
+          "zh": "严格",
+          "pinyin": "yángé",
+          "ja": "厳格な",
+          "example": {
+            "zh": "与此同时，企业必须严格管理食品的储存条件，不能为了减少损失而忽视安全。",
+            "pinyin": "Yǔcǐ tóngshí, qǐyè bìxū yángé guǎnlǐ shípǐn de chǔcún tiáojiàn, bù néng wèile jiǎnshǎo sǔnshī ér hūshì ānquán.",
+            "ja": "同時に、企業は食品の保管条件を厳格に管理し、損失を減らすために安全を軽視してはならない。"
+          }
+        },
+        {
+          "zh": "养成",
+          "pinyin": "yǎngchéng",
+          "ja": "身につける",
+          "example": {
+            "zh": "对于普通家庭来说，养成购买前检查冰箱的习惯，也是一种简单而有效的办法。",
+            "pinyin": "Duìyú pǔtōng jiātíng lái shuō, yǎngchéng gòumǎi qián jiǎnchá bīngxiāng de xíguàn, yě shì yì zhǒng jiǎndān ér yǒuxiào de bànfǎ.",
+            "ja": "一般家庭にとっては、買い物前に冷蔵庫を確認する習慣を身につけることも、簡単で効果的な方法だ。"
+          }
+        },
+        {
+          "zh": "白白",
+          "pinyin": "báibái",
+          "ja": "無駄に",
+          "example": {
+            "zh": "减少食品浪费不仅能够降低经济成本，还可以避免在生产和运输过程中消耗的资源被白白浪费。",
+            "pinyin": "Jiǎnshǎo shípǐn làngfèi bùjǐn nénggòu jiàngdī jīngjì chéngběn, hái kěyǐ bìmiǎn zài shēngchǎn hé yùnshū guòchéng zhōng xiāohào de zīyuán bèi báibái làngfèi.",
+            "ja": "食品廃棄を減らすことは経済的コストを下げるだけでなく、生産や輸送で消費された資源が無駄になることも防げる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "食用",
+          "pinyin": "shíyòng",
+          "ja": "食用にする"
+        },
+        {
+          "zh": "接近",
+          "pinyin": "jiējìn",
+          "ja": "近づく"
+        },
+        {
+          "zh": "保质期",
+          "pinyin": "bǎozhìqī",
+          "ja": "品質保持期限"
+        },
+        {
+          "zh": "扔掉",
+          "pinyin": "rēngdiào",
+          "ja": "捨てる"
+        },
+        {
+          "zh": "浪费",
+          "pinyin": "làngfèi",
+          "ja": "浪費する"
+        },
+        {
+          "zh": "平台",
+          "pinyin": "píngtái",
+          "ja": "プラットフォーム"
+        },
+        {
+          "zh": "出售",
+          "pinyin": "chūshòu",
+          "ja": "販売する"
+        },
+        {
+          "zh": "剩余",
+          "pinyin": "shèngyú",
+          "ja": "余った"
+        },
+        {
+          "zh": "提前",
+          "pinyin": "tíqián",
+          "ja": "前もって"
+        },
+        {
+          "zh": "预约",
+          "pinyin": "yùyuē",
+          "ja": "予約する"
+        },
+        {
+          "zh": "领取",
+          "pinyin": "lǐngqǔ",
+          "ja": "受け取る"
+        },
+        {
+          "zh": "模式",
+          "pinyin": "móshì",
+          "ja": "仕組み"
+        },
+        {
+          "zh": "商家",
+          "pinyin": "shāngjiā",
+          "ja": "商店・事業者"
+        },
+        {
+          "zh": "挽回",
+          "pinyin": "wǎnhuí",
+          "ja": "取り戻す"
+        },
+        {
+          "zh": "损失",
+          "pinyin": "sǔnshī",
+          "ja": "損失"
+        },
+        {
+          "zh": "节省",
+          "pinyin": "jiéshěng",
+          "ja": "節約する"
+        },
+        {
+          "zh": "开支",
+          "pinyin": "kāizhī",
+          "ja": "出費"
+        },
+        {
+          "zh": "依靠",
+          "pinyin": "yīkào",
+          "ja": "頼る"
+        },
+        {
+          "zh": "降价",
+          "pinyin": "jiàngjià",
+          "ja": "値下げする"
+        },
+        {
+          "zh": "根本",
+          "pinyin": "gēnběn",
+          "ja": "根本"
+        },
+        {
+          "zh": "过剩",
+          "pinyin": "guòshèng",
+          "ja": "過剰"
+        },
+        {
+          "zh": "记录",
+          "pinyin": "jìlù",
+          "ja": "記録"
+        },
+        {
+          "zh": "因素",
+          "pinyin": "yīnsù",
+          "ja": "要因"
+        },
+        {
+          "zh": "预测",
+          "pinyin": "yùcè",
+          "ja": "予測する"
+        },
+        {
+          "zh": "采购",
+          "pinyin": "cǎigòu",
+          "ja": "仕入れる"
+        },
+        {
+          "zh": "调整",
+          "pinyin": "tiáozhěng",
+          "ja": "調整する"
+        },
+        {
+          "zh": "严格",
+          "pinyin": "yángé",
+          "ja": "厳格な"
+        },
+        {
+          "zh": "忽视",
+          "pinyin": "hūshì",
+          "ja": "軽視する"
+        },
+        {
+          "zh": "养成",
+          "pinyin": "yǎngchéng",
+          "ja": "身につける"
+        },
+        {
+          "zh": "白白",
+          "pinyin": "báibái",
+          "ja": "無駄に"
         }
       ]
     }
