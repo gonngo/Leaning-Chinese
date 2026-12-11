@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "batches": [
     {
       "date": "2026-11-23",
@@ -17253,6 +17253,257 @@
           "zh": "白白",
           "pinyin": "báibái",
           "ja": "無駄に"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-11",
+      "date": "2026-12-11",
+      "title": "ChatGPT · 海绵城市：让城市学会吸收雨水",
+      "sentences": [
+        {
+          "zh": "在城市里，下雨本来是一件很普通的事情，但暴雨有时会给居民的生活带来严重影响。",
+          "pinyin": "Zài chéngshì lǐ, xiàyǔ běnlái shì yí jiàn hěn pǔtōng de shìqing, dàn bàoyǔ yǒushí huì gěi jūmín de shēnghuó dàilái yánzhòng yǐngxiǎng.",
+          "ja": "都市では雨はごく普通のことだが、豪雨は時に住民の生活に深刻な影響を与える。"
+        },
+        {
+          "zh": "由于道路和建筑物覆盖了大量土地，雨水很难直接渗入地下。",
+          "pinyin": "Yóuyú dàolù hé jiànzhùwù fùgài le dàliàng tǔdì, yǔshuǐ hěn nán zhíjiē shènrù dìxià.",
+          "ja": "道路や建物が広い土地を覆っているため、雨水は地下に直接浸透しにくい。"
+        },
+        {
+          "zh": "当降雨量超过排水系统的处理能力时，街道上就可能出现积水。",
+          "pinyin": "Dāng jiàngyǔliàng chāoguò páishuǐ xìtǒng de chǔlǐ nénglì shí, jiēdào shàng jiù kěnéng chūxiàn jīshuǐ.",
+          "ja": "降雨量が排水システムの処理能力を超えると、道路に水がたまることがある。"
+        },
+        {
+          "zh": "为了解决这个问题，一种被称为海绵城市的设计理念逐渐受到重视。",
+          "pinyin": "Wèile jiějué zhège wèntí, yì zhǒng bèi chēngwéi hǎimián chéngshì de shèjì lǐniàn zhújiàn shòudào zhòngshì.",
+          "ja": "この問題を解決するため、スポンジ都市と呼ばれる設計理念が次第に重視されている。"
+        },
+        {
+          "zh": "它的核心思想是让城市像海绵一样吸收雨水，而不是立即把所有雨水排出去。",
+          "pinyin": "Tā de héxīn sīxiǎng shì ràng chéngshì xiàng hǎimián yíyàng xīshōu yǔshuǐ, ér bú shì lìjí bǎ suǒyǒu yǔshuǐ pái chūqu.",
+          "ja": "その中心的な考え方は、すべての雨水をすぐに排出するのではなく、都市がスポンジのように雨水を吸収することだ。"
+        },
+        {
+          "zh": "例如，城市可以增加绿地面积，利用植物和土壤暂时储存一部分雨水。",
+          "pinyin": "Lìrú, chéngshì kěyǐ zēngjiā lǜdì miànjī, lìyòng zhíwù hé tǔrǎng zànshí chǔcún yí bùfen yǔshuǐ.",
+          "ja": "例えば、都市は緑地面積を増やし、植物や土壌を利用して雨水の一部を一時的に蓄えることができる。"
+        },
+        {
+          "zh": "停车场也可以采用能够让水通过的特殊材料，从而减轻排水系统的负担。",
+          "pinyin": "Tíngchēchǎng yě kěyǐ cǎiyòng nénggòu ràng shuǐ tōngguò de tèshū cáiliào, cóng'ér jiǎnqīng páishuǐ xìtǒng de fùdān.",
+          "ja": "駐車場にも水を通す特殊な材料を採用することで、排水システムの負担を軽減できる。"
+        },
+        {
+          "zh": "收集起来的雨水经过适当处理后，还可以用于给植物浇水或清洗道路。",
+          "pinyin": "Shōují qǐlái de yǔshuǐ jīngguò shìdàng chǔlǐ hòu, hái kěyǐ yòngyú gěi zhíwù jiāoshuǐ huò qīngxǐ dàolù.",
+          "ja": "集めた雨水は適切な処理をした後、植物への水やりや道路の洗浄にも利用できる。"
+        },
+        {
+          "zh": "不过，这些设施的容量有限，遇到极端天气时，仍然需要传统的排水设施。",
+          "pinyin": "Búguò, zhèxiē shèshī de róngliàng yǒuxiàn, yùdào jíduān tiānqì shí, réngrán xūyào chuántǒng de páishuǐ shèshī.",
+          "ja": "ただし、これらの施設の容量には限りがあり、極端な気象条件では従来の排水施設も必要だ。"
+        },
+        {
+          "zh": "此外，如果缺乏定期维护，泥土和垃圾就可能堵塞通道，导致设施的效果下降。",
+          "pinyin": "Cǐwài, rúguǒ quēfá dìngqī wéihù, nítǔ hé lājī jiù kěnéng dǔsè tōngdào, dǎozhì shèshī de xiàoguǒ xiàjiàng.",
+          "ja": "さらに、定期的な維持管理が不足すると、泥やごみが通路を詰まらせ、施設の効果が低下する可能性がある。"
+        },
+        {
+          "zh": "因此，政府在制定建设计划时，不仅要考虑初期投资，还要评估长期的管理费用。",
+          "pinyin": "Yīncǐ, zhèngfǔ zài zhìdìng jiànshè jìhuà shí, bùjǐn yào kǎolǜ chūqī tóuzī, hái yào pínggū chángqī de guǎnlǐ fèiyòng.",
+          "ja": "そのため、政府は建設計画を策定する際、初期投資だけでなく長期的な管理費用も評価する必要がある。"
+        },
+        {
+          "zh": "建设更加适合人类生活的城市，需要我们尊重自然规律，并学会与自然环境协调发展。",
+          "pinyin": "Jiànshè gèngjiā shìhé rénlèi shēnghuó de chéngshì, xūyào wǒmen zūnzhòng zìrán guīlǜ, bìng xuéhuì yǔ zìrán huánjìng xiétiáo fāzhǎn.",
+          "ja": "人間の生活により適した都市をつくるには、自然の法則を尊重し、自然環境と調和して発展することを学ぶ必要がある。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "核心",
+          "pinyin": "héxīn",
+          "ja": "核心",
+          "example": {
+            "zh": "它的核心思想是让城市像海绵一样吸收雨水，而不是立即把所有雨水排出去。",
+            "pinyin": "Tā de héxīn sīxiǎng shì ràng chéngshì xiàng hǎimián yíyàng xīshōu yǔshuǐ, ér bú shì lìjí bǎ suǒyǒu yǔshuǐ pái chūqu.",
+            "ja": "その中心的な考え方は、すべての雨水をすぐに排出するのではなく、都市がスポンジのように雨水を吸収することだ。"
+          }
+        },
+        {
+          "zh": "绿地",
+          "pinyin": "lǜdì",
+          "ja": "緑地",
+          "example": {
+            "zh": "例如，城市可以增加绿地面积，利用植物和土壤暂时储存一部分雨水。",
+            "pinyin": "Lìrú, chéngshì kěyǐ zēngjiā lǜdì miànjī, lìyòng zhíwù hé tǔrǎng zànshí chǔcún yí bùfen yǔshuǐ.",
+            "ja": "例えば、都市は緑地面積を増やし、植物や土壌を利用して雨水の一部を一時的に蓄えることができる。"
+          }
+        },
+        {
+          "zh": "堵塞",
+          "pinyin": "dǔsè",
+          "ja": "詰まる、塞ぐ",
+          "example": {
+            "zh": "此外，如果缺乏定期维护，泥土和垃圾就可能堵塞通道，导致设施的效果下降。",
+            "pinyin": "Cǐwài, rúguǒ quēfá dìngqī wéihù, nítǔ hé lājī jiù kěnéng dǔsè tōngdào, dǎozhì shèshī de xiàoguǒ xiàjiàng.",
+            "ja": "さらに、定期的な維持管理が不足すると、泥やごみが通路を詰まらせ、施設の効果が低下する可能性がある。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "暴雨",
+          "pinyin": "bàoyǔ",
+          "ja": "豪雨"
+        },
+        {
+          "zh": "居民",
+          "pinyin": "jūmín",
+          "ja": "住民"
+        },
+        {
+          "zh": "严重",
+          "pinyin": "yánzhòng",
+          "ja": "深刻な"
+        },
+        {
+          "zh": "覆盖",
+          "pinyin": "fùgài",
+          "ja": "覆う"
+        },
+        {
+          "zh": "渗入",
+          "pinyin": "shènrù",
+          "ja": "浸透する"
+        },
+        {
+          "zh": "降雨量",
+          "pinyin": "jiàngyǔliàng",
+          "ja": "降雨量"
+        },
+        {
+          "zh": "排水",
+          "pinyin": "páishuǐ",
+          "ja": "排水"
+        },
+        {
+          "zh": "处理",
+          "pinyin": "chǔlǐ",
+          "ja": "処理する"
+        },
+        {
+          "zh": "积水",
+          "pinyin": "jīshuǐ",
+          "ja": "たまった水"
+        },
+        {
+          "zh": "海绵",
+          "pinyin": "hǎimián",
+          "ja": "スポンジ"
+        },
+        {
+          "zh": "理念",
+          "pinyin": "lǐniàn",
+          "ja": "理念"
+        },
+        {
+          "zh": "逐渐",
+          "pinyin": "zhújiàn",
+          "ja": "次第に"
+        },
+        {
+          "zh": "重视",
+          "pinyin": "zhòngshì",
+          "ja": "重視する"
+        },
+        {
+          "zh": "核心",
+          "pinyin": "héxīn",
+          "ja": "核心"
+        },
+        {
+          "zh": "吸收",
+          "pinyin": "xīshōu",
+          "ja": "吸収する"
+        },
+        {
+          "zh": "绿地",
+          "pinyin": "lǜdì",
+          "ja": "緑地"
+        },
+        {
+          "zh": "土壤",
+          "pinyin": "tǔrǎng",
+          "ja": "土壌"
+        },
+        {
+          "zh": "暂时",
+          "pinyin": "zànshí",
+          "ja": "一時的に"
+        },
+        {
+          "zh": "采用",
+          "pinyin": "cǎiyòng",
+          "ja": "採用する"
+        },
+        {
+          "zh": "减轻",
+          "pinyin": "jiǎnqīng",
+          "ja": "軽減する"
+        },
+        {
+          "zh": "收集",
+          "pinyin": "shōují",
+          "ja": "集める"
+        },
+        {
+          "zh": "设施",
+          "pinyin": "shèshī",
+          "ja": "施設"
+        },
+        {
+          "zh": "极端",
+          "pinyin": "jíduān",
+          "ja": "極端な"
+        },
+        {
+          "zh": "缺乏",
+          "pinyin": "quēfá",
+          "ja": "不足する"
+        },
+        {
+          "zh": "维护",
+          "pinyin": "wéihù",
+          "ja": "維持管理する"
+        },
+        {
+          "zh": "堵塞",
+          "pinyin": "dǔsè",
+          "ja": "詰まる、塞ぐ"
+        },
+        {
+          "zh": "导致",
+          "pinyin": "dǎozhì",
+          "ja": "引き起こす"
+        },
+        {
+          "zh": "制定",
+          "pinyin": "zhìdìng",
+          "ja": "制定する、策定する"
+        },
+        {
+          "zh": "评估",
+          "pinyin": "pínggū",
+          "ja": "評価する"
+        },
+        {
+          "zh": "协调",
+          "pinyin": "xiétiáo",
+          "ja": "調和する"
         }
       ]
     }
