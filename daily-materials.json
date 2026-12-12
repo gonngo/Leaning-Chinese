@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "batches": [
     {
       "date": "2026-11-23",
@@ -17504,6 +17504,312 @@
           "zh": "协调",
           "pinyin": "xiétiáo",
           "ja": "調和する"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-12",
+      "date": "2026-12-12",
+      "title": "ChatGPT · 如何避免确认偏误",
+      "sentences": [
+        {
+          "zh": "很多人在做决定时，习惯寻找支持自己观点的信息，却容易忽略不同的意见。",
+          "pinyin": "Hěn duō rén zài zuò juédìng shí, xíguàn xúnzhǎo zhīchí zìjǐ guāndiǎn de xìnxī, què róngyì hūlüè bùtóng de yìjiàn.",
+          "ja": "多くの人は意思決定の際、自分の考えを支持する情報を探し、異なる意見を見落としがちだ。"
+        },
+        {
+          "zh": "这种倾向被称为确认偏误，它可能影响我们的判断，使我们对自己的结论过于自信。",
+          "pinyin": "Zhè zhǒng qīngxiàng bèi chēngwéi quèrèn piānwù, tā kěnéng yǐngxiǎng wǒmen de pànduàn, shǐ wǒmen duì zìjǐ de jiélùn guòyú zìxìn.",
+          "ja": "この傾向は確証バイアスと呼ばれ、判断に影響し、自分の結論に自信を持ちすぎる原因になり得る。"
+        },
+        {
+          "zh": "例如，当一家企业的设备出现异常时，工程师可能根据过去的经验，首先怀疑某个零件出了问题。",
+          "pinyin": "Lìrú, dāng yì jiā qǐyè de shèbèi chūxiàn yìcháng shí, gōngchéngshī kěnéng gēnjù guòqù de jīngyàn, shǒuxiān huáiyí mǒu ge língjiàn chū le wèntí.",
+          "ja": "例えば企業の設備に異常が起きたとき、技術者は過去の経験から、まず特定の部品の不具合を疑うかもしれない。"
+        },
+        {
+          "zh": "如果他只收集符合这一假设的数据，就可能错过真正的故障原因。",
+          "pinyin": "Rúguǒ tā zhǐ shōují fúhé zhè yí jiǎshè de shùjù, jiù kěnéng cuòguò zhēnzhèng de gùzhàng yuányīn.",
+          "ja": "その仮説に合うデータだけを集めると、本当の故障原因を見逃す可能性がある。"
+        },
+        {
+          "zh": "为了避免这种情况，我们可以在分析问题之前，列出几种可能的解释，并分别寻找证据。",
+          "pinyin": "Wèile bìmiǎn zhè zhǒng qíngkuàng, wǒmen kěyǐ zài fēnxī wèntí zhīqián, lièchū jǐ zhǒng kěnéng de jiěshì, bìng fēnbié xúnzhǎo zhèngjù.",
+          "ja": "こうした状況を避けるため、問題を分析する前に複数の可能な説明を挙げ、それぞれの証拠を探すとよい。"
+        },
+        {
+          "zh": "更重要的是，主动思考什么样的证据能够证明自己的想法是错误的。",
+          "pinyin": "Gèng zhòngyào de shì, zhǔdòng sīkǎo shénme yàng de zhèngjù nénggòu zhèngmíng zìjǐ de xiǎngfǎ shì cuòwù de.",
+          "ja": "さらに重要なのは、どんな証拠があれば自分の考えが誤りだと証明できるかを積極的に考えることだ。"
+        },
+        {
+          "zh": "在团队讨论中，管理者也应该鼓励员工提出反对意见，而不是要求所有人保持一致。",
+          "pinyin": "Zài tuánduì tǎolùn zhōng, guǎnlǐzhě yě yīnggāi gǔlì yuángōng tíchū fǎnduì yìjiàn, ér bú shì yāoqiú suǒyǒu rén bǎochí yízhì.",
+          "ja": "チームの議論では、管理者も全員に同調を求めるのではなく、従業員が反対意見を出すことを奨励すべきだ。"
+        },
+        {
+          "zh": "当然，接受不同的意见并不意味着放弃自己的立场，而是愿意根据新的事实调整原来的判断。",
+          "pinyin": "Dāngrán, jiēshòu bùtóng de yìjiàn bìng bù yìwèizhe fàngqì zìjǐ de lìchǎng, ér shì yuànyì gēnjù xīn de shìshí tiáozhěng yuánlái de pànduàn.",
+          "ja": "もちろん異なる意見を受け入れることは、自分の立場を放棄することではなく、新しい事実に基づいて元の判断を修正する意思を持つことだ。"
+        },
+        {
+          "zh": "在日常生活中，无论是购买商品还是阅读新闻，我们都可以尝试比较不同来源的信息。",
+          "pinyin": "Zài rìcháng shēnghuó zhōng, wúlùn shì gòumǎi shāngpǐn háishi yuèdú xīnwén, wǒmen dōu kěyǐ chángshì bǐjiào bùtóng láiyuán de xìnxī.",
+          "ja": "日常生活でも、商品を買うときでもニュースを読むときでも、異なる情報源を比較してみることができる。"
+        },
+        {
+          "zh": "这种方法虽然需要额外的时间和精力，却有助于减少错误决定带来的损失。",
+          "pinyin": "Zhè zhǒng fāngfǎ suīrán xūyào éwài de shíjiān hé jīnglì, què yǒuzhùyú jiǎnshǎo cuòwù juédìng dàilái de sǔnshī.",
+          "ja": "この方法は余分な時間と労力を必要とするが、誤った決定による損失を減らすのに役立つ。"
+        },
+        {
+          "zh": "真正成熟的思考方式，不是永远坚持自己正确，而是能够在发现错误之后及时改变方向。",
+          "pinyin": "Zhēnzhèng chéngshú de sīkǎo fāngshì, bú shì yǒngyuǎn jiānchí zìjǐ zhèngquè, ér shì nénggòu zài fāxiàn cuòwù zhīhòu jíshí gǎibiàn fāngxiàng.",
+          "ja": "本当に成熟した思考法とは、自分が正しいと主張し続けることではなく、誤りに気づいた後、速やかに方向を変えられることだ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "决定",
+          "pinyin": "juédìng",
+          "ja": "決定",
+          "example": {
+            "zh": "很多人在做决定时，习惯寻找支持自己观点的信息，却容易忽略不同的意见。",
+            "pinyin": "Hěn duō rén zài zuò juédìng shí, xíguàn xúnzhǎo zhīchí zìjǐ guāndiǎn de xìnxī, què róngyì hūlüè bùtóng de yìjiàn.",
+            "ja": "多くの人は意思決定の際、自分の考えを支持する情報を探し、異なる意見を見落としがちだ。"
+          }
+        },
+        {
+          "zh": "支持",
+          "pinyin": "zhīchí",
+          "ja": "支持する",
+          "example": {
+            "zh": "很多人在做决定时，习惯寻找支持自己观点的信息，却容易忽略不同的意见。",
+            "pinyin": "Hěn duō rén zài zuò juédìng shí, xíguàn xúnzhǎo zhīchí zìjǐ guāndiǎn de xìnxī, què róngyì hūlüè bùtóng de yìjiàn.",
+            "ja": "多くの人は意思決定の際、自分の考えを支持する情報を探し、異なる意見を見落としがちだ。"
+          }
+        },
+        {
+          "zh": "结论",
+          "pinyin": "jiélùn",
+          "ja": "結論",
+          "example": {
+            "zh": "这种倾向被称为确认偏误，它可能影响我们的判断，使我们对自己的结论过于自信。",
+            "pinyin": "Zhè zhǒng qīngxiàng bèi chēngwéi quèrèn piānwù, tā kěnéng yǐngxiǎng wǒmen de pànduàn, shǐ wǒmen duì zìjǐ de jiélùn guòyú zìxìn.",
+            "ja": "この傾向は確証バイアスと呼ばれ、判断に影響し、自分の結論に自信を持ちすぎる原因になり得る。"
+          }
+        },
+        {
+          "zh": "过于",
+          "pinyin": "guòyú",
+          "ja": "過度に",
+          "example": {
+            "zh": "这种倾向被称为确认偏误，它可能影响我们的判断，使我们对自己的结论过于自信。",
+            "pinyin": "Zhè zhǒng qīngxiàng bèi chēngwéi quèrèn piānwù, tā kěnéng yǐngxiǎng wǒmen de pànduàn, shǐ wǒmen duì zìjǐ de jiélùn guòyú zìxìn.",
+            "ja": "この傾向は確証バイアスと呼ばれ、判断に影響し、自分の結論に自信を持ちすぎる原因になり得る。"
+          }
+        },
+        {
+          "zh": "自信",
+          "pinyin": "zìxìn",
+          "ja": "自信",
+          "example": {
+            "zh": "这种倾向被称为确认偏误，它可能影响我们的判断，使我们对自己的结论过于自信。",
+            "pinyin": "Zhè zhǒng qīngxiàng bèi chēngwéi quèrèn piānwù, tā kěnéng yǐngxiǎng wǒmen de pànduàn, shǐ wǒmen duì zìjǐ de jiélùn guòyú zìxìn.",
+            "ja": "この傾向は確証バイアスと呼ばれ、判断に影響し、自分の結論に自信を持ちすぎる原因になり得る。"
+          }
+        },
+        {
+          "zh": "经验",
+          "pinyin": "jīngyàn",
+          "ja": "経験",
+          "example": {
+            "zh": "例如，当一家企业的设备出现异常时，工程师可能根据过去的经验，首先怀疑某个零件出了问题。",
+            "pinyin": "Lìrú, dāng yì jiā qǐyè de shèbèi chūxiàn yìcháng shí, gōngchéngshī kěnéng gēnjù guòqù de jīngyàn, shǒuxiān huáiyí mǒu ge língjiàn chū le wèntí.",
+            "ja": "例えば企業の設備に異常が起きたとき、技術者は過去の経験から、まず特定の部品の不具合を疑うかもしれない。"
+          }
+        },
+        {
+          "zh": "数据",
+          "pinyin": "shùjù",
+          "ja": "データ",
+          "example": {
+            "zh": "如果他只收集符合这一假设的数据，就可能错过真正的故障原因。",
+            "pinyin": "Rúguǒ tā zhǐ shōují fúhé zhè yí jiǎshè de shùjù, jiù kěnéng cuòguò zhēnzhèng de gùzhàng yuányīn.",
+            "ja": "その仮説に合うデータだけを集めると、本当の故障原因を見逃す可能性がある。"
+          }
+        },
+        {
+          "zh": "错过",
+          "pinyin": "cuòguò",
+          "ja": "見逃す",
+          "example": {
+            "zh": "如果他只收集符合这一假设的数据，就可能错过真正的故障原因。",
+            "pinyin": "Rúguǒ tā zhǐ shōují fúhé zhè yí jiǎshè de shùjù, jiù kěnéng cuòguò zhēnzhèng de gùzhàng yuányīn.",
+            "ja": "その仮説に合うデータだけを集めると、本当の故障原因を見逃す可能性がある。"
+          }
+        },
+        {
+          "zh": "立场",
+          "pinyin": "lìchǎng",
+          "ja": "立場",
+          "example": {
+            "zh": "当然，接受不同的意见并不意味着放弃自己的立场，而是愿意根据新的事实调整原来的判断。",
+            "pinyin": "Dāngrán, jiēshòu bùtóng de yìjiàn bìng bù yìwèizhe fàngqì zìjǐ de lìchǎng, ér shì yuànyì gēnjù xīn de shìshí tiáozhěng yuánlái de pànduàn.",
+            "ja": "もちろん異なる意見を受け入れることは、自分の立場を放棄することではなく、新しい事実に基づいて元の判断を修正する意思を持つことだ。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "决定",
+          "pinyin": "juédìng",
+          "ja": "決定"
+        },
+        {
+          "zh": "支持",
+          "pinyin": "zhīchí",
+          "ja": "支持する"
+        },
+        {
+          "zh": "观点",
+          "pinyin": "guāndiǎn",
+          "ja": "見解"
+        },
+        {
+          "zh": "忽略",
+          "pinyin": "hūlüè",
+          "ja": "見落とす"
+        },
+        {
+          "zh": "倾向",
+          "pinyin": "qīngxiàng",
+          "ja": "傾向"
+        },
+        {
+          "zh": "确认偏误",
+          "pinyin": "quèrèn piānwù",
+          "ja": "確証バイアス"
+        },
+        {
+          "zh": "判断",
+          "pinyin": "pànduàn",
+          "ja": "判断"
+        },
+        {
+          "zh": "结论",
+          "pinyin": "jiélùn",
+          "ja": "結論"
+        },
+        {
+          "zh": "过于",
+          "pinyin": "guòyú",
+          "ja": "過度に"
+        },
+        {
+          "zh": "自信",
+          "pinyin": "zìxìn",
+          "ja": "自信"
+        },
+        {
+          "zh": "异常",
+          "pinyin": "yìcháng",
+          "ja": "異常"
+        },
+        {
+          "zh": "经验",
+          "pinyin": "jīngyàn",
+          "ja": "経験"
+        },
+        {
+          "zh": "怀疑",
+          "pinyin": "huáiyí",
+          "ja": "疑う"
+        },
+        {
+          "zh": "收集",
+          "pinyin": "shōují",
+          "ja": "収集する"
+        },
+        {
+          "zh": "符合",
+          "pinyin": "fúhé",
+          "ja": "合致する"
+        },
+        {
+          "zh": "假设",
+          "pinyin": "jiǎshè",
+          "ja": "仮説"
+        },
+        {
+          "zh": "数据",
+          "pinyin": "shùjù",
+          "ja": "データ"
+        },
+        {
+          "zh": "错过",
+          "pinyin": "cuòguò",
+          "ja": "見逃す"
+        },
+        {
+          "zh": "故障",
+          "pinyin": "gùzhàng",
+          "ja": "故障"
+        },
+        {
+          "zh": "避免",
+          "pinyin": "bìmiǎn",
+          "ja": "避ける"
+        },
+        {
+          "zh": "分别",
+          "pinyin": "fēnbié",
+          "ja": "それぞれ"
+        },
+        {
+          "zh": "证据",
+          "pinyin": "zhèngjù",
+          "ja": "証拠"
+        },
+        {
+          "zh": "主动",
+          "pinyin": "zhǔdòng",
+          "ja": "積極的に"
+        },
+        {
+          "zh": "证明",
+          "pinyin": "zhèngmíng",
+          "ja": "証明する"
+        },
+        {
+          "zh": "鼓励",
+          "pinyin": "gǔlì",
+          "ja": "奨励する"
+        },
+        {
+          "zh": "一致",
+          "pinyin": "yízhì",
+          "ja": "一致する"
+        },
+        {
+          "zh": "立场",
+          "pinyin": "lìchǎng",
+          "ja": "立場"
+        },
+        {
+          "zh": "来源",
+          "pinyin": "láiyuán",
+          "ja": "情報源"
+        },
+        {
+          "zh": "额外",
+          "pinyin": "éwài",
+          "ja": "追加の"
+        },
+        {
+          "zh": "成熟",
+          "pinyin": "chéngshú",
+          "ja": "成熟した"
         }
       ]
     }
