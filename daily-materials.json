@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "batches": [
     {
       "date": "2026-11-23",
@@ -17810,6 +17810,317 @@
           "zh": "成熟",
           "pinyin": "chéngshú",
           "ja": "成熟した"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-13",
+      "date": "2026-12-13",
+      "title": "ChatGPT · 低轨卫星：让互联网覆盖更多地区",
+      "sentences": [
+        {
+          "zh": "在现代社会，互联网已经成为人们获取信息、接受教育和开展商业活动的重要工具。",
+          "pinyin": "Zài xiàndài shèhuì, hùliánwǎng yǐjīng chéngwéi rénmen huòqǔ xìnxī, jiēshòu jiàoyù hé kāizhǎn shāngyè huódòng de zhòngyào gōngjù.",
+          "ja": "現代社会では、インターネットは情報を取得し、教育を受け、商業活動を展開するための重要な手段となっている。"
+        },
+        {
+          "zh": "然而，在一些偏远的山区、岛屿以及海洋上，稳定的网络连接仍然难以实现。",
+          "pinyin": "Rán'ér, zài yìxiē piānyuǎn de shānqū, dǎoyǔ yǐjí hǎiyáng shàng, wěndìng de wǎngluò liánjiē réngrán nányǐ shíxiàn.",
+          "ja": "しかし、一部の遠隔地の山間部や島々、海洋上では、安定したネットワーク接続の実現は依然として難しい。"
+        },
+        {
+          "zh": "近年来，随着航天技术的发展，低轨卫星通信逐渐成为解决这一问题的新途径。",
+          "pinyin": "Jìnnián lái, suízhe hángtiān jìshù de fāzhǎn, dīguǐ wèixīng tōngxìn zhújiàn chéngwéi jiějué zhè yì wèntí de xīn tújìng.",
+          "ja": "近年、宇宙技術の発展に伴い、低軌道衛星通信がこの問題を解決する新たな手段となりつつある。"
+        },
+        {
+          "zh": "与传统的高轨道通信卫星相比，低轨卫星距离地球表面更近，因此信号传输所需的时间更短。",
+          "pinyin": "Yǔ chuántǒng de gāo guǐdào tōngxìn wèixīng xiāngbǐ, dīguǐ wèixīng jùlí dìqiú biǎomiàn gèng jìn, yīncǐ xìnhào chuánshū suǒ xū de shíjiān gèng duǎn.",
+          "ja": "従来の高軌道通信衛星と比較すると、低軌道衛星は地球表面に近いため、信号の伝送に必要な時間が短い。"
+        },
+        {
+          "zh": "但是，由于每颗卫星能够覆盖的范围相对较小，企业需要发射大量卫星，并建立一个相互配合的通信网络。",
+          "pinyin": "Dànshì, yóuyú měi kē wèixīng nénggòu fùgài de fànwéi xiāngduì jiào xiǎo, qǐyè xūyào fāshè dàliàng wèixīng, bìng jiànlì yí ge xiānghù pèihé de tōngxìn wǎngluò.",
+          "ja": "しかし、衛星1基がカバーできる範囲は比較的狭いため、企業は多数の衛星を打ち上げ、互いに連携する通信ネットワークを構築する必要がある。"
+        },
+        {
+          "zh": "这种技术不仅能够为偏远地区提供网络服务，还可以在自然灾害发生后，为救援人员提供紧急通信支持。",
+          "pinyin": "Zhè zhǒng jìshù bùjǐn nénggòu wèi piānyuǎn dìqū tígōng wǎngluò fúwù, hái kěyǐ zài zìrán zāihài fāshēng hòu, wèi jiùyuán rényuán tígōng jǐnjí tōngxìn zhīchí.",
+          "ja": "この技術は遠隔地にネットサービスを提供できるだけでなく、自然災害の発生後に救助隊員へ緊急通信の支援も提供できる。"
+        },
+        {
+          "zh": "对于航运、农业和能源行业来说，卫星通信也具有广泛的应用潜力。",
+          "pinyin": "Duìyú hángyùn, nóngyè hé néngyuán hángyè lái shuō, wèixīng tōngxìn yě jùyǒu guǎngfàn de yìngyòng qiánlì.",
+          "ja": "海運、農業、エネルギー業界にとっても、衛星通信には幅広い応用の可能性がある。"
+        },
+        {
+          "zh": "例如，企业可以远程监测位于无人地区的设备，及时掌握设备的运行状态。",
+          "pinyin": "Lìrú, qǐyè kěyǐ yuǎnchéng jiāncè wèiyú wúrén dìqū de shèbèi, jíshí zhǎngwò shèbèi de yùnxíng zhuàngtài.",
+          "ja": "例えば企業は、無人地域にある設備を遠隔監視し、その運転状態を速やかに把握できる。"
+        },
+        {
+          "zh": "不过，大规模部署卫星也面临着成本、太空垃圾以及天文观测等方面的挑战。",
+          "pinyin": "Búguò, dà guīmó bùshǔ wèixīng yě miànlínzhe chéngběn, tàikōng lājī yǐjí tiānwén guāncè děng fāngmiàn de tiǎozhàn.",
+          "ja": "ただし、大規模な衛星配備は、コスト、宇宙ごみ、天体観測などの面で課題にも直面している。"
+        },
+        {
+          "zh": "如果失去控制的卫星与其他航天设备发生碰撞，就可能产生更多的碎片。",
+          "pinyin": "Rúguǒ shīqù kòngzhì de wèixīng yǔ qítā hángtiān shèbèi fāshēng pèngzhuàng, jiù kěnéng chǎnshēng gèng duō de suìpiàn.",
+          "ja": "制御を失った衛星がほかの宇宙機器と衝突すると、さらに多くの破片が発生する可能性がある。"
+        },
+        {
+          "zh": "因此，各国需要加强国际合作，制定合理的管理规则，并推动相关技术的改进。",
+          "pinyin": "Yīncǐ, gèguó xūyào jiāqiáng guójì hézuò, zhìdìng hélǐ de guǎnlǐ guīzé, bìng tuīdòng xiāngguān jìshù de gǎijìn.",
+          "ja": "そのため、各国は国際協力を強化し、合理的な管理規則を策定するとともに、関連技術の改善を推進する必要がある。"
+        },
+        {
+          "zh": "科技发展的价值，不仅在于突破技术限制，更在于能否以负责任的方式改善人类的生活。",
+          "pinyin": "Kējì fāzhǎn de jiàzhí, bùjǐn zàiyú tūpò jìshù xiànzhì, gèng zàiyú néngfǒu yǐ fù zérèn de fāngshì gǎishàn rénlèi de shēnghuó.",
+          "ja": "科学技術の発展の価値は、技術的な制約を突破することだけでなく、責任ある方法で人類の生活を改善できるかどうかにある。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "岛屿",
+          "pinyin": "dǎoyǔ",
+          "ja": "島々",
+          "example": {
+            "zh": "然而，在一些偏远的山区、岛屿以及海洋上，稳定的网络连接仍然难以实现。",
+            "pinyin": "Rán'ér, zài yìxiē piānyuǎn de shānqū, dǎoyǔ yǐjí hǎiyáng shàng, wěndìng de wǎngluò liánjiē réngrán nányǐ shíxiàn.",
+            "ja": "しかし、一部の遠隔地の山間部や島々、海洋上では、安定したネットワーク接続の実現は依然として難しい。"
+          }
+        },
+        {
+          "zh": "航天",
+          "pinyin": "hángtiān",
+          "ja": "宇宙飛行・宇宙開発",
+          "example": {
+            "zh": "近年来，随着航天技术的发展，低轨卫星通信逐渐成为解决这一问题的新途径。",
+            "pinyin": "Jìnnián lái, suízhe hángtiān jìshù de fāzhǎn, dīguǐ wèixīng tōngxìn zhújiàn chéngwéi jiějué zhè yì wèntí de xīn tújìng.",
+            "ja": "近年、宇宙技術の発展に伴い、低軌道衛星通信がこの問題を解決する新たな手段となりつつある。"
+          }
+        },
+        {
+          "zh": "轨道",
+          "pinyin": "guǐdào",
+          "ja": "軌道",
+          "example": {
+            "zh": "与传统的高轨道通信卫星相比，低轨卫星距离地球表面更近，因此信号传输所需的时间更短。",
+            "pinyin": "Yǔ chuántǒng de gāo guǐdào tōngxìn wèixīng xiāngbǐ, dīguǐ wèixīng jùlí dìqiú biǎomiàn gèng jìn, yīncǐ xìnhào chuánshū suǒ xū de shíjiān gèng duǎn.",
+            "ja": "従来の高軌道通信衛星と比較すると、低軌道衛星は地球表面に近いため、信号の伝送に必要な時間が短い。"
+          }
+        },
+        {
+          "zh": "途径",
+          "pinyin": "tújìng",
+          "ja": "手段、経路",
+          "example": {
+            "zh": "近年来，随着航天技术的发展，低轨卫星通信逐渐成为解决这一问题的新途径。",
+            "pinyin": "Jìnnián lái, suízhe hángtiān jìshù de fāzhǎn, dīguǐ wèixīng tōngxìn zhújiàn chéngwéi jiějué zhè yì wèntí de xīn tújìng.",
+            "ja": "近年、宇宙技術の発展に伴い、低軌道衛星通信がこの問題を解決する新たな手段となりつつある。"
+          }
+        },
+        {
+          "zh": "发射",
+          "pinyin": "fāshè",
+          "ja": "発射する",
+          "example": {
+            "zh": "但是，由于每颗卫星能够覆盖的范围相对较小，企业需要发射大量卫星，并建立一个相互配合的通信网络。",
+            "pinyin": "Dànshì, yóuyú měi kē wèixīng nénggòu fùgài de fànwéi xiāngduì jiào xiǎo, qǐyè xūyào fāshè dàliàng wèixīng, bìng jiànlì yí ge xiānghù pèihé de tōngxìn wǎngluò.",
+            "ja": "しかし、衛星1基がカバーできる範囲は比較的狭いため、企業は多数の衛星を打ち上げ、互いに連携する通信ネットワークを構築する必要がある。"
+          }
+        },
+        {
+          "zh": "广泛",
+          "pinyin": "guǎngfàn",
+          "ja": "幅広い",
+          "example": {
+            "zh": "对于航运、农业和能源行业来说，卫星通信也具有广泛的应用潜力。",
+            "pinyin": "Duìyú hángyùn, nóngyè hé néngyuán hángyè lái shuō, wèixīng tōngxìn yě jùyǒu guǎngfàn de yìngyòng qiánlì.",
+            "ja": "海運、農業、エネルギー業界にとっても、衛星通信には幅広い応用の可能性がある。"
+          }
+        },
+        {
+          "zh": "部署",
+          "pinyin": "bùshǔ",
+          "ja": "配備する",
+          "example": {
+            "zh": "不过，大规模部署卫星也面临着成本、太空垃圾以及天文观测等方面的挑战。",
+            "pinyin": "Búguò, dà guīmó bùshǔ wèixīng yě miànlínzhe chéngběn, tàikōng lājī yǐjí tiānwén guāncè děng fāngmiàn de tiǎozhàn.",
+            "ja": "ただし、大規模な衛星配備は、コスト、宇宙ごみ、天体観測などの面で課題にも直面している。"
+          }
+        },
+        {
+          "zh": "碎片",
+          "pinyin": "suìpiàn",
+          "ja": "破片",
+          "example": {
+            "zh": "如果失去控制的卫星与其他航天设备发生碰撞，就可能产生更多的碎片。",
+            "pinyin": "Rúguǒ shīqù kòngzhì de wèixīng yǔ qítā hángtiān shèbèi fāshēng pèngzhuàng, jiù kěnéng chǎnshēng gèng duō de suìpiàn.",
+            "ja": "制御を失った衛星がほかの宇宙機器と衝突すると、さらに多くの破片が発生する可能性がある。"
+          }
+        },
+        {
+          "zh": "突破",
+          "pinyin": "tūpò",
+          "ja": "突破する",
+          "example": {
+            "zh": "科技发展的价值，不仅在于突破技术限制，更在于能否以负责任的方式改善人类的生活。",
+            "pinyin": "Kējì fāzhǎn de jiàzhí, bùjǐn zàiyú tūpò jìshù xiànzhì, gèng zàiyú néngfǒu yǐ fù zérèn de fāngshì gǎishàn rénlèi de shēnghuó.",
+            "ja": "科学技術の発展の価値は、技術的な制約を突破することだけでなく、責任ある方法で人類の生活を改善できるかどうかにある。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "获取",
+          "pinyin": "huòqǔ",
+          "ja": "取得する"
+        },
+        {
+          "zh": "开展",
+          "pinyin": "kāizhǎn",
+          "ja": "展開する"
+        },
+        {
+          "zh": "偏远",
+          "pinyin": "piānyuǎn",
+          "ja": "遠く離れた"
+        },
+        {
+          "zh": "岛屿",
+          "pinyin": "dǎoyǔ",
+          "ja": "島々"
+        },
+        {
+          "zh": "稳定",
+          "pinyin": "wěndìng",
+          "ja": "安定した"
+        },
+        {
+          "zh": "连接",
+          "pinyin": "liánjiē",
+          "ja": "接続する"
+        },
+        {
+          "zh": "航天",
+          "pinyin": "hángtiān",
+          "ja": "宇宙飛行・宇宙開発"
+        },
+        {
+          "zh": "轨道",
+          "pinyin": "guǐdào",
+          "ja": "軌道"
+        },
+        {
+          "zh": "卫星",
+          "pinyin": "wèixīng",
+          "ja": "衛星"
+        },
+        {
+          "zh": "通信",
+          "pinyin": "tōngxìn",
+          "ja": "通信"
+        },
+        {
+          "zh": "途径",
+          "pinyin": "tújìng",
+          "ja": "手段、経路"
+        },
+        {
+          "zh": "信号",
+          "pinyin": "xìnhào",
+          "ja": "信号"
+        },
+        {
+          "zh": "传输",
+          "pinyin": "chuánshū",
+          "ja": "伝送する"
+        },
+        {
+          "zh": "覆盖",
+          "pinyin": "fùgài",
+          "ja": "覆う、カバーする"
+        },
+        {
+          "zh": "范围",
+          "pinyin": "fànwéi",
+          "ja": "範囲"
+        },
+        {
+          "zh": "发射",
+          "pinyin": "fāshè",
+          "ja": "発射する"
+        },
+        {
+          "zh": "配合",
+          "pinyin": "pèihé",
+          "ja": "連携する"
+        },
+        {
+          "zh": "灾害",
+          "pinyin": "zāihài",
+          "ja": "災害"
+        },
+        {
+          "zh": "救援",
+          "pinyin": "jiùyuán",
+          "ja": "救援"
+        },
+        {
+          "zh": "紧急",
+          "pinyin": "jǐnjí",
+          "ja": "緊急の"
+        },
+        {
+          "zh": "广泛",
+          "pinyin": "guǎngfàn",
+          "ja": "幅広い"
+        },
+        {
+          "zh": "潜力",
+          "pinyin": "qiánlì",
+          "ja": "潜在能力、可能性"
+        },
+        {
+          "zh": "远程",
+          "pinyin": "yuǎnchéng",
+          "ja": "遠隔の"
+        },
+        {
+          "zh": "监测",
+          "pinyin": "jiāncè",
+          "ja": "監視・測定する"
+        },
+        {
+          "zh": "部署",
+          "pinyin": "bùshǔ",
+          "ja": "配備する"
+        },
+        {
+          "zh": "面临",
+          "pinyin": "miànlín",
+          "ja": "直面する"
+        },
+        {
+          "zh": "碰撞",
+          "pinyin": "pèngzhuàng",
+          "ja": "衝突する"
+        },
+        {
+          "zh": "碎片",
+          "pinyin": "suìpiàn",
+          "ja": "破片"
+        },
+        {
+          "zh": "突破",
+          "pinyin": "tūpò",
+          "ja": "突破する"
+        },
+        {
+          "zh": "限制",
+          "pinyin": "xiànzhì",
+          "ja": "制限、制約"
         }
       ]
     }
