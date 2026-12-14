@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "batches": [
     {
       "date": "2026-11-23",
@@ -18121,6 +18121,267 @@
           "zh": "限制",
           "pinyin": "xiànzhì",
           "ja": "制限、制約"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-14",
+      "date": "2026-12-14",
+      "title": "ChatGPT · 电池的第二次生命",
+      "sentences": [
+        {
+          "zh": "随着电动汽车的普及，越来越多的家庭开始关注电池的使用寿命和更换成本。",
+          "pinyin": "Suízhe diàndòng qìchē de pǔjí, yuèláiyuè duō de jiātíng kāishǐ guānzhù diànchí de shǐyòng shòumìng hé gēnghuàn chéngběn.",
+          "ja": "電気自動車の普及に伴い、ますます多くの家庭が電池の寿命や交換費用に関心を持ち始めている。"
+        },
+        {
+          "zh": "当汽车电池的容量下降到一定程度时，它可能无法继续满足车辆对续航能力的要求。",
+          "pinyin": "Dāng qìchē diànchí de róngliàng xiàjiàng dào yídìng chéngdù shí, tā kěnéng wúfǎ jìxù mǎnzú chēliàng duì xùháng nénglì de yāoqiú.",
+          "ja": "自動車用電池の容量が一定程度まで低下すると、車両の航続性能に対する要求を満たせなくなることがある。"
+        },
+        {
+          "zh": "然而，这并不意味着电池已经完全失去利用价值。",
+          "pinyin": "Rán'ér, zhè bìng bù yìwèizhe diànchí yǐjīng wánquán shīqù lìyòng jiàzhí.",
+          "ja": "しかし、これは電池が利用価値を完全に失ったことを意味しない。"
+        },
+        {
+          "zh": "经过专业检测和安全评估，部分旧电池可以被重新组合，用于固定的储能设备。",
+          "pinyin": "Jīngguò zhuānyè jiǎncè hé ānquán pínggū, bùfen jiù diànchí kěyǐ bèi chóngxīn zǔhé, yòngyú gùdìng de chǔnéng shèbèi.",
+          "ja": "専門的な検査と安全評価を経て、一部の中古電池は再構成され、定置型蓄電設備に利用できる。"
+        },
+        {
+          "zh": "例如，工厂可以在电价较低的时候储存电能，并在用电高峰期间释放电能。",
+          "pinyin": "Lìrú, gōngchǎng kěyǐ zài diànjià jiào dī de shíhou chǔcún diànnéng, bìng zài yòngdiàn gāofēng qījiān shìfàng diànnéng.",
+          "ja": "例えば工場では、電気料金が安い時間帯に電力を蓄え、電力需要のピーク時に放出できる。"
+        },
+        {
+          "zh": "这种方式有助于降低用电成本，同时延长电池的实际使用期限。",
+          "pinyin": "Zhè zhǒng fāngshì yǒuzhùyú jiàngdī yòngdiàn chéngběn, tóngshí yáncháng diànchí de shíjì shǐyòng qīxiàn.",
+          "ja": "この方法は電力費の削減に役立つと同時に、電池の実際の使用期間を延ばす。"
+        },
+        {
+          "zh": "不过，不同电池的老化程度存在差异，管理不当可能带来安全风险。",
+          "pinyin": "Búguò, bùtóng diànchí de lǎohuà chéngdù cúnzài chāyì, guǎnlǐ búdàng kěnéng dàilái ānquán fēngxiǎn.",
+          "ja": "ただし、電池ごとに劣化の程度が異なり、不適切な管理は安全上のリスクをもたらす可能性がある。"
+        },
+        {
+          "zh": "因此，企业必须建立完善的监测系统，并定期检查设备的运行状态。",
+          "pinyin": "Yīncǐ, qǐyè bìxū jiànlì wánshàn de jiāncè xìtǒng, bìng dìngqī jiǎnchá shèbèi de yùnxíng zhuàngtài.",
+          "ja": "そのため、企業は十分に整備された監視システムを構築し、設備の運転状態を定期的に点検しなければならない。"
+        },
+        {
+          "zh": "如果电池不再适合继续使用，就应该通过正规的回收渠道处理。",
+          "pinyin": "Rúguǒ diànchí bú zài shìhé jìxù shǐyòng, jiù yīnggāi tōngguò zhèngguī de huíshōu qúdào chǔlǐ.",
+          "ja": "電池が継続使用に適さなくなったら、正規のリサイクルルートで処理すべきだ。"
+        },
+        {
+          "zh": "通过回收其中的金属材料，可以减少对天然资源的依赖。",
+          "pinyin": "Tōngguò huíshōu qízhōng de jīnshǔ cáiliào, kěyǐ jiǎnshǎo duì tiānrán zīyuán de yīlài.",
+          "ja": "含まれる金属材料を回収することで、天然資源への依存を減らせる。"
+        },
+        {
+          "zh": "从整个生命周期来看，企业需要综合考虑经济效益、环境影响和安全要求。",
+          "pinyin": "Cóng zhěnggè shēngmìng zhōuqī lái kàn, qǐyè xūyào zōnghé kǎolǜ jīngjì xiàoyì, huánjìng yǐngxiǎng hé ānquán yāoqiú.",
+          "ja": "ライフサイクル全体から見ると、企業は経済効果、環境への影響、安全要件を総合的に考慮する必要がある。"
+        },
+        {
+          "zh": "真正可持续的技术，不仅要提高产品的性能，还要思考产品退出市场之后的去向。",
+          "pinyin": "Zhēnzhèng kě chíxù de jìshù, bùjǐn yào tígāo chǎnpǐn de xìngnéng, hái yào sīkǎo chǎnpǐn tuìchū shìchǎng zhīhòu de qùxiàng.",
+          "ja": "真に持続可能な技術は、製品の性能を高めるだけでなく、市場から退いた後の行き先も考える必要がある。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "续航",
+          "pinyin": "xùháng",
+          "ja": "航続",
+          "example": {
+            "zh": "当汽车电池的容量下降到一定程度时，它可能无法继续满足车辆对续航能力的要求。",
+            "pinyin": "Dāng qìchē diànchí de róngliàng xiàjiàng dào yídìng chéngdù shí, tā kěnéng wúfǎ jìxù mǎnzú chēliàng duì xùháng nénglì de yāoqiú.",
+            "ja": "自動車用電池の容量が一定程度まで低下すると、車両の航続性能に対する要求を満たせなくなることがある。"
+          }
+        },
+        {
+          "zh": "组合",
+          "pinyin": "zǔhé",
+          "ja": "組み合わせる",
+          "example": {
+            "zh": "经过专业检测和安全评估，部分旧电池可以被重新组合，用于固定的储能设备。",
+            "pinyin": "Jīngguò zhuānyè jiǎncè hé ānquán pínggū, bùfen jiù diànchí kěyǐ bèi chóngxīn zǔhé, yòngyú gùdìng de chǔnéng shèbèi.",
+            "ja": "専門的な検査と安全評価を経て、一部の中古電池は再構成され、定置型蓄電設備に利用できる。"
+          }
+        },
+        {
+          "zh": "正规",
+          "pinyin": "zhèngguī",
+          "ja": "正規の",
+          "example": {
+            "zh": "如果电池不再适合继续使用，就应该通过正规的回收渠道处理。",
+            "pinyin": "Rúguǒ diànchí bú zài shìhé jìxù shǐyòng, jiù yīnggāi tōngguò zhèngguī de huíshōu qúdào chǔlǐ.",
+            "ja": "電池が継続使用に適さなくなったら、正規のリサイクルルートで処理すべきだ。"
+          }
+        },
+        {
+          "zh": "去向",
+          "pinyin": "qùxiàng",
+          "ja": "行き先",
+          "example": {
+            "zh": "真正可持续的技术，不仅要提高产品的性能，还要思考产品退出市场之后的去向。",
+            "pinyin": "Zhēnzhèng kě chíxù de jìshù, bùjǐn yào tígāo chǎnpǐn de xìngnéng, hái yào sīkǎo chǎnpǐn tuìchū shìchǎng zhīhòu de qùxiàng.",
+            "ja": "真に持続可能な技術は、製品の性能を高めるだけでなく、市場から退いた後の行き先も考える必要がある。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "普及",
+          "pinyin": "pǔjí",
+          "ja": "普及"
+        },
+        {
+          "zh": "关注",
+          "pinyin": "guānzhù",
+          "ja": "関心を持つ"
+        },
+        {
+          "zh": "寿命",
+          "pinyin": "shòumìng",
+          "ja": "寿命"
+        },
+        {
+          "zh": "更换",
+          "pinyin": "gēnghuàn",
+          "ja": "交換する"
+        },
+        {
+          "zh": "容量",
+          "pinyin": "róngliàng",
+          "ja": "容量"
+        },
+        {
+          "zh": "程度",
+          "pinyin": "chéngdù",
+          "ja": "程度"
+        },
+        {
+          "zh": "满足",
+          "pinyin": "mǎnzú",
+          "ja": "満たす"
+        },
+        {
+          "zh": "续航",
+          "pinyin": "xùháng",
+          "ja": "航続"
+        },
+        {
+          "zh": "意味着",
+          "pinyin": "yìwèizhe",
+          "ja": "意味する"
+        },
+        {
+          "zh": "检测",
+          "pinyin": "jiǎncè",
+          "ja": "検査する"
+        },
+        {
+          "zh": "评估",
+          "pinyin": "pínggū",
+          "ja": "評価する"
+        },
+        {
+          "zh": "组合",
+          "pinyin": "zǔhé",
+          "ja": "組み合わせる"
+        },
+        {
+          "zh": "固定",
+          "pinyin": "gùdìng",
+          "ja": "固定された"
+        },
+        {
+          "zh": "储能",
+          "pinyin": "chǔnéng",
+          "ja": "蓄エネルギー"
+        },
+        {
+          "zh": "高峰",
+          "pinyin": "gāofēng",
+          "ja": "ピーク"
+        },
+        {
+          "zh": "释放",
+          "pinyin": "shìfàng",
+          "ja": "放出する"
+        },
+        {
+          "zh": "延长",
+          "pinyin": "yáncháng",
+          "ja": "延長する"
+        },
+        {
+          "zh": "期限",
+          "pinyin": "qīxiàn",
+          "ja": "期限・期間"
+        },
+        {
+          "zh": "老化",
+          "pinyin": "lǎohuà",
+          "ja": "劣化"
+        },
+        {
+          "zh": "差异",
+          "pinyin": "chāyì",
+          "ja": "差異"
+        },
+        {
+          "zh": "风险",
+          "pinyin": "fēngxiǎn",
+          "ja": "リスク"
+        },
+        {
+          "zh": "完善",
+          "pinyin": "wánshàn",
+          "ja": "十分に整備された"
+        },
+        {
+          "zh": "监测",
+          "pinyin": "jiāncè",
+          "ja": "監視・測定する"
+        },
+        {
+          "zh": "定期",
+          "pinyin": "dìngqī",
+          "ja": "定期的に"
+        },
+        {
+          "zh": "正规",
+          "pinyin": "zhèngguī",
+          "ja": "正規の"
+        },
+        {
+          "zh": "回收",
+          "pinyin": "huíshōu",
+          "ja": "回収する"
+        },
+        {
+          "zh": "渠道",
+          "pinyin": "qúdào",
+          "ja": "ルート"
+        },
+        {
+          "zh": "依赖",
+          "pinyin": "yīlài",
+          "ja": "依存する"
+        },
+        {
+          "zh": "效益",
+          "pinyin": "xiàoyì",
+          "ja": "効果・利益"
+        },
+        {
+          "zh": "去向",
+          "pinyin": "qùxiàng",
+          "ja": "行き先"
         }
       ]
     }
