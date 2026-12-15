@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "batches": [
     {
       "date": "2026-11-23",
@@ -18382,6 +18382,287 @@
           "zh": "去向",
           "pinyin": "qùxiàng",
           "ja": "行き先"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-15",
+      "date": "2026-12-15",
+      "title": "ChatGPT · 用数字技术减少城市漏水",
+      "sentences": [
+        {
+          "zh": "在城市里，地下的供水管道虽然看不见，却承担着重要的任务。",
+          "pinyin": "Zài chéngshì lǐ, dìxià de gōngshuǐ guǎndào suīrán kàn bu jiàn, què chéngdānzhe zhòngyào de rènwu.",
+          "ja": "都市では地下の給水管は目に見えないが、重要な役割を担っている。"
+        },
+        {
+          "zh": "随着管道逐渐老化，一些地方可能发生漏水，造成水资源的浪费。",
+          "pinyin": "Suízhe guǎndào zhújiàn lǎohuà, yìxiē dìfang kěnéng fāshēng lòushuǐ, zàochéng shuǐ zīyuán de làngfèi.",
+          "ja": "管路が徐々に老朽化すると、一部で漏水が発生し、水資源の浪費につながることがある。"
+        },
+        {
+          "zh": "由于漏水往往发生在地下，工作人员很难及时发现问题。",
+          "pinyin": "Yóuyú lòushuǐ wǎngwǎng fāshēng zài dìxià, gōngzuò rényuán hěn nán jíshí fāxiàn wèntí.",
+          "ja": "漏水は地下で起こることが多いため、作業員が速やかに問題を発見するのは難しい。"
+        },
+        {
+          "zh": "为了提高管理效率，供水企业可以安装传感器，连续记录压力和流量的变化。",
+          "pinyin": "Wèile tígāo guǎnlǐ xiàolǜ, gōngshuǐ qǐyè kěyǐ ānzhuāng chuángǎnqì, liánxù jìlù yālì hé liúliàng de biànhuà.",
+          "ja": "管理効率を高めるため、給水事業者はセンサーを設置し、圧力と流量の変化を連続的に記録できる。"
+        },
+        {
+          "zh": "如果某个区域的夜间用水量突然增加，系统就可以发出警报。",
+          "pinyin": "Rúguǒ mǒu ge qūyù de yèjiān yòngshuǐliàng tūrán zēngjiā, xìtǒng jiù kěyǐ fāchū jǐngbào.",
+          "ja": "ある区域の夜間使用水量が突然増加すると、システムは警報を出すことができる。"
+        },
+        {
+          "zh": "不过，数据异常并不一定代表管道发生了故障，还需要进行现场调查。",
+          "pinyin": "Búguò, shùjù yìcháng bìng bù yídìng dàibiǎo guǎndào fāshēng le gùzhàng, hái xūyào jìnxíng xiànchǎng diàochá.",
+          "ja": "ただし、データの異常が必ずしも管路の故障を意味するわけではなく、現場調査も必要だ。"
+        },
+        {
+          "zh": "与全面更换管道相比，优先维修风险较高的部分，可以更合理地分配有限的资金。",
+          "pinyin": "Yǔ quánmiàn gēnghuàn guǎndào xiāngbǐ, yōuxiān wéixiū fēngxiǎn jiào gāo de bùfen, kěyǐ gèng hélǐ de fēnpèi yǒuxiàn de zījīn.",
+          "ja": "管路を全面交換する場合と比べ、リスクの高い部分を優先的に修繕すれば、限られた資金をより合理的に配分できる。"
+        },
+        {
+          "zh": "此外，减少漏水不仅能够节约水资源，还能降低输送自来水所消耗的能源。",
+          "pinyin": "Cǐwài, jiǎnshǎo lòushuǐ bùjǐn nénggòu jiéyuē shuǐ zīyuán, hái néng jiàngdī shūsòng zìláishuǐ suǒ xiāohào de néngyuán.",
+          "ja": "さらに、漏水を減らすことは水資源の節約だけでなく、水道水の輸送に消費されるエネルギーの削減にもつながる。"
+        },
+        {
+          "zh": "然而，数字技术无法完全代替经验丰富的维修人员。",
+          "pinyin": "Rán'ér, shùzì jìshù wúfǎ wánquán dàitì jīngyàn fēngfù de wéixiū rényuán.",
+          "ja": "しかし、デジタル技術は経験豊富な修繕作業員を完全に代替することはできない。"
+        },
+        {
+          "zh": "只有将技术与实际经验相结合，才能建立更加可靠的供水系统。",
+          "pinyin": "Zhǐyǒu jiāng jìshù yǔ shíjì jīngyàn xiāng jiéhé, cái néng jiànlì gèngjiā kěkào de gōngshuǐ xìtǒng.",
+          "ja": "技術と実際の経験を組み合わせてこそ、より信頼性の高い給水システムを構築できる。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "供水",
+          "pinyin": "gōngshuǐ",
+          "ja": "給水",
+          "example": {
+            "zh": "在城市里，地下的供水管道虽然看不见，却承担着重要的任务。",
+            "pinyin": "Zài chéngshì lǐ, dìxià de gōngshuǐ guǎndào suīrán kàn bu jiàn, què chéngdānzhe zhòngyào de rènwu.",
+            "ja": "都市では地下の給水管は目に見えないが、重要な役割を担っている。"
+          }
+        },
+        {
+          "zh": "漏水",
+          "pinyin": "lòushuǐ",
+          "ja": "漏水",
+          "example": {
+            "zh": "随着管道逐渐老化，一些地方可能发生漏水，造成水资源的浪费。",
+            "pinyin": "Suízhe guǎndào zhújiàn lǎohuà, yìxiē dìfang kěnéng fāshēng lòushuǐ, zàochéng shuǐ zīyuán de làngfèi.",
+            "ja": "管路が徐々に老朽化すると、一部で漏水が発生し、水資源の浪費につながることがある。"
+          }
+        },
+        {
+          "zh": "区域",
+          "pinyin": "qūyù",
+          "ja": "区域",
+          "example": {
+            "zh": "如果某个区域的夜间用水量突然增加，系统就可以发出警报。",
+            "pinyin": "Rúguǒ mǒu ge qūyù de yèjiān yòngshuǐliàng tūrán zēngjiā, xìtǒng jiù kěyǐ fāchū jǐngbào.",
+            "ja": "ある区域の夜間使用水量が突然増加すると、システムは警報を出すことができる。"
+          }
+        },
+        {
+          "zh": "夜间",
+          "pinyin": "yèjiān",
+          "ja": "夜間",
+          "example": {
+            "zh": "如果某个区域的夜间用水量突然增加，系统就可以发出警报。",
+            "pinyin": "Rúguǒ mǒu ge qūyù de yèjiān yòngshuǐliàng tūrán zēngjiā, xìtǒng jiù kěyǐ fāchū jǐngbào.",
+            "ja": "ある区域の夜間使用水量が突然増加すると、システムは警報を出すことができる。"
+          }
+        },
+        {
+          "zh": "调查",
+          "pinyin": "diàochá",
+          "ja": "調査",
+          "example": {
+            "zh": "不过，数据异常并不一定代表管道发生了故障，还需要进行现场调查。",
+            "pinyin": "Búguò, shùjù yìcháng bìng bù yídìng dàibiǎo guǎndào fāshēng le gùzhàng, hái xūyào jìnxíng xiànchǎng diàochá.",
+            "ja": "ただし、データの異常が必ずしも管路の故障を意味するわけではなく、現場調査も必要だ。"
+          }
+        },
+        {
+          "zh": "全面",
+          "pinyin": "quánmiàn",
+          "ja": "全面的に",
+          "example": {
+            "zh": "与全面更换管道相比，优先维修风险较高的部分，可以更合理地分配有限的资金。",
+            "pinyin": "Yǔ quánmiàn gēnghuàn guǎndào xiāngbǐ, yōuxiān wéixiū fēngxiǎn jiào gāo de bùfen, kěyǐ gèng hélǐ de fēnpèi yǒuxiàn de zījīn.",
+            "ja": "管路を全面交換する場合と比べ、リスクの高い部分を優先的に修繕すれば、限られた資金をより合理的に配分できる。"
+          }
+        },
+        {
+          "zh": "节约",
+          "pinyin": "jiéyuē",
+          "ja": "節約する",
+          "example": {
+            "zh": "此外，减少漏水不仅能够节约水资源，还能降低输送自来水所消耗的能源。",
+            "pinyin": "Cǐwài, jiǎnshǎo lòushuǐ bùjǐn nénggòu jiéyuē shuǐ zīyuán, hái néng jiàngdī shūsòng zìláishuǐ suǒ xiāohào de néngyuán.",
+            "ja": "さらに、漏水を減らすことは水資源の節約だけでなく、水道水の輸送に消費されるエネルギーの削減にもつながる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "供水",
+          "pinyin": "gōngshuǐ",
+          "ja": "給水"
+        },
+        {
+          "zh": "管道",
+          "pinyin": "guǎndào",
+          "ja": "管路"
+        },
+        {
+          "zh": "承担",
+          "pinyin": "chéngdān",
+          "ja": "担う"
+        },
+        {
+          "zh": "逐渐",
+          "pinyin": "zhújiàn",
+          "ja": "徐々に"
+        },
+        {
+          "zh": "老化",
+          "pinyin": "lǎohuà",
+          "ja": "老朽化"
+        },
+        {
+          "zh": "漏水",
+          "pinyin": "lòushuǐ",
+          "ja": "漏水"
+        },
+        {
+          "zh": "浪费",
+          "pinyin": "làngfèi",
+          "ja": "浪費"
+        },
+        {
+          "zh": "往往",
+          "pinyin": "wǎngwǎng",
+          "ja": "往々にして"
+        },
+        {
+          "zh": "及时",
+          "pinyin": "jíshí",
+          "ja": "速やかに"
+        },
+        {
+          "zh": "效率",
+          "pinyin": "xiàolǜ",
+          "ja": "効率"
+        },
+        {
+          "zh": "安装",
+          "pinyin": "ānzhuāng",
+          "ja": "設置する"
+        },
+        {
+          "zh": "传感器",
+          "pinyin": "chuángǎnqì",
+          "ja": "センサー"
+        },
+        {
+          "zh": "连续",
+          "pinyin": "liánxù",
+          "ja": "連続して"
+        },
+        {
+          "zh": "记录",
+          "pinyin": "jìlù",
+          "ja": "記録する"
+        },
+        {
+          "zh": "压力",
+          "pinyin": "yālì",
+          "ja": "圧力"
+        },
+        {
+          "zh": "流量",
+          "pinyin": "liúliàng",
+          "ja": "流量"
+        },
+        {
+          "zh": "区域",
+          "pinyin": "qūyù",
+          "ja": "区域"
+        },
+        {
+          "zh": "夜间",
+          "pinyin": "yèjiān",
+          "ja": "夜間"
+        },
+        {
+          "zh": "警报",
+          "pinyin": "jǐngbào",
+          "ja": "警報"
+        },
+        {
+          "zh": "异常",
+          "pinyin": "yìcháng",
+          "ja": "異常"
+        },
+        {
+          "zh": "故障",
+          "pinyin": "gùzhàng",
+          "ja": "故障"
+        },
+        {
+          "zh": "调查",
+          "pinyin": "diàochá",
+          "ja": "調査"
+        },
+        {
+          "zh": "全面",
+          "pinyin": "quánmiàn",
+          "ja": "全面的に"
+        },
+        {
+          "zh": "优先",
+          "pinyin": "yōuxiān",
+          "ja": "優先する"
+        },
+        {
+          "zh": "维修",
+          "pinyin": "wéixiū",
+          "ja": "修繕する"
+        },
+        {
+          "zh": "分配",
+          "pinyin": "fēnpèi",
+          "ja": "配分する"
+        },
+        {
+          "zh": "资金",
+          "pinyin": "zījīn",
+          "ja": "資金"
+        },
+        {
+          "zh": "节约",
+          "pinyin": "jiéyuē",
+          "ja": "節約する"
+        },
+        {
+          "zh": "消耗",
+          "pinyin": "xiāohào",
+          "ja": "消費する"
+        },
+        {
+          "zh": "可靠",
+          "pinyin": "kěkào",
+          "ja": "信頼できる"
         }
       ]
     }
