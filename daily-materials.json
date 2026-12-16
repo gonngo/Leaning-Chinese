@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-17",
   "batches": [
     {
       "date": "2026-11-23",
@@ -18663,6 +18663,618 @@
           "zh": "可靠",
           "pinyin": "kěkào",
           "ja": "信頼できる"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-16",
+      "date": "2026-12-16",
+      "title": "ChatGPT · 为什么企业需要保持适当的库存？",
+      "sentences": [
+        {
+          "zh": "在现代经济中，企业不仅需要提高生产效率，还需要合理地管理库存。",
+          "pinyin": "Zài xiàndài jīngjì zhōng, qǐyè bùjǐn xūyào tígāo shēngchǎn xiàolǜ, hái xūyào hélǐ de guǎnlǐ kùcún.",
+          "ja": "現代経済において、企業は生産効率を高めるだけでなく、合理的に在庫を管理する必要がある。"
+        },
+        {
+          "zh": "库存过多会占用大量资金，增加仓库的管理费用，甚至造成商品过期或价值下降。",
+          "pinyin": "Kùcún guòduō huì zhànyòng dàliàng zījīn, zēngjiā cāngkù de guǎnlǐ fèiyòng, shènzhì zàochéng shāngpǐn guòqī huò jiàzhí xiàjiàng.",
+          "ja": "在庫が多すぎると、多額の資金が拘束され、倉庫の管理費用が増加し、さらには商品の期限切れや価値の低下を引き起こす。"
+        },
+        {
+          "zh": "因此，许多企业希望通过准确预测市场需求，尽可能减少不必要的库存。",
+          "pinyin": "Yīncǐ, xǔduō qǐyè xīwàng tōngguò zhǔnquè yùcè shìchǎng xūqiú, jǐn kěnéng jiǎnshǎo bù bìyào de kùcún.",
+          "ja": "そのため、多くの企業は市場需要を正確に予測することで、不要な在庫をできる限り減らそうとしている。"
+        },
+        {
+          "zh": "然而，实际的市场需求经常发生变化，原材料的供应也可能受到各种因素的影响。",
+          "pinyin": "Rán'ér, shíjì de shìchǎng xūqiú jīngcháng fāshēng biànhuà, yuáncáiliào de gōngyìng yě kěnéng shòudào gèzhǒng yīnsù de yǐngxiǎng.",
+          "ja": "しかし、実際の市場需要は頻繁に変化し、原材料の供給もさまざまな要因の影響を受ける可能性がある。"
+        },
+        {
+          "zh": "例如，自然灾害、交通中断或国际贸易政策的变化，都可能导致原材料无法按时到达工厂。",
+          "pinyin": "Lìrú, zìrán zāihài, jiāotōng zhōngduàn huò guójì màoyì zhèngcè de biànhuà, dōu kěnéng dǎozhì yuáncáiliào wúfǎ ànshí dàodá gōngchǎng.",
+          "ja": "例えば、自然災害、交通の途絶、国際貿易政策の変化は、いずれも原材料が予定どおり工場に届かなくなる原因になり得る。"
+        },
+        {
+          "zh": "如果企业没有足够的备用库存，就可能被迫停止生产，并承担巨大的经济损失。",
+          "pinyin": "Rúguǒ qǐyè méiyǒu zúgòu de bèiyòng kùcún, jiù kěnéng bèipò tíngzhǐ shēngchǎn, bìng chéngdān jùdà de jīngjì sǔnshī.",
+          "ja": "企業に十分な予備在庫がなければ、生産停止を余儀なくされ、巨額の経済的損失を負う可能性がある。"
+        },
+        {
+          "zh": "为了应对这种不确定性，企业可以根据历史数据和供应周期，设定合理的安全库存。",
+          "pinyin": "Wèile yìngduì zhè zhǒng bù quèdìngxìng, qǐyè kěyǐ gēnjù lìshǐ shùjù hé gōngyìng zhōuqī, shèdìng hélǐ de ānquán kùcún.",
+          "ja": "このような不確実性に対応するため、企業は過去のデータと供給周期に基づいて、合理的な安全在庫を設定できる。"
+        },
+        {
+          "zh": "此外，与多个供应商建立长期合作关系，也有助于降低供应中断的风险。",
+          "pinyin": "Cǐwài, yǔ duō ge gōngyìngshāng jiànlì chángqī hézuò guānxì, yě yǒuzhùyú jiàngdī gōngyìng zhōngduàn de fēngxiǎn.",
+          "ja": "さらに、複数のサプライヤーと長期的な協力関係を築くことも、供給途絶のリスクを低減するのに役立つ。"
+        },
+        {
+          "zh": "近年来，数字技术的发展使企业能够实时掌握库存情况，并及时调整采购计划。",
+          "pinyin": "Jìnnián lái, shùzì jìshù de fāzhǎn shǐ qǐyè nénggòu shíshí zhǎngwò kùcún qíngkuàng, bìng jíshí tiáozhěng cǎigòu jìhuà.",
+          "ja": "近年、デジタル技術の発展により、企業は在庫状況をリアルタイムで把握し、調達計画を速やかに調整できるようになっている。"
+        },
+        {
+          "zh": "不过，再先进的预测技术也无法完全消除未来的不确定性。",
+          "pinyin": "Búguò, zài xiānjìn de yùcè jìshù yě wúfǎ wánquán xiāochú wèilái de bù quèdìngxìng.",
+          "ja": "ただし、どれほど先進的な予測技術でも、将来の不確実性を完全に取り除くことはできない。"
+        },
+        {
+          "zh": "企业真正需要追求的，并不是最低的库存水平，而是成本与供应稳定性之间的平衡。",
+          "pinyin": "Qǐyè zhēnzhèng xūyào zhuīqiú de, bìng bú shì zuì dī de kùcún shuǐpíng, ér shì chéngběn yǔ gōngyìng wěndìngxìng zhījiān de pínghéng.",
+          "ja": "企業が本当に追求すべきなのは、最低限の在庫水準ではなく、コストと供給安定性の間のバランスだ。"
+        },
+        {
+          "zh": "从长期来看，建立灵活而可靠的供应链，是提高企业竞争力的重要条件。",
+          "pinyin": "Cóng chángqī lái kàn, jiànlì línghuó ér kěkào de gōngyìngliàn, shì tígāo qǐyè jìngzhēnglì de zhòngyào tiáojiàn.",
+          "ja": "長期的に見ると、柔軟で信頼性の高いサプライチェーンを構築することは、企業の競争力を高めるための重要な条件だ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "费用",
+          "pinyin": "fèiyòng",
+          "ja": "費用",
+          "example": {
+            "zh": "库存过多会占用大量资金，增加仓库的管理费用，甚至造成商品过期或价值下降。",
+            "pinyin": "Kùcún guòduō huì zhànyòng dàliàng zījīn, zēngjiā cāngkù de guǎnlǐ fèiyòng, shènzhì zàochéng shāngpǐn guòqī huò jiàzhí xiàjiàng.",
+            "ja": "在庫が多すぎると、多額の資金が拘束され、倉庫の管理費用が増加し、さらには商品の期限切れや価値の低下を引き起こす。"
+          }
+        },
+        {
+          "zh": "供应",
+          "pinyin": "gōngyìng",
+          "ja": "供給する",
+          "example": {
+            "zh": "然而，实际的市场需求经常发生变化，原材料的供应也可能受到各种因素的影响。",
+            "pinyin": "Rán'ér, shíjì de shìchǎng xūqiú jīngcháng fāshēng biànhuà, yuáncáiliào de gōngyìng yě kěnéng shòudào gèzhǒng yīnsù de yǐngxiǎng.",
+            "ja": "しかし、実際の市場需要は頻繁に変化し、原材料の供給もさまざまな要因の影響を受ける可能性がある。"
+          }
+        },
+        {
+          "zh": "按时",
+          "pinyin": "ànshí",
+          "ja": "時間どおりに",
+          "example": {
+            "zh": "例如，自然灾害、交通中断或国际贸易政策的变化，都可能导致原材料无法按时到达工厂。",
+            "pinyin": "Lìrú, zìrán zāihài, jiāotōng zhōngduàn huò guójì màoyì zhèngcè de biànhuà, dōu kěnéng dǎozhì yuáncáiliào wúfǎ ànshí dàodá gōngchǎng.",
+            "ja": "例えば、自然災害、交通の途絶、国際貿易政策の変化は、いずれも原材料が予定どおり工場に届かなくなる原因になり得る。"
+          }
+        },
+        {
+          "zh": "不确定性",
+          "pinyin": "bù quèdìngxìng",
+          "ja": "不確実性",
+          "example": {
+            "zh": "为了应对这种不确定性，企业可以根据历史数据和供应周期，设定合理的安全库存。",
+            "pinyin": "Wèile yìngduì zhè zhǒng bù quèdìngxìng, qǐyè kěyǐ gēnjù lìshǐ shùjù hé gōngyìng zhōuqī, shèdìng hélǐ de ānquán kùcún.",
+            "ja": "このような不確実性に対応するため、企業は過去のデータと供給周期に基づいて、合理的な安全在庫を設定できる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "库存",
+          "pinyin": "kùcún",
+          "ja": "在庫"
+        },
+        {
+          "zh": "效率",
+          "pinyin": "xiàolǜ",
+          "ja": "効率"
+        },
+        {
+          "zh": "合理",
+          "pinyin": "hélǐ",
+          "ja": "合理的な"
+        },
+        {
+          "zh": "占用",
+          "pinyin": "zhànyòng",
+          "ja": "占有する、拘束する"
+        },
+        {
+          "zh": "资金",
+          "pinyin": "zījīn",
+          "ja": "資金"
+        },
+        {
+          "zh": "仓库",
+          "pinyin": "cāngkù",
+          "ja": "倉庫"
+        },
+        {
+          "zh": "费用",
+          "pinyin": "fèiyòng",
+          "ja": "費用"
+        },
+        {
+          "zh": "过期",
+          "pinyin": "guòqī",
+          "ja": "期限が切れる"
+        },
+        {
+          "zh": "准确",
+          "pinyin": "zhǔnquè",
+          "ja": "正確な"
+        },
+        {
+          "zh": "预测",
+          "pinyin": "yùcè",
+          "ja": "予測する"
+        },
+        {
+          "zh": "需求",
+          "pinyin": "xūqiú",
+          "ja": "需要"
+        },
+        {
+          "zh": "尽可能",
+          "pinyin": "jǐn kěnéng",
+          "ja": "できる限り"
+        },
+        {
+          "zh": "原材料",
+          "pinyin": "yuáncáiliào",
+          "ja": "原材料"
+        },
+        {
+          "zh": "供应",
+          "pinyin": "gōngyìng",
+          "ja": "供給する"
+        },
+        {
+          "zh": "因素",
+          "pinyin": "yīnsù",
+          "ja": "要因"
+        },
+        {
+          "zh": "中断",
+          "pinyin": "zhōngduàn",
+          "ja": "中断する、途絶する"
+        },
+        {
+          "zh": "贸易",
+          "pinyin": "màoyì",
+          "ja": "貿易"
+        },
+        {
+          "zh": "政策",
+          "pinyin": "zhèngcè",
+          "ja": "政策"
+        },
+        {
+          "zh": "按时",
+          "pinyin": "ànshí",
+          "ja": "時間どおりに"
+        },
+        {
+          "zh": "备用",
+          "pinyin": "bèiyòng",
+          "ja": "予備の"
+        },
+        {
+          "zh": "被迫",
+          "pinyin": "bèipò",
+          "ja": "～を余儀なくされる"
+        },
+        {
+          "zh": "承担",
+          "pinyin": "chéngdān",
+          "ja": "負担する"
+        },
+        {
+          "zh": "应对",
+          "pinyin": "yìngduì",
+          "ja": "対応する"
+        },
+        {
+          "zh": "不确定性",
+          "pinyin": "bù quèdìngxìng",
+          "ja": "不確実性"
+        },
+        {
+          "zh": "周期",
+          "pinyin": "zhōuqī",
+          "ja": "周期"
+        },
+        {
+          "zh": "供应商",
+          "pinyin": "gōngyìngshāng",
+          "ja": "サプライヤー"
+        },
+        {
+          "zh": "采购",
+          "pinyin": "cǎigòu",
+          "ja": "調達する"
+        },
+        {
+          "zh": "消除",
+          "pinyin": "xiāochú",
+          "ja": "取り除く"
+        },
+        {
+          "zh": "平衡",
+          "pinyin": "pínghéng",
+          "ja": "バランス"
+        },
+        {
+          "zh": "竞争力",
+          "pinyin": "jìngzhēnglì",
+          "ja": "競争力"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-17",
+      "date": "2026-12-17",
+      "title": "ChatGPT · 为什么教别人能提高自己的学习效率？",
+      "sentences": [
+        {
+          "zh": "很多人在学习新知识时，习惯反复阅读教材，并通过记忆来掌握内容。",
+          "pinyin": "Hěn duō rén zài xuéxí xīn zhīshi shí, xíguàn fǎnfù yuèdú jiàocái, bìng tōngguò jìyì lái zhǎngwò nèiróng.",
+          "ja": "多くの人は新しい知識を学ぶとき、教材を繰り返し読み、記憶することで内容を習得しようとする。"
+        },
+        {
+          "zh": "然而，能够记住一个概念，并不代表真正理解了它的原理。",
+          "pinyin": "Rán'ér, nénggòu jìzhù yí ge gàiniàn, bìng bù dàibiǎo zhēnzhèng lǐjiě le tā de yuánlǐ.",
+          "ja": "しかし、ある概念を覚えられることは、その原理を本当に理解したことを意味しない。"
+        },
+        {
+          "zh": "当我们尝试向别人解释某个复杂的问题时，往往会发现自己在理解上存在不足。",
+          "pinyin": "Dāng wǒmen chángshì xiàng biérén jiěshì mǒu ge fùzá de wèntí shí, wǎngwǎng huì fāxiàn zìjǐ zài lǐjiě shàng cúnzài bùzú.",
+          "ja": "複雑な問題を他人に説明しようとすると、自分の理解が不十分であることに気づく場合が多い。"
+        },
+        {
+          "zh": "为了让对方听懂，我们必须重新整理知识，明确各个概念之间的逻辑关系。",
+          "pinyin": "Wèile ràng duìfāng tīngdǒng, wǒmen bìxū chóngxīn zhěnglǐ zhīshi, míngquè gège gàiniàn zhījiān de luójí guānxì.",
+          "ja": "相手に理解してもらうためには、知識を整理し直し、それぞれの概念の論理的な関係を明確にしなければならない。"
+        },
+        {
+          "zh": "如果无法用简单的语言表达自己的想法，就应该进一步检查自己的理解是否准确。",
+          "pinyin": "Rúguǒ wúfǎ yòng jiǎndān de yǔyán biǎodá zìjǐ de xiǎngfǎ, jiù yīnggāi jìnyíbù jiǎnchá zìjǐ de lǐjiě shìfǒu zhǔnquè.",
+          "ja": "自分の考えを簡単な言葉で表現できない場合は、自分の理解が正確かどうかをさらに確認すべきだ。"
+        },
+        {
+          "zh": "此外，听众提出的问题也可能帮助我们发现以前没有注意到的细节。",
+          "pinyin": "Cǐwài, tīngzhòng tíchū de wèntí yě kěnéng bāngzhù wǒmen fāxiàn yǐqián méiyǒu zhùyì dào de xìjié.",
+          "ja": "さらに、聞き手からの質問によって、以前は気づかなかった細かな点を発見できることもある。"
+        },
+        {
+          "zh": "这种学习方式不仅适用于学校教育，也适用于企业内部的人才培养。",
+          "pinyin": "Zhè zhǒng xuéxí fāngshì bùjǐn shìyòng yú xuéxiào jiàoyù, yě shìyòng yú qǐyè nèibù de réncái péiyǎng.",
+          "ja": "この学習方法は学校教育だけでなく、企業内の人材育成にも適用できる。"
+        },
+        {
+          "zh": "例如，经验丰富的员工可以通过指导年轻员工，将个人经验转化为团队共同的知识。",
+          "pinyin": "Lìrú, jīngyàn fēngfù de yuángōng kěyǐ tōngguò zhǐdǎo niánqīng yuángōng, jiāng gèrén jīngyàn zhuǎnhuà wéi tuánduì gòngtóng de zhīshi.",
+          "ja": "例えば、経験豊富な従業員は若手社員を指導することで、個人の経験をチーム共通の知識へと変換できる。"
+        },
+        {
+          "zh": "在这个过程中，双方都有机会加深理解，并提高解决实际问题的能力。",
+          "pinyin": "Zài zhège guòchéng zhōng, shuāngfāng dōu yǒu jīhuì jiāshēn lǐjiě, bìng tígāo jiějué shíjì wèntí de nénglì.",
+          "ja": "この過程で双方が理解を深め、実際の問題を解決する能力を高める機会を得られる。"
+        },
+        {
+          "zh": "即使身边没有合适的听众，我们也可以想象自己正在向一个初学者讲解。",
+          "pinyin": "Jíshǐ shēnbiān méiyǒu héshì de tīngzhòng, wǒmen yě kěyǐ xiǎngxiàng zìjǐ zhèngzài xiàng yí ge chūxuézhě jiǎngjiě.",
+          "ja": "たとえ身近に適切な聞き手がいなくても、初心者に説明している自分を想像することができる。"
+        },
+        {
+          "zh": "通过不断发现不足、查找资料和修改解释，我们能够逐渐建立更加完整的知识体系。",
+          "pinyin": "Tōngguò búduàn fāxiàn bùzú, cházhǎo zīliào hé xiūgǎi jiěshì, wǒmen nénggòu zhújiàn jiànlì gèngjiā wánzhěng de zhīshi tǐxì.",
+          "ja": "不足している点を発見し、資料を調べ、説明を修正することを繰り返すことで、より完全な知識体系を徐々に構築できる。"
+        },
+        {
+          "zh": "学习的最终目的不是积累大量信息，而是能够灵活地运用知识，并将其传递给别人。",
+          "pinyin": "Xuéxí de zuìzhōng mùdì bú shì jīlěi dàliàng xìnxī, ér shì nénggòu línghuó de yùnyòng zhīshi, bìng jiāng qí chuándì gěi biérén.",
+          "ja": "学習の最終目的は大量の情報を蓄積することではなく、知識を柔軟に活用し、それを他人に伝えられるようになることだ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "教材",
+          "pinyin": "jiàocái",
+          "ja": "教材",
+          "example": {
+            "zh": "很多人在学习新知识时，习惯反复阅读教材，并通过记忆来掌握内容。",
+            "pinyin": "Hěn duō rén zài xuéxí xīn zhīshi shí, xíguàn fǎnfù yuèdú jiàocái, bìng tōngguò jìyì lái zhǎngwò nèiróng.",
+            "ja": "多くの人は新しい知識を学ぶとき、教材を繰り返し読み、記憶することで内容を習得しようとする。"
+          }
+        },
+        {
+          "zh": "原理",
+          "pinyin": "yuánlǐ",
+          "ja": "原理",
+          "example": {
+            "zh": "然而，能够记住一个概念，并不代表真正理解了它的原理。",
+            "pinyin": "Rán'ér, nénggòu jìzhù yí ge gàiniàn, bìng bù dàibiǎo zhēnzhèng lǐjiě le tā de yuánlǐ.",
+            "ja": "しかし、ある概念を覚えられることは、その原理を本当に理解したことを意味しない。"
+          }
+        },
+        {
+          "zh": "解释",
+          "pinyin": "jiěshì",
+          "ja": "説明する",
+          "example": {
+            "zh": "当我们尝试向别人解释某个复杂的问题时，往往会发现自己在理解上存在不足。",
+            "pinyin": "Dāng wǒmen chángshì xiàng biérén jiěshì mǒu ge fùzá de wèntí shí, wǎngwǎng huì fāxiàn zìjǐ zài lǐjiě shàng cúnzài bùzú.",
+            "ja": "複雑な問題を他人に説明しようとすると、自分の理解が不十分であることに気づく場合が多い。"
+          }
+        },
+        {
+          "zh": "进一步",
+          "pinyin": "jìnyíbù",
+          "ja": "さらに一歩進んで",
+          "example": {
+            "zh": "如果无法用简单的语言表达自己的想法，就应该进一步检查自己的理解是否准确。",
+            "pinyin": "Rúguǒ wúfǎ yòng jiǎndān de yǔyán biǎodá zìjǐ de xiǎngfǎ, jiù yīnggāi jìnyíbù jiǎnchá zìjǐ de lǐjiě shìfǒu zhǔnquè.",
+            "ja": "自分の考えを簡単な言葉で表現できない場合は、自分の理解が正確かどうかをさらに確認すべきだ。"
+          }
+        },
+        {
+          "zh": "听众",
+          "pinyin": "tīngzhòng",
+          "ja": "聞き手・聴衆",
+          "example": {
+            "zh": "此外，听众提出的问题也可能帮助我们发现以前没有注意到的细节。",
+            "pinyin": "Cǐwài, tīngzhòng tíchū de wèntí yě kěnéng bāngzhù wǒmen fāxiàn yǐqián méiyǒu zhùyì dào de xìjié.",
+            "ja": "さらに、聞き手からの質問によって、以前は気づかなかった細かな点を発見できることもある。"
+          }
+        },
+        {
+          "zh": "细节",
+          "pinyin": "xìjié",
+          "ja": "細部",
+          "example": {
+            "zh": "此外，听众提出的问题也可能帮助我们发现以前没有注意到的细节。",
+            "pinyin": "Cǐwài, tīngzhòng tíchū de wèntí yě kěnéng bāngzhù wǒmen fāxiàn yǐqián méiyǒu zhùyì dào de xìjié.",
+            "ja": "さらに、聞き手からの質問によって、以前は気づかなかった細かな点を発見できることもある。"
+          }
+        },
+        {
+          "zh": "适用",
+          "pinyin": "shìyòng",
+          "ja": "適用する",
+          "example": {
+            "zh": "这种学习方式不仅适用于学校教育，也适用于企业内部的人才培养。",
+            "pinyin": "Zhè zhǒng xuéxí fāngshì bùjǐn shìyòng yú xuéxiào jiàoyù, yě shìyòng yú qǐyè nèibù de réncái péiyǎng.",
+            "ja": "この学習方法は学校教育だけでなく、企業内の人材育成にも適用できる。"
+          }
+        },
+        {
+          "zh": "人才",
+          "pinyin": "réncái",
+          "ja": "人材",
+          "example": {
+            "zh": "这种学习方式不仅适用于学校教育，也适用于企业内部的人才培养。",
+            "pinyin": "Zhè zhǒng xuéxí fāngshì bùjǐn shìyòng yú xuéxiào jiàoyù, yě shìyòng yú qǐyè nèibù de réncái péiyǎng.",
+            "ja": "この学習方法は学校教育だけでなく、企業内の人材育成にも適用できる。"
+          }
+        },
+        {
+          "zh": "培养",
+          "pinyin": "péiyǎng",
+          "ja": "育成する",
+          "example": {
+            "zh": "这种学习方式不仅适用于学校教育，也适用于企业内部的人才培养。",
+            "pinyin": "Zhè zhǒng xuéxí fāngshì bùjǐn shìyòng yú xuéxiào jiàoyù, yě shìyòng yú qǐyè nèibù de réncái péiyǎng.",
+            "ja": "この学習方法は学校教育だけでなく、企業内の人材育成にも適用できる。"
+          }
+        },
+        {
+          "zh": "指导",
+          "pinyin": "zhǐdǎo",
+          "ja": "指導する",
+          "example": {
+            "zh": "例如，经验丰富的员工可以通过指导年轻员工，将个人经验转化为团队共同的知识。",
+            "pinyin": "Lìrú, jīngyàn fēngfù de yuángōng kěyǐ tōngguò zhǐdǎo niánqīng yuángōng, jiāng gèrén jīngyàn zhuǎnhuà wéi tuánduì gòngtóng de zhīshi.",
+            "ja": "例えば、経験豊富な従業員は若手社員を指導することで、個人の経験をチーム共通の知識へと変換できる。"
+          }
+        },
+        {
+          "zh": "双方",
+          "pinyin": "shuāngfāng",
+          "ja": "双方",
+          "example": {
+            "zh": "在这个过程中，双方都有机会加深理解，并提高解决实际问题的能力。",
+            "pinyin": "Zài zhège guòchéng zhōng, shuāngfāng dōu yǒu jīhuì jiāshēn lǐjiě, bìng tígāo jiějué shíjì wèntí de nénglì.",
+            "ja": "この過程で双方が理解を深め、実際の問題を解決する能力を高める機会を得られる。"
+          }
+        },
+        {
+          "zh": "加深",
+          "pinyin": "jiāshēn",
+          "ja": "深める",
+          "example": {
+            "zh": "在这个过程中，双方都有机会加深理解，并提高解决实际问题的能力。",
+            "pinyin": "Zài zhège guòchéng zhōng, shuāngfāng dōu yǒu jīhuì jiāshēn lǐjiě, bìng tígāo jiějué shíjì wèntí de nénglì.",
+            "ja": "この過程で双方が理解を深め、実際の問題を解決する能力を高める機会を得られる。"
+          }
+        },
+        {
+          "zh": "讲解",
+          "pinyin": "jiǎngjiě",
+          "ja": "解説する",
+          "example": {
+            "zh": "即使身边没有合适的听众，我们也可以想象自己正在向一个初学者讲解。",
+            "pinyin": "Jíshǐ shēnbiān méiyǒu héshì de tīngzhòng, wǒmen yě kěyǐ xiǎngxiàng zìjǐ zhèngzài xiàng yí ge chūxuézhě jiǎngjiě.",
+            "ja": "たとえ身近に適切な聞き手がいなくても、初心者に説明している自分を想像することができる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "反复",
+          "pinyin": "fǎnfù",
+          "ja": "繰り返し"
+        },
+        {
+          "zh": "教材",
+          "pinyin": "jiàocái",
+          "ja": "教材"
+        },
+        {
+          "zh": "记忆",
+          "pinyin": "jìyì",
+          "ja": "記憶する"
+        },
+        {
+          "zh": "掌握",
+          "pinyin": "zhǎngwò",
+          "ja": "習得する・把握する"
+        },
+        {
+          "zh": "概念",
+          "pinyin": "gàiniàn",
+          "ja": "概念"
+        },
+        {
+          "zh": "原理",
+          "pinyin": "yuánlǐ",
+          "ja": "原理"
+        },
+        {
+          "zh": "尝试",
+          "pinyin": "chángshì",
+          "ja": "試みる"
+        },
+        {
+          "zh": "解释",
+          "pinyin": "jiěshì",
+          "ja": "説明する"
+        },
+        {
+          "zh": "复杂",
+          "pinyin": "fùzá",
+          "ja": "複雑な"
+        },
+        {
+          "zh": "不足",
+          "pinyin": "bùzú",
+          "ja": "不足・不十分"
+        },
+        {
+          "zh": "整理",
+          "pinyin": "zhěnglǐ",
+          "ja": "整理する"
+        },
+        {
+          "zh": "明确",
+          "pinyin": "míngquè",
+          "ja": "明確にする"
+        },
+        {
+          "zh": "逻辑",
+          "pinyin": "luójí",
+          "ja": "論理"
+        },
+        {
+          "zh": "表达",
+          "pinyin": "biǎodá",
+          "ja": "表現する"
+        },
+        {
+          "zh": "进一步",
+          "pinyin": "jìnyíbù",
+          "ja": "さらに一歩進んで"
+        },
+        {
+          "zh": "准确",
+          "pinyin": "zhǔnquè",
+          "ja": "正確な"
+        },
+        {
+          "zh": "听众",
+          "pinyin": "tīngzhòng",
+          "ja": "聞き手・聴衆"
+        },
+        {
+          "zh": "细节",
+          "pinyin": "xìjié",
+          "ja": "細部"
+        },
+        {
+          "zh": "适用",
+          "pinyin": "shìyòng",
+          "ja": "適用する"
+        },
+        {
+          "zh": "人才",
+          "pinyin": "réncái",
+          "ja": "人材"
+        },
+        {
+          "zh": "培养",
+          "pinyin": "péiyǎng",
+          "ja": "育成する"
+        },
+        {
+          "zh": "指导",
+          "pinyin": "zhǐdǎo",
+          "ja": "指導する"
+        },
+        {
+          "zh": "转化",
+          "pinyin": "zhuǎnhuà",
+          "ja": "変換する"
+        },
+        {
+          "zh": "双方",
+          "pinyin": "shuāngfāng",
+          "ja": "双方"
+        },
+        {
+          "zh": "加深",
+          "pinyin": "jiāshēn",
+          "ja": "深める"
+        },
+        {
+          "zh": "讲解",
+          "pinyin": "jiǎngjiě",
+          "ja": "解説する"
+        },
+        {
+          "zh": "体系",
+          "pinyin": "tǐxì",
+          "ja": "体系"
+        },
+        {
+          "zh": "积累",
+          "pinyin": "jīlěi",
+          "ja": "蓄積する"
+        },
+        {
+          "zh": "运用",
+          "pinyin": "yùnyòng",
+          "ja": "活用する"
+        },
+        {
+          "zh": "传递",
+          "pinyin": "chuándì",
+          "ja": "伝達する"
         }
       ]
     }
