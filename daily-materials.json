@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "batches": [
     {
       "date": "2026-11-23",
@@ -19275,6 +19275,397 @@
           "zh": "传递",
           "pinyin": "chuándì",
           "ja": "伝達する"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-18",
+      "date": "2026-12-18",
+      "title": "ChatGPT · 二手服装与理性消费",
+      "sentences": [
+        {
+          "zh": "在许多城市，越来越多的人开始关注旧衣服的去向，因为服装消费给环境带来了不小的压力。",
+          "pinyin": "Zài xǔduō chéngshì, yuèláiyuè duō de rén kāishǐ guānzhù jiù yīfu de qùxiàng, yīnwèi fúzhuāng xiāofèi gěi huánjìng dàilái le bù xiǎo de yālì.",
+          "ja": "多くの都市で、衣料品の消費が環境にかなりの負荷を与えているため、古着の行き先に関心を持つ人が増えている。"
+        },
+        {
+          "zh": "为了吸引顾客，一些品牌不断推出新款服装，使消费者更容易产生购买的欲望。",
+          "pinyin": "Wèile xīyǐn gùkè, yìxiē pǐnpái búduàn tuīchū xīnkuǎn fúzhuāng, shǐ xiāofèizhě gèng róngyì chǎnshēng gòumǎi de yùwàng.",
+          "ja": "顧客を引きつけるため、一部のブランドは新作の服を次々と発売し、消費者の購買意欲を刺激している。"
+        },
+        {
+          "zh": "然而，价格便宜并不意味着生产这些衣服所需要的资源很少。",
+          "pinyin": "Rán'ér, jiàgé piányi bìng bù yìwèizhe shēngchǎn zhèxiē yīfu suǒ xūyào de zīyuán hěn shǎo.",
+          "ja": "しかし、価格が安いからといって、衣服の生産に必要な資源が少ないわけではない。"
+        },
+        {
+          "zh": "从原料的加工到产品的运输，每个环节都需要消耗能源，并可能产生污染。",
+          "pinyin": "Cóng yuánliào de jiāgōng dào chǎnpǐn de yùnshū, měi ge huánjié dōu xūyào xiāohào néngyuán, bìng kěnéng chǎnshēng wūrǎn.",
+          "ja": "原料の加工から製品の輸送まで、各工程でエネルギーが消費され、汚染が生じる可能性もある。"
+        },
+        {
+          "zh": "近年来，二手服装市场逐渐扩大，为消费者提供了更加多样的选择。",
+          "pinyin": "Jìnnián lái, èrshǒu fúzhuāng shìchǎng zhújiàn kuòdà, wèi xiāofèizhě tígōng le gèngjiā duōyàng de xuǎnzé.",
+          "ja": "近年、中古衣料品市場が徐々に拡大し、消費者により多様な選択肢を提供している。"
+        },
+        {
+          "zh": "人们可以通过网络平台出售不再需要的衣服，也可以用较低的价格购买质量不错的商品。",
+          "pinyin": "Rénmen kěyǐ tōngguò wǎngluò píngtái chūshòu bú zài xūyào de yīfu, yě kěyǐ yòng jiào dī de jiàgé gòumǎi zhìliàng búcuò de shāngpǐn.",
+          "ja": "人々はオンラインサービスを通じて不要になった服を売り、品質の良い商品を比較的安く購入することもできる。"
+        },
+        {
+          "zh": "不过，二手交易也面临着卫生、质量保证以及运输费用等方面的问题。",
+          "pinyin": "Búguò, èrshǒu jiāoyì yě miànlínzhe wèishēng, zhìliàng bǎozhèng yǐjí yùnshū fèiyòng děng fāngmiàn de wèntí.",
+          "ja": "ただし、中古品取引は衛生、品質保証、輸送費用などの課題にも直面している。"
+        },
+        {
+          "zh": "为了建立消费者的信任，商家需要准确描述商品的实际状况，并制定合理的退货规则。",
+          "pinyin": "Wèile jiànlì xiāofèizhě de xìnrèn, shāngjiā xūyào zhǔnquè miáoshù shāngpǐn de shíjì zhuàngkuàng, bìng zhìdìng hélǐ de tuìhuò guīzé.",
+          "ja": "消費者の信頼を得るため、販売業者は商品の実際の状態を正確に説明し、合理的な返品規則を定める必要がある。"
+        },
+        {
+          "zh": "对于生产企业来说，提高服装的耐用性，并提供维修服务，也是一种值得尝试的经营方式。",
+          "pinyin": "Duìyú shēngchǎn qǐyè lái shuō, tígāo fúzhuāng de nàiyòngxìng, bìng tígōng wéixiū fúwù, yě shì yì zhǒng zhíde chángshì de jīngyíng fāngshì.",
+          "ja": "製造企業にとって、衣服の耐久性を高め、修理サービスを提供することも、試す価値のある経営方法だ。"
+        },
+        {
+          "zh": "如果消费者只是因为二手商品便宜而购买更多衣服，那么这种消费方式未必能够减少浪费。",
+          "pinyin": "Rúguǒ xiāofèizhě zhǐshì yīnwèi èrshǒu shāngpǐn piányi ér gòumǎi gèng duō yīfu, nàme zhè zhǒng xiāofèi fāngshì wèibì nénggòu jiǎnshǎo làngfèi.",
+          "ja": "消費者が中古品の安さだけを理由にさらに多くの服を買うなら、その消費方法が必ずしも浪費を減らすとは限らない。"
+        },
+        {
+          "zh": "因此，在购买之前，我们不妨先考虑自己是否真的需要这件商品，以及能够使用多长时间。",
+          "pinyin": "Yīncǐ, zài gòumǎi zhīqián, wǒmen bùfáng xiān kǎolǜ zìjǐ shìfǒu zhēn de xūyào zhè jiàn shāngpǐn, yǐjí nénggòu shǐyòng duō cháng shíjiān.",
+          "ja": "だから購入前に、本当にその商品が必要なのか、どれくらい長く使えるのかを考えてみるとよい。"
+        },
+        {
+          "zh": "改变消费习惯并不要求我们放弃生活的乐趣，而是鼓励我们更加珍惜已经拥有的东西。",
+          "pinyin": "Gǎibiàn xiāofèi xíguàn bìng bù yāoqiú wǒmen fàngqì shēnghuó de lèqù, ér shì gǔlì wǒmen gèngjiā zhēnxī yǐjīng yōngyǒu de dōngxi.",
+          "ja": "消費習慣を変えることは生活の楽しみを諦めることを求めるのではなく、すでに持っている物をより大切にすることを促すものだ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "服装",
+          "pinyin": "fúzhuāng",
+          "ja": "衣料品",
+          "example": {
+            "zh": "在许多城市，越来越多的人开始关注旧衣服的去向，因为服装消费给环境带来了不小的压力。",
+            "pinyin": "Zài xǔduō chéngshì, yuèláiyuè duō de rén kāishǐ guānzhù jiù yīfu de qùxiàng, yīnwèi fúzhuāng xiāofèi gěi huánjìng dàilái le bù xiǎo de yālì.",
+            "ja": "多くの都市で、衣料品の消費が環境にかなりの負荷を与えているため、古着の行き先に関心を持つ人が増えている。"
+          }
+        },
+        {
+          "zh": "顾客",
+          "pinyin": "gùkè",
+          "ja": "顧客",
+          "example": {
+            "zh": "为了吸引顾客，一些品牌不断推出新款服装，使消费者更容易产生购买的欲望。",
+            "pinyin": "Wèile xīyǐn gùkè, yìxiē pǐnpái búduàn tuīchū xīnkuǎn fúzhuāng, shǐ xiāofèizhě gèng róngyì chǎnshēng gòumǎi de yùwàng.",
+            "ja": "顧客を引きつけるため、一部のブランドは新作の服を次々と発売し、消費者の購買意欲を刺激している。"
+          }
+        },
+        {
+          "zh": "品牌",
+          "pinyin": "pǐnpái",
+          "ja": "ブランド",
+          "example": {
+            "zh": "为了吸引顾客，一些品牌不断推出新款服装，使消费者更容易产生购买的欲望。",
+            "pinyin": "Wèile xīyǐn gùkè, yìxiē pǐnpái búduàn tuīchū xīnkuǎn fúzhuāng, shǐ xiāofèizhě gèng róngyì chǎnshēng gòumǎi de yùwàng.",
+            "ja": "顧客を引きつけるため、一部のブランドは新作の服を次々と発売し、消費者の購買意欲を刺激している。"
+          }
+        },
+        {
+          "zh": "推出",
+          "pinyin": "tuīchū",
+          "ja": "発売する",
+          "example": {
+            "zh": "为了吸引顾客，一些品牌不断推出新款服装，使消费者更容易产生购买的欲望。",
+            "pinyin": "Wèile xīyǐn gùkè, yìxiē pǐnpái búduàn tuīchū xīnkuǎn fúzhuāng, shǐ xiāofèizhě gèng róngyì chǎnshēng gòumǎi de yùwàng.",
+            "ja": "顧客を引きつけるため、一部のブランドは新作の服を次々と発売し、消費者の購買意欲を刺激している。"
+          }
+        },
+        {
+          "zh": "欲望",
+          "pinyin": "yùwàng",
+          "ja": "欲望",
+          "example": {
+            "zh": "为了吸引顾客，一些品牌不断推出新款服装，使消费者更容易产生购买的欲望。",
+            "pinyin": "Wèile xīyǐn gùkè, yìxiē pǐnpái búduàn tuīchū xīnkuǎn fúzhuāng, shǐ xiāofèizhě gèng róngyì chǎnshēng gòumǎi de yùwàng.",
+            "ja": "顧客を引きつけるため、一部のブランドは新作の服を次々と発売し、消費者の購買意欲を刺激している。"
+          }
+        },
+        {
+          "zh": "污染",
+          "pinyin": "wūrǎn",
+          "ja": "汚染",
+          "example": {
+            "zh": "从原料的加工到产品的运输，每个环节都需要消耗能源，并可能产生污染。",
+            "pinyin": "Cóng yuánliào de jiāgōng dào chǎnpǐn de yùnshū, měi ge huánjié dōu xūyào xiāohào néngyuán, bìng kěnéng chǎnshēng wūrǎn.",
+            "ja": "原料の加工から製品の輸送まで、各工程でエネルギーが消費され、汚染が生じる可能性もある。"
+          }
+        },
+        {
+          "zh": "二手",
+          "pinyin": "èrshǒu",
+          "ja": "中古の",
+          "example": {
+            "zh": "近年来，二手服装市场逐渐扩大，为消费者提供了更加多样的选择。",
+            "pinyin": "Jìnnián lái, èrshǒu fúzhuāng shìchǎng zhújiàn kuòdà, wèi xiāofèizhě tígōng le gèngjiā duōyàng de xuǎnzé.",
+            "ja": "近年、中古衣料品市場が徐々に拡大し、消費者により多様な選択肢を提供している。"
+          }
+        },
+        {
+          "zh": "扩大",
+          "pinyin": "kuòdà",
+          "ja": "拡大する",
+          "example": {
+            "zh": "近年来，二手服装市场逐渐扩大，为消费者提供了更加多样的选择。",
+            "pinyin": "Jìnnián lái, èrshǒu fúzhuāng shìchǎng zhújiàn kuòdà, wèi xiāofèizhě tígōng le gèngjiā duōyàng de xuǎnzé.",
+            "ja": "近年、中古衣料品市場が徐々に拡大し、消費者により多様な選択肢を提供している。"
+          }
+        },
+        {
+          "zh": "卫生",
+          "pinyin": "wèishēng",
+          "ja": "衛生",
+          "example": {
+            "zh": "不过，二手交易也面临着卫生、质量保证以及运输费用等方面的问题。",
+            "pinyin": "Búguò, èrshǒu jiāoyì yě miànlínzhe wèishēng, zhìliàng bǎozhèng yǐjí yùnshū fèiyòng děng fāngmiàn de wèntí.",
+            "ja": "ただし、中古品取引は衛生、品質保証、輸送費用などの課題にも直面している。"
+          }
+        },
+        {
+          "zh": "保证",
+          "pinyin": "bǎozhèng",
+          "ja": "保証する",
+          "example": {
+            "zh": "不过，二手交易也面临着卫生、质量保证以及运输费用等方面的问题。",
+            "pinyin": "Búguò, èrshǒu jiāoyì yě miànlínzhe wèishēng, zhìliàng bǎozhèng yǐjí yùnshū fèiyòng děng fāngmiàn de wèntí.",
+            "ja": "ただし、中古品取引は衛生、品質保証、輸送費用などの課題にも直面している。"
+          }
+        },
+        {
+          "zh": "描述",
+          "pinyin": "miáoshù",
+          "ja": "描写・説明する",
+          "example": {
+            "zh": "为了建立消费者的信任，商家需要准确描述商品的实际状况，并制定合理的退货规则。",
+            "pinyin": "Wèile jiànlì xiāofèizhě de xìnrèn, shāngjiā xūyào zhǔnquè miáoshù shāngpǐn de shíjì zhuàngkuàng, bìng zhìdìng hélǐ de tuìhuò guīzé.",
+            "ja": "消費者の信頼を得るため、販売業者は商品の実際の状態を正確に説明し、合理的な返品規則を定める必要がある。"
+          }
+        },
+        {
+          "zh": "状况",
+          "pinyin": "zhuàngkuàng",
+          "ja": "状態",
+          "example": {
+            "zh": "为了建立消费者的信任，商家需要准确描述商品的实际状况，并制定合理的退货规则。",
+            "pinyin": "Wèile jiànlì xiāofèizhě de xìnrèn, shāngjiā xūyào zhǔnquè miáoshù shāngpǐn de shíjì zhuàngkuàng, bìng zhìdìng hélǐ de tuìhuò guīzé.",
+            "ja": "消費者の信頼を得るため、販売業者は商品の実際の状態を正確に説明し、合理的な返品規則を定める必要がある。"
+          }
+        },
+        {
+          "zh": "退货",
+          "pinyin": "tuìhuò",
+          "ja": "返品する",
+          "example": {
+            "zh": "为了建立消费者的信任，商家需要准确描述商品的实际状况，并制定合理的退货规则。",
+            "pinyin": "Wèile jiànlì xiāofèizhě de xìnrèn, shāngjiā xūyào zhǔnquè miáoshù shāngpǐn de shíjì zhuàngkuàng, bìng zhìdìng hélǐ de tuìhuò guīzé.",
+            "ja": "消費者の信頼を得るため、販売業者は商品の実際の状態を正確に説明し、合理的な返品規則を定める必要がある。"
+          }
+        },
+        {
+          "zh": "耐用性",
+          "pinyin": "nàiyòngxìng",
+          "ja": "耐久性",
+          "example": {
+            "zh": "对于生产企业来说，提高服装的耐用性，并提供维修服务，也是一种值得尝试的经营方式。",
+            "pinyin": "Duìyú shēngchǎn qǐyè lái shuō, tígāo fúzhuāng de nàiyòngxìng, bìng tígōng wéixiū fúwù, yě shì yì zhǒng zhíde chángshì de jīngyíng fāngshì.",
+            "ja": "製造企業にとって、衣服の耐久性を高め、修理サービスを提供することも、試す価値のある経営方法だ。"
+          }
+        },
+        {
+          "zh": "未必",
+          "pinyin": "wèibì",
+          "ja": "必ずしも～とは限らない",
+          "example": {
+            "zh": "如果消费者只是因为二手商品便宜而购买更多衣服，那么这种消费方式未必能够减少浪费。",
+            "pinyin": "Rúguǒ xiāofèizhě zhǐshì yīnwèi èrshǒu shāngpǐn piányi ér gòumǎi gèng duō yīfu, nàme zhè zhǒng xiāofèi fāngshì wèibì nénggòu jiǎnshǎo làngfèi.",
+            "ja": "消費者が中古品の安さだけを理由にさらに多くの服を買うなら、その消費方法が必ずしも浪費を減らすとは限らない。"
+          }
+        },
+        {
+          "zh": "不妨",
+          "pinyin": "bùfáng",
+          "ja": "～してみるとよい",
+          "example": {
+            "zh": "因此，在购买之前，我们不妨先考虑自己是否真的需要这件商品，以及能够使用多长时间。",
+            "pinyin": "Yīncǐ, zài gòumǎi zhīqián, wǒmen bùfáng xiān kǎolǜ zìjǐ shìfǒu zhēn de xūyào zhè jiàn shāngpǐn, yǐjí nénggòu shǐyòng duō cháng shíjiān.",
+            "ja": "だから購入前に、本当にその商品が必要なのか、どれくらい長く使えるのかを考えてみるとよい。"
+          }
+        },
+        {
+          "zh": "珍惜",
+          "pinyin": "zhēnxī",
+          "ja": "大切にする",
+          "example": {
+            "zh": "改变消费习惯并不要求我们放弃生活的乐趣，而是鼓励我们更加珍惜已经拥有的东西。",
+            "pinyin": "Gǎibiàn xiāofèi xíguàn bìng bù yāoqiú wǒmen fàngqì shēnghuó de lèqù, ér shì gǔlì wǒmen gèngjiā zhēnxī yǐjīng yōngyǒu de dōngxi.",
+            "ja": "消費習慣を変えることは生活の楽しみを諦めることを求めるのではなく、すでに持っている物をより大切にすることを促すものだ。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "去向",
+          "pinyin": "qùxiàng",
+          "ja": "行き先"
+        },
+        {
+          "zh": "服装",
+          "pinyin": "fúzhuāng",
+          "ja": "衣料品"
+        },
+        {
+          "zh": "消费",
+          "pinyin": "xiāofèi",
+          "ja": "消費する"
+        },
+        {
+          "zh": "吸引",
+          "pinyin": "xīyǐn",
+          "ja": "引きつける"
+        },
+        {
+          "zh": "顾客",
+          "pinyin": "gùkè",
+          "ja": "顧客"
+        },
+        {
+          "zh": "品牌",
+          "pinyin": "pǐnpái",
+          "ja": "ブランド"
+        },
+        {
+          "zh": "推出",
+          "pinyin": "tuīchū",
+          "ja": "発売する"
+        },
+        {
+          "zh": "欲望",
+          "pinyin": "yùwàng",
+          "ja": "欲望"
+        },
+        {
+          "zh": "原料",
+          "pinyin": "yuánliào",
+          "ja": "原料"
+        },
+        {
+          "zh": "加工",
+          "pinyin": "jiāgōng",
+          "ja": "加工する"
+        },
+        {
+          "zh": "运输",
+          "pinyin": "yùnshū",
+          "ja": "輸送する"
+        },
+        {
+          "zh": "环节",
+          "pinyin": "huánjié",
+          "ja": "工程・段階"
+        },
+        {
+          "zh": "消耗",
+          "pinyin": "xiāohào",
+          "ja": "消費する"
+        },
+        {
+          "zh": "污染",
+          "pinyin": "wūrǎn",
+          "ja": "汚染"
+        },
+        {
+          "zh": "二手",
+          "pinyin": "èrshǒu",
+          "ja": "中古の"
+        },
+        {
+          "zh": "扩大",
+          "pinyin": "kuòdà",
+          "ja": "拡大する"
+        },
+        {
+          "zh": "平台",
+          "pinyin": "píngtái",
+          "ja": "プラットフォーム"
+        },
+        {
+          "zh": "出售",
+          "pinyin": "chūshòu",
+          "ja": "売却する"
+        },
+        {
+          "zh": "交易",
+          "pinyin": "jiāoyì",
+          "ja": "取引"
+        },
+        {
+          "zh": "卫生",
+          "pinyin": "wèishēng",
+          "ja": "衛生"
+        },
+        {
+          "zh": "保证",
+          "pinyin": "bǎozhèng",
+          "ja": "保証する"
+        },
+        {
+          "zh": "信任",
+          "pinyin": "xìnrèn",
+          "ja": "信頼"
+        },
+        {
+          "zh": "描述",
+          "pinyin": "miáoshù",
+          "ja": "描写・説明する"
+        },
+        {
+          "zh": "状况",
+          "pinyin": "zhuàngkuàng",
+          "ja": "状態"
+        },
+        {
+          "zh": "退货",
+          "pinyin": "tuìhuò",
+          "ja": "返品する"
+        },
+        {
+          "zh": "耐用性",
+          "pinyin": "nàiyòngxìng",
+          "ja": "耐久性"
+        },
+        {
+          "zh": "经营",
+          "pinyin": "jīngyíng",
+          "ja": "経営する"
+        },
+        {
+          "zh": "未必",
+          "pinyin": "wèibì",
+          "ja": "必ずしも～とは限らない"
+        },
+        {
+          "zh": "不妨",
+          "pinyin": "bùfáng",
+          "ja": "～してみるとよい"
+        },
+        {
+          "zh": "珍惜",
+          "pinyin": "zhēnxī",
+          "ja": "大切にする"
         }
       ]
     }
