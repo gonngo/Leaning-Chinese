@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "batches": [
     {
       "date": "2026-11-23",
@@ -19666,6 +19666,367 @@
           "zh": "珍惜",
           "pinyin": "zhēnxī",
           "ja": "大切にする"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-19",
+      "date": "2026-12-19",
+      "title": "ChatGPT · 如何让数字信息保存得更久？",
+      "sentences": [
+        {
+          "zh": "随着数字技术的发展，人们越来越习惯于使用电子设备保存照片、文件和重要资料。",
+          "pinyin": "Suízhe shùzì jìshù de fāzhǎn, rénmen yuèláiyuè xíguàn yú shǐyòng diànzǐ shèbèi bǎocún zhàopiàn, wénjiàn hé zhòngyào zīliào.",
+          "ja": "デジタル技術の発展に伴い、人々は電子機器を使って写真やファイル、重要な資料を保存することにますます慣れてきている。"
+        },
+        {
+          "zh": "与传统的纸质资料相比，数字文件不仅便于携带，而且能够快速复制和传播。",
+          "pinyin": "Yǔ chuántǒng de zhǐzhì zīliào xiāngbǐ, shùzì wénjiàn bùjǐn biànyú xiédài, érqiě nénggòu kuàisù fùzhì hé chuánbō.",
+          "ja": "従来の紙の資料と比較すると、デジタルファイルは持ち運びに便利なだけでなく、素早く複製して広めることもできる。"
+        },
+        {
+          "zh": "然而，数字信息并不像我们想象的那样能够永久保存。",
+          "pinyin": "Rán'ér, shùzì xìnxī bìng bú xiàng wǒmen xiǎngxiàng de nàyàng nénggòu yǒngjiǔ bǎocún.",
+          "ja": "しかし、デジタル情報は私たちが想像するように永久に保存できるわけではない。"
+        },
+        {
+          "zh": "如果存储设备发生故障，或者文件格式逐渐被淘汰，原本珍贵的资料就可能无法读取。",
+          "pinyin": "Rúguǒ cúnchǔ shèbèi fāshēng gùzhàng, huòzhě wénjiàn géshì zhújiàn bèi táotài, yuánběn zhēnguì de zīliào jiù kěnéng wúfǎ dúqǔ.",
+          "ja": "記憶装置が故障したり、ファイル形式が次第に廃れたりすると、もともと貴重だった資料が読み取れなくなる可能性がある。"
+        },
+        {
+          "zh": "即使将文件上传到云端，也不能完全避免数据丢失的风险。",
+          "pinyin": "Jíshǐ jiāng wénjiàn shàngchuán dào yúnduān, yě bù néng wánquán bìmiǎn shùjù diūshī de fēngxiǎn.",
+          "ja": "たとえファイルをクラウドにアップロードしても、データ消失のリスクを完全に回避できるわけではない。"
+        },
+        {
+          "zh": "例如，提供服务的企业可能停止运营，用户也可能因为忘记密码而无法登录自己的账户。",
+          "pinyin": "Lìrú, tígōng fúwù de qǐyè kěnéng tíngzhǐ yùnyíng, yònghù yě kěnéng yīnwèi wàngjì mìmǎ ér wúfǎ dēnglù zìjǐ de zhànghù.",
+          "ja": "例えば、サービスを提供する企業が運営を停止したり、利用者がパスワードを忘れて自分のアカウントにログインできなくなったりする可能性がある。"
+        },
+        {
+          "zh": "为了提高数据保存的可靠性，专家建议将重要文件分别保存在不同的设备和地点。",
+          "pinyin": "Wèile tígāo shùjù bǎocún de kěkàoxìng, zhuānjiā jiànyì jiāng zhòngyào wénjiàn fēnbié bǎocún zài bùtóng de shèbèi hé dìdiǎn.",
+          "ja": "データ保存の信頼性を高めるため、専門家は重要なファイルを異なる機器や場所に分けて保存することを勧めている。"
+        },
+        {
+          "zh": "此外，选择广泛使用的开放格式，有助于减少对特定软件的依赖。",
+          "pinyin": "Cǐwài, xuǎnzé guǎngfàn shǐyòng de kāifàng géshì, yǒuzhùyú jiǎnshǎo duì tèdìng ruǎnjiàn de yīlài.",
+          "ja": "さらに、広く使用されているオープンなファイル形式を選ぶことは、特定のソフトウェアへの依存を減らすのに役立つ。"
+        },
+        {
+          "zh": "对于企业来说，长期保存技术资料不仅是信息管理的问题，还关系到经验的传承。",
+          "pinyin": "Duìyú qǐyè lái shuō, chángqī bǎocún jìshù zīliào bùjǐn shì xìnxī guǎnlǐ de wèntí, hái guānxì dào jīngyàn de chuánchéng.",
+          "ja": "企業にとって、技術資料の長期保存は情報管理の問題であるだけでなく、経験の継承にも関係する。"
+        },
+        {
+          "zh": "如果缺乏统一的分类标准，即使保存了大量文件，员工也很难迅速找到所需要的信息。",
+          "pinyin": "Rúguǒ quēfá tǒngyī de fēnlèi biāozhǔn, jíshǐ bǎocún le dàliàng wénjiàn, yuángōng yě hěn nán xùnsù zhǎodào suǒ xūyào de xìnxī.",
+          "ja": "統一された分類基準がなければ、たとえ大量のファイルを保存していても、従業員が必要な情報を迅速に見つけることは難しい。"
+        },
+        {
+          "zh": "因此，定期检查备份文件，并及时更新存储方式，是数字信息管理中不可忽视的工作。",
+          "pinyin": "Yīncǐ, dìngqī jiǎnchá bèifèn wénjiàn, bìng jíshí gēngxīn cúnchǔ fāngshì, shì shùzì xìnxī guǎnlǐ zhōng bùkě hūshì de gōngzuò.",
+          "ja": "そのため、バックアップファイルを定期的に確認し、適時に保存方法を更新することは、デジタル情報管理において無視できない業務だ。"
+        },
+        {
+          "zh": "真正有价值的数字资料，不仅需要得到妥善保存，还应该能够被未来的人理解和利用。",
+          "pinyin": "Zhēnzhèng yǒu jiàzhí de shùzì zīliào, bùjǐn xūyào dédào tuǒshàn bǎocún, hái yīnggāi nénggòu bèi wèilái de rén lǐjiě hé lìyòng.",
+          "ja": "本当に価値のあるデジタル資料は、適切に保存されるだけでなく、未来の人々にも理解され、活用されるものであるべきだ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "数字",
+          "pinyin": "shùzì",
+          "ja": "デジタル・数字",
+          "example": {
+            "zh": "随着数字技术的发展，人们越来越习惯于使用电子设备保存照片、文件和重要资料。",
+            "pinyin": "Suízhe shùzì jìshù de fāzhǎn, rénmen yuèláiyuè xíguàn yú shǐyòng diànzǐ shèbèi bǎocún zhàopiàn, wénjiàn hé zhòngyào zīliào.",
+            "ja": "デジタル技術の発展に伴い、人々は電子機器を使って写真やファイル、重要な資料を保存することにますます慣れてきている。"
+          }
+        },
+        {
+          "zh": "纸质",
+          "pinyin": "zhǐzhì",
+          "ja": "紙媒体の",
+          "example": {
+            "zh": "与传统的纸质资料相比，数字文件不仅便于携带，而且能够快速复制和传播。",
+            "pinyin": "Yǔ chuántǒng de zhǐzhì zīliào xiāngbǐ, shùzì wénjiàn bùjǐn biànyú xiédài, érqiě nénggòu kuàisù fùzhì hé chuánbō.",
+            "ja": "従来の紙の資料と比較すると、デジタルファイルは持ち運びに便利なだけでなく、素早く複製して広めることもできる。"
+          }
+        },
+        {
+          "zh": "便于",
+          "pinyin": "biànyú",
+          "ja": "～するのに便利である",
+          "example": {
+            "zh": "与传统的纸质资料相比，数字文件不仅便于携带，而且能够快速复制和传播。",
+            "pinyin": "Yǔ chuántǒng de zhǐzhì zīliào xiāngbǐ, shùzì wénjiàn bùjǐn biànyú xiédài, érqiě nénggòu kuàisù fùzhì hé chuánbō.",
+            "ja": "従来の紙の資料と比較すると、デジタルファイルは持ち運びに便利なだけでなく、素早く複製して広めることもできる。"
+          }
+        },
+        {
+          "zh": "携带",
+          "pinyin": "xiédài",
+          "ja": "携帯する",
+          "example": {
+            "zh": "与传统的纸质资料相比，数字文件不仅便于携带，而且能够快速复制和传播。",
+            "pinyin": "Yǔ chuántǒng de zhǐzhì zīliào xiāngbǐ, shùzì wénjiàn bùjǐn biànyú xiédài, érqiě nénggòu kuàisù fùzhì hé chuánbō.",
+            "ja": "従来の紙の資料と比較すると、デジタルファイルは持ち運びに便利なだけでなく、素早く複製して広めることもできる。"
+          }
+        },
+        {
+          "zh": "复制",
+          "pinyin": "fùzhì",
+          "ja": "複製する",
+          "example": {
+            "zh": "与传统的纸质资料相比，数字文件不仅便于携带，而且能够快速复制和传播。",
+            "pinyin": "Yǔ chuántǒng de zhǐzhì zīliào xiāngbǐ, shùzì wénjiàn bùjǐn biànyú xiédài, érqiě nénggòu kuàisù fùzhì hé chuánbō.",
+            "ja": "従来の紙の資料と比較すると、デジタルファイルは持ち運びに便利なだけでなく、素早く複製して広めることもできる。"
+          }
+        },
+        {
+          "zh": "传播",
+          "pinyin": "chuánbō",
+          "ja": "伝播する・広める",
+          "example": {
+            "zh": "与传统的纸质资料相比，数字文件不仅便于携带，而且能够快速复制和传播。",
+            "pinyin": "Yǔ chuántǒng de zhǐzhì zīliào xiāngbǐ, shùzì wénjiàn bùjǐn biànyú xiédài, érqiě nénggòu kuàisù fùzhì hé chuánbō.",
+            "ja": "従来の紙の資料と比較すると、デジタルファイルは持ち運びに便利なだけでなく、素早く複製して広めることもできる。"
+          }
+        },
+        {
+          "zh": "存储",
+          "pinyin": "cúnchǔ",
+          "ja": "記憶・保存する",
+          "example": {
+            "zh": "如果存储设备发生故障，或者文件格式逐渐被淘汰，原本珍贵的资料就可能无法读取。",
+            "pinyin": "Rúguǒ cúnchǔ shèbèi fāshēng gùzhàng, huòzhě wénjiàn géshì zhújiàn bèi táotài, yuánběn zhēnguì de zīliào jiù kěnéng wúfǎ dúqǔ.",
+            "ja": "記憶装置が故障したり、ファイル形式が次第に廃れたりすると、もともと貴重だった資料が読み取れなくなる可能性がある。"
+          }
+        },
+        {
+          "zh": "格式",
+          "pinyin": "géshì",
+          "ja": "形式・フォーマット",
+          "example": {
+            "zh": "如果存储设备发生故障，或者文件格式逐渐被淘汰，原本珍贵的资料就可能无法读取。",
+            "pinyin": "Rúguǒ cúnchǔ shèbèi fāshēng gùzhàng, huòzhě wénjiàn géshì zhújiàn bèi táotài, yuánběn zhēnguì de zīliào jiù kěnéng wúfǎ dúqǔ.",
+            "ja": "記憶装置が故障したり、ファイル形式が次第に廃れたりすると、もともと貴重だった資料が読み取れなくなる可能性がある。"
+          }
+        },
+        {
+          "zh": "读取",
+          "pinyin": "dúqǔ",
+          "ja": "読み取る",
+          "example": {
+            "zh": "如果存储设备发生故障，或者文件格式逐渐被淘汰，原本珍贵的资料就可能无法读取。",
+            "pinyin": "Rúguǒ cúnchǔ shèbèi fāshēng gùzhàng, huòzhě wénjiàn géshì zhújiàn bèi táotài, yuánběn zhēnguì de zīliào jiù kěnéng wúfǎ dúqǔ.",
+            "ja": "記憶装置が故障したり、ファイル形式が次第に廃れたりすると、もともと貴重だった資料が読み取れなくなる可能性がある。"
+          }
+        },
+        {
+          "zh": "上传",
+          "pinyin": "shàngchuán",
+          "ja": "アップロードする",
+          "example": {
+            "zh": "即使将文件上传到云端，也不能完全避免数据丢失的风险。",
+            "pinyin": "Jíshǐ jiāng wénjiàn shàngchuán dào yúnduān, yě bù néng wánquán bìmiǎn shùjù diūshī de fēngxiǎn.",
+            "ja": "たとえファイルをクラウドにアップロードしても、データ消失のリスクを完全に回避できるわけではない。"
+          }
+        },
+        {
+          "zh": "丢失",
+          "pinyin": "diūshī",
+          "ja": "紛失する・消失する",
+          "example": {
+            "zh": "即使将文件上传到云端，也不能完全避免数据丢失的风险。",
+            "pinyin": "Jíshǐ jiāng wénjiàn shàngchuán dào yúnduān, yě bù néng wánquán bìmiǎn shùjù diūshī de fēngxiǎn.",
+            "ja": "たとえファイルをクラウドにアップロードしても、データ消失のリスクを完全に回避できるわけではない。"
+          }
+        },
+        {
+          "zh": "运营",
+          "pinyin": "yùnyíng",
+          "ja": "運営する",
+          "example": {
+            "zh": "例如，提供服务的企业可能停止运营，用户也可能因为忘记密码而无法登录自己的账户。",
+            "pinyin": "Lìrú, tígōng fúwù de qǐyè kěnéng tíngzhǐ yùnyíng, yònghù yě kěnéng yīnwèi wàngjì mìmǎ ér wúfǎ dēnglù zìjǐ de zhànghù.",
+            "ja": "例えば、サービスを提供する企業が運営を停止したり、利用者がパスワードを忘れて自分のアカウントにログインできなくなったりする可能性がある。"
+          }
+        },
+        {
+          "zh": "传承",
+          "pinyin": "chuánchéng",
+          "ja": "継承する",
+          "example": {
+            "zh": "对于企业来说，长期保存技术资料不仅是信息管理的问题，还关系到经验的传承。",
+            "pinyin": "Duìyú qǐyè lái shuō, chángqī bǎocún jìshù zīliào bùjǐn shì xìnxī guǎnlǐ de wèntí, hái guānxì dào jīngyàn de chuánchéng.",
+            "ja": "企業にとって、技術資料の長期保存は情報管理の問題であるだけでなく、経験の継承にも関係する。"
+          }
+        },
+        {
+          "zh": "妥善",
+          "pinyin": "tuǒshàn",
+          "ja": "適切に・万全に",
+          "example": {
+            "zh": "真正有价值的数字资料，不仅需要得到妥善保存，还应该能够被未来的人理解和利用。",
+            "pinyin": "Zhēnzhèng yǒu jiàzhí de shùzì zīliào, bùjǐn xūyào dédào tuǒshàn bǎocún, hái yīnggāi nénggòu bèi wèilái de rén lǐjiě hé lìyòng.",
+            "ja": "本当に価値のあるデジタル資料は、適切に保存されるだけでなく、未来の人々にも理解され、活用されるものであるべきだ。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "数字",
+          "pinyin": "shùzì",
+          "ja": "デジタル・数字"
+        },
+        {
+          "zh": "保存",
+          "pinyin": "bǎocún",
+          "ja": "保存する"
+        },
+        {
+          "zh": "纸质",
+          "pinyin": "zhǐzhì",
+          "ja": "紙媒体の"
+        },
+        {
+          "zh": "便于",
+          "pinyin": "biànyú",
+          "ja": "～するのに便利である"
+        },
+        {
+          "zh": "携带",
+          "pinyin": "xiédài",
+          "ja": "携帯する"
+        },
+        {
+          "zh": "复制",
+          "pinyin": "fùzhì",
+          "ja": "複製する"
+        },
+        {
+          "zh": "传播",
+          "pinyin": "chuánbō",
+          "ja": "伝播する・広める"
+        },
+        {
+          "zh": "永久",
+          "pinyin": "yǒngjiǔ",
+          "ja": "永久に"
+        },
+        {
+          "zh": "存储",
+          "pinyin": "cúnchǔ",
+          "ja": "記憶・保存する"
+        },
+        {
+          "zh": "故障",
+          "pinyin": "gùzhàng",
+          "ja": "故障"
+        },
+        {
+          "zh": "格式",
+          "pinyin": "géshì",
+          "ja": "形式・フォーマット"
+        },
+        {
+          "zh": "淘汰",
+          "pinyin": "táotài",
+          "ja": "淘汰する"
+        },
+        {
+          "zh": "珍贵",
+          "pinyin": "zhēnguì",
+          "ja": "貴重な"
+        },
+        {
+          "zh": "读取",
+          "pinyin": "dúqǔ",
+          "ja": "読み取る"
+        },
+        {
+          "zh": "上传",
+          "pinyin": "shàngchuán",
+          "ja": "アップロードする"
+        },
+        {
+          "zh": "云端",
+          "pinyin": "yúnduān",
+          "ja": "クラウド"
+        },
+        {
+          "zh": "避免",
+          "pinyin": "bìmiǎn",
+          "ja": "回避する"
+        },
+        {
+          "zh": "丢失",
+          "pinyin": "diūshī",
+          "ja": "紛失する・消失する"
+        },
+        {
+          "zh": "运营",
+          "pinyin": "yùnyíng",
+          "ja": "運営する"
+        },
+        {
+          "zh": "登录",
+          "pinyin": "dēnglù",
+          "ja": "ログインする"
+        },
+        {
+          "zh": "账户",
+          "pinyin": "zhànghù",
+          "ja": "アカウント"
+        },
+        {
+          "zh": "可靠性",
+          "pinyin": "kěkàoxìng",
+          "ja": "信頼性"
+        },
+        {
+          "zh": "广泛",
+          "pinyin": "guǎngfàn",
+          "ja": "広範囲に"
+        },
+        {
+          "zh": "特定",
+          "pinyin": "tèdìng",
+          "ja": "特定の"
+        },
+        {
+          "zh": "依赖",
+          "pinyin": "yīlài",
+          "ja": "依存する"
+        },
+        {
+          "zh": "传承",
+          "pinyin": "chuánchéng",
+          "ja": "継承する"
+        },
+        {
+          "zh": "缺乏",
+          "pinyin": "quēfá",
+          "ja": "不足する・欠ける"
+        },
+        {
+          "zh": "备份",
+          "pinyin": "bèifèn",
+          "ja": "バックアップ"
+        },
+        {
+          "zh": "忽视",
+          "pinyin": "hūshì",
+          "ja": "軽視する・見過ごす"
+        },
+        {
+          "zh": "妥善",
+          "pinyin": "tuǒshàn",
+          "ja": "適切に・万全に"
         }
       ]
     }
