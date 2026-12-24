@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "batches": [
     {
       "date": "2026-11-23",
@@ -20027,6 +20027,2002 @@
           "zh": "妥善",
           "pinyin": "tuǒshàn",
           "ja": "適切に・万全に"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-20",
+      "date": "2026-12-20",
+      "title": "ChatGPT · 为什么电力需求也需要灵活调整？",
+      "sentences": [
+        {
+          "zh": "在传统的电力系统中，发电企业通常根据用户的需求来调整发电量。",
+          "pinyin": "Zài chuántǒng de diànlì xìtǒng zhōng, fādiàn qǐyè tōngcháng gēnjù yònghù de xūqiú lái tiáozhěng fādiànliàng.",
+          "ja": "従来の電力システムでは、発電事業者は通常、利用者の需要に応じて発電量を調整する。"
+        },
+        {
+          "zh": "然而，随着太阳能和风能发电的发展，电力供应越来越容易受到天气条件的影响。",
+          "pinyin": "Rán'ér, suízhe tàiyángnéng hé fēngnéng fādiàn de fāzhǎn, diànlì gōngyìng yuèláiyuè róngyì shòudào tiānqì tiáojiàn de yǐngxiǎng.",
+          "ja": "しかし、太陽光発電や風力発電の発展に伴い、電力供給はますます気象条件の影響を受けやすくなっている。"
+        },
+        {
+          "zh": "在阳光充足的中午，太阳能发电量可能超过实际需求，而到了晚上，电力供应又可能出现不足。",
+          "pinyin": "Zài yángguāng chōngzú de zhōngwǔ, tàiyángnéng fādiànliàng kěnéng chāoguò shíjì xūqiú, ér dào le wǎnshang, diànlì gōngyìng yòu kěnéng chūxiàn bùzú.",
+          "ja": "日差しが十分な昼間には太陽光発電量が実際の需要を上回る可能性がある一方、夜になると電力供給が不足することもある。"
+        },
+        {
+          "zh": "为了缓解这种供需不平衡的问题，除了建设储能设施之外，还可以从需求侧采取措施。",
+          "pinyin": "Wèile huǎnjiě zhè zhǒng gōngxū bù pínghéng de wèntí, chúle jiànshè chǔnéng shèshī zhīwài, hái kěyǐ cóng xūqiúcè cǎiqǔ cuòshī.",
+          "ja": "このような需給の不均衡を緩和するため、蓄エネルギー設備を建設するだけでなく、需要側から対策を講じることもできる。"
+        },
+        {
+          "zh": "例如，工厂可以在电力供应充足的时段安排部分生产任务，并在用电高峰期间适当降低负荷。",
+          "pinyin": "Lìrú, gōngchǎng kěyǐ zài diànlì gōngyìng chōngzú de shíduàn ānpái bùfen shēngchǎn rènwu, bìng zài yòngdiàn gāofēng qījiān shìdàng jiàngdī fùhè.",
+          "ja": "例えば、工場は電力供給が十分な時間帯に一部の生産作業を割り当て、電力需要のピーク時には適度に負荷を下げることができる。"
+        },
+        {
+          "zh": "普通家庭也可以通过调整洗衣机和电动汽车的充电时间，减少高峰时段的用电需求。",
+          "pinyin": "Pǔtōng jiātíng yě kěyǐ tōngguò tiáozhěng xǐyījī hé diàndòng qìchē de chōngdiàn shíjiān, jiǎnshǎo gāofēng shíduàn de yòngdiàn xūqiú.",
+          "ja": "一般家庭でも、洗濯機の使用時間や電気自動車の充電時間を調整することで、ピーク時の電力需要を減らすことができる。"
+        },
+        {
+          "zh": "如果电价能够反映不同时段的供需状况，用户就更有动力主动改变用电习惯。",
+          "pinyin": "Rúguǒ diànjià nénggòu fǎnyìng bùtóng shíduàn de gōngxū zhuàngkuàng, yònghù jiù gèng yǒu dònglì zhǔdòng gǎibiàn yòngdiàn xíguàn.",
+          "ja": "電力価格が時間帯ごとの需給状況を反映できれば、利用者が自発的に電力使用の習慣を変える動機が強まる。"
+        },
+        {
+          "zh": "不过，并不是所有生产设备都能够随意停止或重新启动。",
+          "pinyin": "Búguò, bìng bú shì suǒyǒu shēngchǎn shèbèi dōu nénggòu suíyì tíngzhǐ huò chóngxīn qǐdòng.",
+          "ja": "ただし、すべての生産設備を自由に停止したり再起動したりできるわけではない。"
+        },
+        {
+          "zh": "企业在制定调整方案时，必须充分考虑生产安全、产品质量以及设备的运行限制。",
+          "pinyin": "Qǐyè zài zhìdìng tiáozhěng fāng'àn shí, bìxū chōngfèn kǎolǜ shēngchǎn ānquán, chǎnpǐn zhìliàng yǐjí shèbèi de yùnxíng xiànzhì.",
+          "ja": "企業は調整計画を策定する際、生産の安全性、製品品質、設備の運転上の制約を十分に考慮しなければならない。"
+        },
+        {
+          "zh": "借助智能控制系统，企业可以综合分析电价、生产计划和能源消耗，寻找更加经济的运行方式。",
+          "pinyin": "Jièzhù zhìnéng kòngzhì xìtǒng, qǐyè kěyǐ zōnghé fēnxī diànjià, shēngchǎn jìhuà hé néngyuán xiāohào, xúnzhǎo gèngjiā jīngjì de yùnxíng fāngshì.",
+          "ja": "スマート制御システムを活用することで、企業は電力価格、生産計画、エネルギー消費量を総合的に分析し、より経済的な運転方法を探すことができる。"
+        },
+        {
+          "zh": "这种管理模式不仅有助于降低用电成本，还能够促进可再生能源的有效利用。",
+          "pinyin": "Zhè zhǒng guǎnlǐ móshì bùjǐn yǒuzhùyú jiàngdī yòngdiàn chéngběn, hái nénggòu cùjìn kě zàishēng néngyuán de yǒuxiào lìyòng.",
+          "ja": "このような管理方式は、電力コストの削減に役立つだけでなく、再生可能エネルギーの有効活用も促進できる。"
+        },
+        {
+          "zh": "未来的能源管理将不再只是追求更低的能源消耗，而是更加重视能源使用的时间和灵活性。",
+          "pinyin": "Wèilái de néngyuán guǎnlǐ jiāng bú zài zhǐshì zhuīqiú gèng dī de néngyuán xiāohào, ér shì gèngjiā zhòngshì néngyuán shǐyòng de shíjiān hé línghuóxìng.",
+          "ja": "将来のエネルギー管理では、単にエネルギー消費量の削減を追求するだけでなく、エネルギーを使用する時間と柔軟性がより重視されるようになる。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "太阳能",
+          "pinyin": "tàiyángnéng",
+          "ja": "太陽エネルギー",
+          "example": {
+            "zh": "然而，随着太阳能和风能发电的发展，电力供应越来越容易受到天气条件的影响。",
+            "pinyin": "Rán'ér, suízhe tàiyángnéng hé fēngnéng fādiàn de fāzhǎn, diànlì gōngyìng yuèláiyuè róngyì shòudào tiānqì tiáojiàn de yǐngxiǎng.",
+            "ja": "しかし、太陽光発電や風力発電の発展に伴い、電力供給はますます気象条件の影響を受けやすくなっている。"
+          }
+        },
+        {
+          "zh": "风能",
+          "pinyin": "fēngnéng",
+          "ja": "風力エネルギー",
+          "example": {
+            "zh": "然而，随着太阳能和风能发电的发展，电力供应越来越容易受到天气条件的影响。",
+            "pinyin": "Rán'ér, suízhe tàiyángnéng hé fēngnéng fādiàn de fāzhǎn, diànlì gōngyìng yuèláiyuè róngyì shòudào tiānqì tiáojiàn de yǐngxiǎng.",
+            "ja": "しかし、太陽光発電や風力発電の発展に伴い、電力供給はますます気象条件の影響を受けやすくなっている。"
+          }
+        },
+        {
+          "zh": "超过",
+          "pinyin": "chāoguò",
+          "ja": "上回る",
+          "example": {
+            "zh": "在阳光充足的中午，太阳能发电量可能超过实际需求，而到了晚上，电力供应又可能出现不足。",
+            "pinyin": "Zài yángguāng chōngzú de zhōngwǔ, tàiyángnéng fādiànliàng kěnéng chāoguò shíjì xūqiú, ér dào le wǎnshang, diànlì gōngyìng yòu kěnéng chūxiàn bùzú.",
+            "ja": "日差しが十分な昼間には太陽光発電量が実際の需要を上回る可能性がある一方、夜になると電力供給が不足することもある。"
+          }
+        },
+        {
+          "zh": "缓解",
+          "pinyin": "huǎnjiě",
+          "ja": "緩和する",
+          "example": {
+            "zh": "为了缓解这种供需不平衡的问题，除了建设储能设施之外，还可以从需求侧采取措施。",
+            "pinyin": "Wèile huǎnjiě zhè zhǒng gōngxū bù pínghéng de wèntí, chúle jiànshè chǔnéng shèshī zhīwài, hái kěyǐ cóng xūqiúcè cǎiqǔ cuòshī.",
+            "ja": "このような需給の不均衡を緩和するため、蓄エネルギー設備を建設するだけでなく、需要側から対策を講じることもできる。"
+          }
+        },
+        {
+          "zh": "负荷",
+          "pinyin": "fùhè",
+          "ja": "負荷",
+          "example": {
+            "zh": "例如，工厂可以在电力供应充足的时段安排部分生产任务，并在用电高峰期间适当降低负荷。",
+            "pinyin": "Lìrú, gōngchǎng kěyǐ zài diànlì gōngyìng chōngzú de shíduàn ānpái bùfen shēngchǎn rènwu, bìng zài yòngdiàn gāofēng qījiān shìdàng jiàngdī fùhè.",
+            "ja": "例えば、工場は電力供給が十分な時間帯に一部の生産作業を割り当て、電力需要のピーク時には適度に負荷を下げることができる。"
+          }
+        },
+        {
+          "zh": "充电",
+          "pinyin": "chōngdiàn",
+          "ja": "充電する",
+          "example": {
+            "zh": "普通家庭也可以通过调整洗衣机和电动汽车的充电时间，减少高峰时段的用电需求。",
+            "pinyin": "Pǔtōng jiātíng yě kěyǐ tōngguò tiáozhěng xǐyījī hé diàndòng qìchē de chōngdiàn shíjiān, jiǎnshǎo gāofēng shíduàn de yòngdiàn xūqiú.",
+            "ja": "一般家庭でも、洗濯機の使用時間や電気自動車の充電時間を調整することで、ピーク時の電力需要を減らすことができる。"
+          }
+        },
+        {
+          "zh": "动力",
+          "pinyin": "dònglì",
+          "ja": "動機・原動力",
+          "example": {
+            "zh": "如果电价能够反映不同时段的供需状况，用户就更有动力主动改变用电习惯。",
+            "pinyin": "Rúguǒ diànjià nénggòu fǎnyìng bùtóng shíduàn de gōngxū zhuàngkuàng, yònghù jiù gèng yǒu dònglì zhǔdòng gǎibiàn yòngdiàn xíguàn.",
+            "ja": "電力価格が時間帯ごとの需給状況を反映できれば、利用者が自発的に電力使用の習慣を変える動機が強まる。"
+          }
+        },
+        {
+          "zh": "借助",
+          "pinyin": "jièzhù",
+          "ja": "～を活用して",
+          "example": {
+            "zh": "借助智能控制系统，企业可以综合分析电价、生产计划和能源消耗，寻找更加经济的运行方式。",
+            "pinyin": "Jièzhù zhìnéng kòngzhì xìtǒng, qǐyè kěyǐ zōnghé fēnxī diànjià, shēngchǎn jìhuà hé néngyuán xiāohào, xúnzhǎo gèngjiā jīngjì de yùnxíng fāngshì.",
+            "ja": "スマート制御システムを活用することで、企業は電力価格、生産計画、エネルギー消費量を総合的に分析し、より経済的な運転方法を探すことができる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "电力",
+          "pinyin": "diànlì",
+          "ja": "電力"
+        },
+        {
+          "zh": "发电",
+          "pinyin": "fādiàn",
+          "ja": "発電する"
+        },
+        {
+          "zh": "需求",
+          "pinyin": "xūqiú",
+          "ja": "需要"
+        },
+        {
+          "zh": "调整",
+          "pinyin": "tiáozhěng",
+          "ja": "調整する"
+        },
+        {
+          "zh": "太阳能",
+          "pinyin": "tàiyángnéng",
+          "ja": "太陽エネルギー"
+        },
+        {
+          "zh": "风能",
+          "pinyin": "fēngnéng",
+          "ja": "風力エネルギー"
+        },
+        {
+          "zh": "供应",
+          "pinyin": "gōngyìng",
+          "ja": "供給する"
+        },
+        {
+          "zh": "充足",
+          "pinyin": "chōngzú",
+          "ja": "十分な"
+        },
+        {
+          "zh": "超过",
+          "pinyin": "chāoguò",
+          "ja": "上回る"
+        },
+        {
+          "zh": "缓解",
+          "pinyin": "huǎnjiě",
+          "ja": "緩和する"
+        },
+        {
+          "zh": "供需",
+          "pinyin": "gōngxū",
+          "ja": "需給"
+        },
+        {
+          "zh": "平衡",
+          "pinyin": "pínghéng",
+          "ja": "バランス"
+        },
+        {
+          "zh": "储能",
+          "pinyin": "chǔnéng",
+          "ja": "エネルギー貯蔵"
+        },
+        {
+          "zh": "设施",
+          "pinyin": "shèshī",
+          "ja": "施設・設備"
+        },
+        {
+          "zh": "采取",
+          "pinyin": "cǎiqǔ",
+          "ja": "採用する・講じる"
+        },
+        {
+          "zh": "措施",
+          "pinyin": "cuòshī",
+          "ja": "対策・措置"
+        },
+        {
+          "zh": "时段",
+          "pinyin": "shíduàn",
+          "ja": "時間帯"
+        },
+        {
+          "zh": "高峰",
+          "pinyin": "gāofēng",
+          "ja": "ピーク"
+        },
+        {
+          "zh": "负荷",
+          "pinyin": "fùhè",
+          "ja": "負荷"
+        },
+        {
+          "zh": "充电",
+          "pinyin": "chōngdiàn",
+          "ja": "充電する"
+        },
+        {
+          "zh": "反映",
+          "pinyin": "fǎnyìng",
+          "ja": "反映する"
+        },
+        {
+          "zh": "动力",
+          "pinyin": "dònglì",
+          "ja": "動機・原動力"
+        },
+        {
+          "zh": "主动",
+          "pinyin": "zhǔdòng",
+          "ja": "自発的に"
+        },
+        {
+          "zh": "随意",
+          "pinyin": "suíyì",
+          "ja": "自由に・勝手に"
+        },
+        {
+          "zh": "启动",
+          "pinyin": "qǐdòng",
+          "ja": "起動する"
+        },
+        {
+          "zh": "限制",
+          "pinyin": "xiànzhì",
+          "ja": "制約・制限"
+        },
+        {
+          "zh": "借助",
+          "pinyin": "jièzhù",
+          "ja": "～を活用して"
+        },
+        {
+          "zh": "综合",
+          "pinyin": "zōnghé",
+          "ja": "総合的に"
+        },
+        {
+          "zh": "促进",
+          "pinyin": "cùjìn",
+          "ja": "促進する"
+        },
+        {
+          "zh": "灵活性",
+          "pinyin": "línghuóxìng",
+          "ja": "柔軟性"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-21",
+      "date": "2026-12-21",
+      "title": "ChatGPT · 为什么城市需要建设海绵城市？",
+      "sentences": [
+        {
+          "zh": "随着城市规模的扩大，越来越多的自然土地被道路和建筑物所取代。",
+          "pinyin": "Suízhe chéngshì guīmó de kuòdà, yuèláiyuè duō de zìrán tǔdì bèi dàolù hé jiànzhùwù suǒ qǔdài.",
+          "ja": "都市の規模拡大に伴い、ますます多くの自然の土地が道路や建築物に置き換えられている。"
+        },
+        {
+          "zh": "由于这些地面的透水能力较差，大量雨水无法渗入地下，只能通过排水系统排出。",
+          "pinyin": "Yóuyú zhèxiē dìmiàn de tòushuǐ nénglì jiào chà, dàliàng yǔshuǐ wúfǎ shènrù dìxià, zhǐ néng tōngguò páishuǐ xìtǒng páichū.",
+          "ja": "これらの地面は透水性が低いため、大量の雨水が地下に浸透できず、排水システムを通じて排出するしかない。"
+        },
+        {
+          "zh": "一旦降雨量超过排水系统的处理能力，城市就可能发生严重的积水和洪水。",
+          "pinyin": "Yídàn jiàngyǔliàng chāoguò páishuǐ xìtǒng de chǔlǐ nénglì, chéngshì jiù kěnéng fāshēng yánzhòng de jīshuǐ hé hóngshuǐ.",
+          "ja": "ひとたび降雨量が排水システムの処理能力を超えると、都市では深刻な冠水や洪水が発生する可能性がある。"
+        },
+        {
+          "zh": "为了解决这一问题，一些城市开始推广被称为“海绵城市”的建设理念。",
+          "pinyin": "Wèile jiějué zhè yī wèntí, yìxiē chéngshì kāishǐ tuīguǎng bèi chēngwéi “hǎimián chéngshì” de jiànshè lǐniàn.",
+          "ja": "この問題を解決するため、一部の都市では「スポンジシティ」と呼ばれる都市整備の理念を普及させ始めている。"
+        },
+        {
+          "zh": "这种理念的核心是利用自然环境吸收、储存和净化雨水，而不是单纯依靠扩大排水管道。",
+          "pinyin": "Zhè zhǒng lǐniàn de héxīn shì lìyòng zìrán huánjìng xīshōu, chǔcún hé jìnghuà yǔshuǐ, ér bú shì dānchún yīkào kuòdà páishuǐ guǎndào.",
+          "ja": "この理念の核心は、単に排水管を拡張することに頼るのではなく、自然環境を利用して雨水を吸収・貯蔵・浄化することだ。"
+        },
+        {
+          "zh": "例如，在道路两旁种植植物，建设能够储存雨水的公园，以及使用透水材料铺设道路。",
+          "pinyin": "Lìrú, zài dàolù liǎngpáng zhòngzhí zhíwù, jiànshè nénggòu chǔcún yǔshuǐ de gōngyuán, yǐjí shǐyòng tòushuǐ cáiliào pūshè dàolù.",
+          "ja": "例えば、道路の両側に植物を植えたり、雨水を貯蔵できる公園を整備したり、透水性のある材料で道路を舗装したりする。"
+        },
+        {
+          "zh": "这些措施不仅能够减轻排水系统的负担，还可以补充地下水资源，改善城市的生态环境。",
+          "pinyin": "Zhèxiē cuòshī bùjǐn nénggòu jiǎnqīng páishuǐ xìtǒng de fùdān, hái kěyǐ bǔchōng dìxiàshuǐ zīyuán, gǎishàn chéngshì de shēngtài huánjìng.",
+          "ja": "これらの対策は排水システムの負担を軽減するだけでなく、地下水資源を補充し、都市の生態環境を改善することもできる。"
+        },
+        {
+          "zh": "在气温较高的季节，植物和水分的蒸发也有助于降低周围环境的温度。",
+          "pinyin": "Zài qìwēn jiào gāo de jìjié, zhíwù hé shuǐfèn de zhēngfā yě yǒuzhùyú jiàngdī zhōuwéi huánjìng de wēndù.",
+          "ja": "気温が比較的高い季節には、植物や水分の蒸発も周囲の温度を下げるのに役立つ。"
+        },
+        {
+          "zh": "然而，海绵城市的建设需要投入资金，并根据当地的气候、地形和土壤条件进行合理设计。",
+          "pinyin": "Rán'ér, hǎimián chéngshì de jiànshè xūyào tóurù zījīn, bìng gēnjù dāngdì de qìhòu, dìxíng hé tǔrǎng tiáojiàn jìnxíng hélǐ shèjì.",
+          "ja": "しかし、スポンジシティの整備には資金投入が必要であり、現地の気候、地形、土壌条件に基づいた合理的な設計が求められる。"
+        },
+        {
+          "zh": "如果缺乏长期维护，部分设施的功能可能会逐渐下降，甚至失去原有的作用。",
+          "pinyin": "Rúguǒ quēfá chángqī wéihù, bùfen shèshī de gōngnéng kěnéng huì zhújiàn xiàjiàng, shènzhì shīqù yuányǒu de zuòyòng.",
+          "ja": "長期的な維持管理が不足すると、一部の設備の機能が徐々に低下し、元の役割を失う可能性さえある。"
+        },
+        {
+          "zh": "因此，政府需要与居民、企业和专业技术人员密切合作，建立完善的管理机制。",
+          "pinyin": "Yīncǐ, zhèngfǔ xūyào yǔ jūmín, qǐyè hé zhuānyè jìshù rényuán mìqiè hézuò, jiànlì wánshàn de guǎnlǐ jīzhì.",
+          "ja": "そのため、政府は住民、企業、専門技術者と緊密に協力し、充実した管理体制を構築する必要がある。"
+        },
+        {
+          "zh": "从长远来看，与自然环境协调发展的城市，将更有能力应对极端天气带来的挑战。",
+          "pinyin": "Cóng chángyuǎn lái kàn, yǔ zìrán huánjìng xiétiáo fāzhǎn de chéngshì, jiāng gèng yǒu nénglì yìngduì jíduān tiānqì dàilái de tiǎozhàn.",
+          "ja": "長期的に見ると、自然環境と調和しながら発展する都市は、極端な気象現象がもたらす課題に、より効果的に対応できるようになるだろう。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "地面",
+          "pinyin": "dìmiàn",
+          "ja": "地面",
+          "example": {
+            "zh": "由于这些地面的透水能力较差，大量雨水无法渗入地下，只能通过排水系统排出。",
+            "pinyin": "Yóuyú zhèxiē dìmiàn de tòushuǐ nénglì jiào chà, dàliàng yǔshuǐ wúfǎ shènrù dìxià, zhǐ néng tōngguò páishuǐ xìtǒng páichū.",
+            "ja": "これらの地面は透水性が低いため、大量の雨水が地下に浸透できず、排水システムを通じて排出するしかない。"
+          }
+        },
+        {
+          "zh": "洪水",
+          "pinyin": "hóngshuǐ",
+          "ja": "洪水",
+          "example": {
+            "zh": "一旦降雨量超过排水系统的处理能力，城市就可能发生严重的积水和洪水。",
+            "pinyin": "Yídàn jiàngyǔliàng chāoguò páishuǐ xìtǒng de chǔlǐ nénglì, chéngshì jiù kěnéng fāshēng yánzhòng de jīshuǐ hé hóngshuǐ.",
+            "ja": "ひとたび降雨量が排水システムの処理能力を超えると、都市では深刻な冠水や洪水が発生する可能性がある。"
+          }
+        },
+        {
+          "zh": "净化",
+          "pinyin": "jìnghuà",
+          "ja": "浄化する",
+          "example": {
+            "zh": "这种理念的核心是利用自然环境吸收、储存和净化雨水，而不是单纯依靠扩大排水管道。",
+            "pinyin": "Zhè zhǒng lǐniàn de héxīn shì lìyòng zìrán huánjìng xīshōu, chǔcún hé jìnghuà yǔshuǐ, ér bú shì dānchún yīkào kuòdà páishuǐ guǎndào.",
+            "ja": "この理念の核心は、単に排水管を拡張することに頼るのではなく、自然環境を利用して雨水を吸収・貯蔵・浄化することだ。"
+          }
+        },
+        {
+          "zh": "种植",
+          "pinyin": "zhòngzhí",
+          "ja": "植える・栽培する",
+          "example": {
+            "zh": "例如，在道路两旁种植植物，建设能够储存雨水的公园，以及使用透水材料铺设道路。",
+            "pinyin": "Lìrú, zài dàolù liǎngpáng zhòngzhí zhíwù, jiànshè nénggòu chǔcún yǔshuǐ de gōngyuán, yǐjí shǐyòng tòushuǐ cáiliào pūshè dàolù.",
+            "ja": "例えば、道路の両側に植物を植えたり、雨水を貯蔵できる公園を整備したり、透水性のある材料で道路を舗装したりする。"
+          }
+        },
+        {
+          "zh": "地形",
+          "pinyin": "dìxíng",
+          "ja": "地形",
+          "example": {
+            "zh": "然而，海绵城市的建设需要投入资金，并根据当地的气候、地形和土壤条件进行合理设计。",
+            "pinyin": "Rán'ér, hǎimián chéngshì de jiànshè xūyào tóurù zījīn, bìng gēnjù dāngdì de qìhòu, dìxíng hé tǔrǎng tiáojiàn jìnxíng hélǐ shèjì.",
+            "ja": "しかし、スポンジシティの整備には資金投入が必要であり、現地の気候、地形、土壌条件に基づいた合理的な設計が求められる。"
+          }
+        },
+        {
+          "zh": "机制",
+          "pinyin": "jīzhì",
+          "ja": "仕組み・制度",
+          "example": {
+            "zh": "因此，政府需要与居民、企业和专业技术人员密切合作，建立完善的管理机制。",
+            "pinyin": "Yīncǐ, zhèngfǔ xūyào yǔ jūmín, qǐyè hé zhuānyè jìshù rényuán mìqiè hézuò, jiànlì wánshàn de guǎnlǐ jīzhì.",
+            "ja": "そのため、政府は住民、企業、専門技術者と緊密に協力し、充実した管理体制を構築する必要がある。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "规模",
+          "pinyin": "guīmó",
+          "ja": "規模"
+        },
+        {
+          "zh": "取代",
+          "pinyin": "qǔdài",
+          "ja": "取って代わる"
+        },
+        {
+          "zh": "地面",
+          "pinyin": "dìmiàn",
+          "ja": "地面"
+        },
+        {
+          "zh": "透水",
+          "pinyin": "tòushuǐ",
+          "ja": "水を透過する"
+        },
+        {
+          "zh": "渗入",
+          "pinyin": "shènrù",
+          "ja": "浸透する"
+        },
+        {
+          "zh": "排水",
+          "pinyin": "páishuǐ",
+          "ja": "排水する"
+        },
+        {
+          "zh": "降雨量",
+          "pinyin": "jiàngyǔliàng",
+          "ja": "降雨量"
+        },
+        {
+          "zh": "一旦",
+          "pinyin": "yídàn",
+          "ja": "ひとたび～すると"
+        },
+        {
+          "zh": "积水",
+          "pinyin": "jīshuǐ",
+          "ja": "冠水・滞留水"
+        },
+        {
+          "zh": "洪水",
+          "pinyin": "hóngshuǐ",
+          "ja": "洪水"
+        },
+        {
+          "zh": "推广",
+          "pinyin": "tuīguǎng",
+          "ja": "普及させる"
+        },
+        {
+          "zh": "海绵",
+          "pinyin": "hǎimián",
+          "ja": "スポンジ"
+        },
+        {
+          "zh": "理念",
+          "pinyin": "lǐniàn",
+          "ja": "理念"
+        },
+        {
+          "zh": "核心",
+          "pinyin": "héxīn",
+          "ja": "核心・中心"
+        },
+        {
+          "zh": "吸收",
+          "pinyin": "xīshōu",
+          "ja": "吸収する"
+        },
+        {
+          "zh": "储存",
+          "pinyin": "chǔcún",
+          "ja": "貯蔵する"
+        },
+        {
+          "zh": "净化",
+          "pinyin": "jìnghuà",
+          "ja": "浄化する"
+        },
+        {
+          "zh": "管道",
+          "pinyin": "guǎndào",
+          "ja": "配管"
+        },
+        {
+          "zh": "种植",
+          "pinyin": "zhòngzhí",
+          "ja": "植える・栽培する"
+        },
+        {
+          "zh": "铺设",
+          "pinyin": "pūshè",
+          "ja": "敷設する・舗装する"
+        },
+        {
+          "zh": "减轻",
+          "pinyin": "jiǎnqīng",
+          "ja": "軽減する"
+        },
+        {
+          "zh": "负担",
+          "pinyin": "fùdān",
+          "ja": "負担"
+        },
+        {
+          "zh": "补充",
+          "pinyin": "bǔchōng",
+          "ja": "補充する"
+        },
+        {
+          "zh": "蒸发",
+          "pinyin": "zhēngfā",
+          "ja": "蒸発する"
+        },
+        {
+          "zh": "地形",
+          "pinyin": "dìxíng",
+          "ja": "地形"
+        },
+        {
+          "zh": "土壤",
+          "pinyin": "tǔrǎng",
+          "ja": "土壌"
+        },
+        {
+          "zh": "维护",
+          "pinyin": "wéihù",
+          "ja": "維持管理する"
+        },
+        {
+          "zh": "机制",
+          "pinyin": "jīzhì",
+          "ja": "仕組み・制度"
+        },
+        {
+          "zh": "协调",
+          "pinyin": "xiétiáo",
+          "ja": "調整する・調和する"
+        },
+        {
+          "zh": "极端",
+          "pinyin": "jíduān",
+          "ja": "極端な"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-22",
+      "date": "2026-12-22",
+      "title": "ChatGPT · 农业如何走向智能化？",
+      "sentences": [
+        {
+          "zh": "传统农业在很大程度上依靠农民的个人经验来判断农作物的生长状况。",
+          "pinyin": "Chuántǒng nóngyè zài hěn dà chéngdù shàng yīkào nóngmín de gèrén jīngyàn lái pànduàn nóngzuòwù de shēngzhǎng zhuàngkuàng.",
+          "ja": "従来の農業では、農作物の生育状況を判断するために、農家の個人的な経験に大きく依存している。"
+        },
+        {
+          "zh": "然而，随着人口老龄化和劳动力成本的上升，农业生产面临着越来越多的挑战。",
+          "pinyin": "Rán'ér, suízhe rénkǒu lǎolínghuà hé láodònglì chéngběn de shàngshēng, nóngyè shēngchǎn miànlínzhe yuèláiyuè duō de tiǎozhàn.",
+          "ja": "しかし、人口の高齢化と労働力コストの上昇に伴い、農業生産はますます多くの課題に直面している。"
+        },
+        {
+          "zh": "为了提高生产效率，一些农业企业开始引进传感器、无人机和人工智能技术。",
+          "pinyin": "Wèile tígāo shēngchǎn xiàolǜ, yìxiē nóngyè qǐyè kāishǐ yǐnjìn chuángǎnqì, wúrénjī hé réngōng zhìnéng jìshù.",
+          "ja": "生産効率を高めるため、一部の農業企業はセンサー、ドローン、人工知能技術を導入し始めている。"
+        },
+        {
+          "zh": "安装在农田里的传感器能够实时监测土壤的湿度、温度以及其他重要指标。",
+          "pinyin": "Ānzhuāng zài nóngtián lǐ de chuángǎnqì nénggòu shíshí jiāncè tǔrǎng de shīdù, wēndù yǐjí qítā zhòngyào zhǐbiāo.",
+          "ja": "農地に設置されたセンサーは、土壌の湿度、温度、その他の重要な指標をリアルタイムで監視できる。"
+        },
+        {
+          "zh": "通过分析这些数据，农民可以更加准确地判断什么时候需要灌溉，以及应该使用多少肥料。",
+          "pinyin": "Tōngguò fēnxī zhèxiē shùjù, nóngmín kěyǐ gèngjiā zhǔnquè de pànduàn shénme shíhou xūyào guàngài, yǐjí yīnggāi shǐyòng duōshao féiliào.",
+          "ja": "これらのデータを分析することで、農家はいつ灌漑が必要なのか、どれくらいの肥料を使用すべきなのかを、より正確に判断できる。"
+        },
+        {
+          "zh": "无人机则可以从空中观察大面积农田，及时发现农作物生长异常的区域。",
+          "pinyin": "Wúrénjī zé kěyǐ cóng kōngzhōng guānchá dà miànjī nóngtián, jíshí fāxiàn nóngzuòwù shēngzhǎng yìcháng de qūyù.",
+          "ja": "一方、ドローンは上空から広い農地を観察し、農作物の生育に異常がある区域を早期に発見できる。"
+        },
+        {
+          "zh": "与传统的人工检查相比，这种方式不仅能够节省时间，还可以减少资源浪费。",
+          "pinyin": "Yǔ chuántǒng de réngōng jiǎnchá xiāngbǐ, zhè zhǒng fāngshì bùjǐn nénggòu jiéshěng shíjiān, hái kěyǐ jiǎnshǎo zīyuán làngfèi.",
+          "ja": "従来の人による点検と比較すると、この方法は時間を節約できるだけでなく、資源の浪費も減らすことができる。"
+        },
+        {
+          "zh": "不过，智能农业设备的购买和维护需要一定的资金，对于小规模农户来说，这可能是一种经济负担。",
+          "pinyin": "Búguò, zhìnéng nóngyè shèbèi de gòumǎi hé wéihù xūyào yídìng de zījīn, duìyú xiǎo guīmó nónghù lái shuō, zhè kěnéng shì yì zhǒng jīngjì fùdān.",
+          "ja": "ただし、スマート農業設備の購入と維持管理には一定の資金が必要であり、小規模農家にとっては経済的な負担となる可能性がある。"
+        },
+        {
+          "zh": "此外，如果数据采集不准确，或者分析模型不适合当地的环境，系统也可能作出错误的判断。",
+          "pinyin": "Cǐwài, rúguǒ shùjù cǎijí bù zhǔnquè, huòzhě fēnxī móxíng bù shìhé dāngdì de huánjìng, xìtǒng yě kěnéng zuòchū cuòwù de pànduàn.",
+          "ja": "さらに、データ収集が正確でなかったり、分析モデルが現地の環境に適していなかったりすると、システムが誤った判断をする可能性もある。"
+        },
+        {
+          "zh": "因此，先进技术并不能完全代替农民长期积累的实践经验。",
+          "pinyin": "Yīncǐ, xiānjìn jìshù bìng bù néng wánquán dàitì nóngmín chángqī jīlěi de shíjiàn jīngyàn.",
+          "ja": "そのため、先進技術は農家が長年にわたって蓄積してきた実践的な経験を完全に代替できるわけではない。"
+        },
+        {
+          "zh": "未来，农业合作组织可以通过共享设备和技术服务，帮助更多农户降低使用新技术的门槛。",
+          "pinyin": "Wèilái, nóngyè hézuò zǔzhī kěyǐ tōngguò gòngxiǎng shèbèi hé jìshù fúwù, bāngzhù gèng duō nónghù jiàngdī shǐyòng xīn jìshù de ménkǎn.",
+          "ja": "将来、農業協同組織は設備や技術サービスを共有することで、より多くの農家が新技術を導入する際のハードルを下げることができる。"
+        },
+        {
+          "zh": "智能农业的真正价值，不仅在于提高产量，还在于实现更加稳定、高效和可持续的农业生产。",
+          "pinyin": "Zhìnéng nóngyè de zhēnzhèng jiàzhí, bùjǐn zàiyú tígāo chǎnliàng, hái zàiyú shíxiàn gèngjiā wěndìng, gāoxiào hé kě chíxù de nóngyè shēngchǎn.",
+          "ja": "スマート農業の真の価値は、生産量を増やすことだけでなく、より安定的で効率的かつ持続可能な農業生産を実現することにもある。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "湿度",
+          "pinyin": "shīdù",
+          "ja": "湿度",
+          "example": {
+            "zh": "安装在农田里的传感器能够实时监测土壤的湿度、温度以及其他重要指标。",
+            "pinyin": "Ānzhuāng zài nóngtián lǐ de chuángǎnqì nénggòu shíshí jiāncè tǔrǎng de shīdù, wēndù yǐjí qítā zhòngyào zhǐbiāo.",
+            "ja": "農地に設置されたセンサーは、土壌の湿度、温度、その他の重要な指標をリアルタイムで監視できる。"
+          }
+        },
+        {
+          "zh": "指标",
+          "pinyin": "zhǐbiāo",
+          "ja": "指標",
+          "example": {
+            "zh": "安装在农田里的传感器能够实时监测土壤的湿度、温度以及其他重要指标。",
+            "pinyin": "Ānzhuāng zài nóngtián lǐ de chuángǎnqì nénggòu shíshí jiāncè tǔrǎng de shīdù, wēndù yǐjí qítā zhòngyào zhǐbiāo.",
+            "ja": "農地に設置されたセンサーは、土壌の湿度、温度、その他の重要な指標をリアルタイムで監視できる。"
+          }
+        },
+        {
+          "zh": "肥料",
+          "pinyin": "féiliào",
+          "ja": "肥料",
+          "example": {
+            "zh": "通过分析这些数据，农民可以更加准确地判断什么时候需要灌溉，以及应该使用多少肥料。",
+            "pinyin": "Tōngguò fēnxī zhèxiē shùjù, nóngmín kěyǐ gèngjiā zhǔnquè de pànduàn shénme shíhou xūyào guàngài, yǐjí yīnggāi shǐyòng duōshao féiliào.",
+            "ja": "これらのデータを分析することで、農家はいつ灌漑が必要なのか、どれくらいの肥料を使用すべきなのかを、より正確に判断できる。"
+          }
+        },
+        {
+          "zh": "观察",
+          "pinyin": "guānchá",
+          "ja": "観察する",
+          "example": {
+            "zh": "无人机则可以从空中观察大面积农田，及时发现农作物生长异常的区域。",
+            "pinyin": "Wúrénjī zé kěyǐ cóng kōngzhōng guānchá dà miànjī nóngtián, jíshí fāxiàn nóngzuòwù shēngzhǎng yìcháng de qūyù.",
+            "ja": "一方、ドローンは上空から広い農地を観察し、農作物の生育に異常がある区域を早期に発見できる。"
+          }
+        },
+        {
+          "zh": "农户",
+          "pinyin": "nónghù",
+          "ja": "農家",
+          "example": {
+            "zh": "不过，智能农业设备的购买和维护需要一定的资金，对于小规模农户来说，这可能是一种经济负担。",
+            "pinyin": "Búguò, zhìnéng nóngyè shèbèi de gòumǎi hé wéihù xūyào yídìng de zījīn, duìyú xiǎo guīmó nónghù lái shuō, zhè kěnéng shì yì zhǒng jīngjì fùdān.",
+            "ja": "ただし、スマート農業設備の購入と維持管理には一定の資金が必要であり、小規模農家にとっては経済的な負担となる可能性がある。"
+          }
+        },
+        {
+          "zh": "采集",
+          "pinyin": "cǎijí",
+          "ja": "収集する",
+          "example": {
+            "zh": "此外，如果数据采集不准确，或者分析模型不适合当地的环境，系统也可能作出错误的判断。",
+            "pinyin": "Cǐwài, rúguǒ shùjù cǎijí bù zhǔnquè, huòzhě fēnxī móxíng bù shìhé dāngdì de huánjìng, xìtǒng yě kěnéng zuòchū cuòwù de pànduàn.",
+            "ja": "さらに、データ収集が正確でなかったり、分析モデルが現地の環境に適していなかったりすると、システムが誤った判断をする可能性もある。"
+          }
+        },
+        {
+          "zh": "实践",
+          "pinyin": "shíjiàn",
+          "ja": "実践",
+          "example": {
+            "zh": "因此，先进技术并不能完全代替农民长期积累的实践经验。",
+            "pinyin": "Yīncǐ, xiānjìn jìshù bìng bù néng wánquán dàitì nóngmín chángqī jīlěi de shíjiàn jīngyàn.",
+            "ja": "そのため、先進技術は農家が長年にわたって蓄積してきた実践的な経験を完全に代替できるわけではない。"
+          }
+        },
+        {
+          "zh": "共享",
+          "pinyin": "gòngxiǎng",
+          "ja": "共有する",
+          "example": {
+            "zh": "未来，农业合作组织可以通过共享设备和技术服务，帮助更多农户降低使用新技术的门槛。",
+            "pinyin": "Wèilái, nóngyè hézuò zǔzhī kěyǐ tōngguò gòngxiǎng shèbèi hé jìshù fúwù, bāngzhù gèng duō nónghù jiàngdī shǐyòng xīn jìshù de ménkǎn.",
+            "ja": "将来、農業協同組織は設備や技術サービスを共有することで、より多くの農家が新技術を導入する際のハードルを下げることができる。"
+          }
+        },
+        {
+          "zh": "门槛",
+          "pinyin": "ménkǎn",
+          "ja": "敷居・ハードル",
+          "example": {
+            "zh": "未来，农业合作组织可以通过共享设备和技术服务，帮助更多农户降低使用新技术的门槛。",
+            "pinyin": "Wèilái, nóngyè hézuò zǔzhī kěyǐ tōngguò gòngxiǎng shèbèi hé jìshù fúwù, bāngzhù gèng duō nónghù jiàngdī shǐyòng xīn jìshù de ménkǎn.",
+            "ja": "将来、農業協同組織は設備や技術サービスを共有することで、より多くの農家が新技術を導入する際のハードルを下げることができる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "农业",
+          "pinyin": "nóngyè",
+          "ja": "農業"
+        },
+        {
+          "zh": "程度",
+          "pinyin": "chéngdù",
+          "ja": "程度"
+        },
+        {
+          "zh": "依靠",
+          "pinyin": "yīkào",
+          "ja": "頼る・依存する"
+        },
+        {
+          "zh": "判断",
+          "pinyin": "pànduàn",
+          "ja": "判断する"
+        },
+        {
+          "zh": "农作物",
+          "pinyin": "nóngzuòwù",
+          "ja": "農作物"
+        },
+        {
+          "zh": "老龄化",
+          "pinyin": "lǎolínghuà",
+          "ja": "高齢化"
+        },
+        {
+          "zh": "劳动力",
+          "pinyin": "láodònglì",
+          "ja": "労働力"
+        },
+        {
+          "zh": "面临",
+          "pinyin": "miànlín",
+          "ja": "直面する"
+        },
+        {
+          "zh": "引进",
+          "pinyin": "yǐnjìn",
+          "ja": "導入する"
+        },
+        {
+          "zh": "传感器",
+          "pinyin": "chuángǎnqì",
+          "ja": "センサー"
+        },
+        {
+          "zh": "无人机",
+          "pinyin": "wúrénjī",
+          "ja": "ドローン"
+        },
+        {
+          "zh": "安装",
+          "pinyin": "ānzhuāng",
+          "ja": "設置する"
+        },
+        {
+          "zh": "实时",
+          "pinyin": "shíshí",
+          "ja": "リアルタイム"
+        },
+        {
+          "zh": "监测",
+          "pinyin": "jiāncè",
+          "ja": "監視・測定する"
+        },
+        {
+          "zh": "湿度",
+          "pinyin": "shīdù",
+          "ja": "湿度"
+        },
+        {
+          "zh": "指标",
+          "pinyin": "zhǐbiāo",
+          "ja": "指標"
+        },
+        {
+          "zh": "灌溉",
+          "pinyin": "guàngài",
+          "ja": "灌漑する"
+        },
+        {
+          "zh": "肥料",
+          "pinyin": "féiliào",
+          "ja": "肥料"
+        },
+        {
+          "zh": "观察",
+          "pinyin": "guānchá",
+          "ja": "観察する"
+        },
+        {
+          "zh": "异常",
+          "pinyin": "yìcháng",
+          "ja": "異常"
+        },
+        {
+          "zh": "区域",
+          "pinyin": "qūyù",
+          "ja": "区域・エリア"
+        },
+        {
+          "zh": "节省",
+          "pinyin": "jiéshěng",
+          "ja": "節約する"
+        },
+        {
+          "zh": "农户",
+          "pinyin": "nónghù",
+          "ja": "農家"
+        },
+        {
+          "zh": "采集",
+          "pinyin": "cǎijí",
+          "ja": "収集する"
+        },
+        {
+          "zh": "模型",
+          "pinyin": "móxíng",
+          "ja": "モデル"
+        },
+        {
+          "zh": "代替",
+          "pinyin": "dàitì",
+          "ja": "代替する"
+        },
+        {
+          "zh": "实践",
+          "pinyin": "shíjiàn",
+          "ja": "実践"
+        },
+        {
+          "zh": "共享",
+          "pinyin": "gòngxiǎng",
+          "ja": "共有する"
+        },
+        {
+          "zh": "门槛",
+          "pinyin": "ménkǎn",
+          "ja": "敷居・ハードル"
+        },
+        {
+          "zh": "可持续",
+          "pinyin": "kě chíxù",
+          "ja": "持続可能な"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-23",
+      "date": "2026-12-23",
+      "title": "ChatGPT · 为什么企业规模越大，成本不一定越低？",
+      "sentences": [
+        {
+          "zh": "在经济学中，有一个重要的概念叫作“规模经济”。",
+          "pinyin": "Zài jīngjìxué zhōng, yǒu yí ge zhòngyào de gàiniàn jiàozuò “guīmó jīngjì”.",
+          "ja": "経済学には「規模の経済」と呼ばれる重要な概念がある。"
+        },
+        {
+          "zh": "当企业扩大生产规模时，设备投资、研发费用和管理费用等固定成本可以分摊到更多的产品上。",
+          "pinyin": "Dāng qǐyè kuòdà shēngchǎn guīmó shí, shèbèi tóuzī, yánfā fèiyòng hé guǎnlǐ fèiyòng děng gùdìng chéngběn kěyǐ fēntān dào gèng duō de chǎnpǐn shàng.",
+          "ja": "企業が生産規模を拡大すると、設備投資、研究開発費、管理費などの固定費を、より多くの製品に配分することができる。"
+        },
+        {
+          "zh": "与此同时，大量采购原材料也有助于企业获得更优惠的价格，从而降低单位生产成本。",
+          "pinyin": "Yǔ cǐ tóngshí, dàliàng cǎigòu yuáncáiliào yě yǒuzhùyú qǐyè huòdé gèng yōuhuì de jiàgé, cóng'ér jiàngdī dānwèi shēngchǎn chéngběn.",
+          "ja": "同時に、原材料を大量に調達することは、企業がより有利な価格を得ることにも役立ち、それによって製品単位当たりの生産コストを低減できる。"
+        },
+        {
+          "zh": "正因为如此，许多制造企业希望通过扩大产能来提高市场竞争力。",
+          "pinyin": "Zhèng yīnwèi rúcǐ, xǔduō zhìzào qǐyè xīwàng tōngguò kuòdà chǎnnéng lái tígāo shìchǎng jìngzhēnglì.",
+          "ja": "まさにこの理由から、多くの製造企業は生産能力を拡大することで市場競争力を高めたいと考えている。"
+        },
+        {
+          "zh": "然而，企业规模的扩大并不总是能够带来经济效益。",
+          "pinyin": "Rán'ér, qǐyè guīmó de kuòdà bìng bù zǒngshì nénggòu dàilái jīngjì xiàoyì.",
+          "ja": "しかし、企業規模の拡大が常に経済的な利益をもたらすわけではない。"
+        },
+        {
+          "zh": "随着组织结构变得越来越复杂，不同部门之间的沟通和协调可能需要花费更多的时间。",
+          "pinyin": "Suízhe zǔzhī jiégòu biàn de yuèláiyuè fùzá, bùtóng bùmén zhījiān de gōutōng hé xiétiáo kěnéng xūyào huāfèi gèng duō de shíjiān.",
+          "ja": "組織構造がますます複雑になるにつれて、異なる部門間の意思疎通や調整に、より多くの時間を費やす必要が生じる可能性がある。"
+        },
+        {
+          "zh": "如果市场需求低于预期，新建的生产设备就可能长期处于低负荷运行状态，甚至出现闲置的情况。",
+          "pinyin": "Rúguǒ shìchǎng xūqiú dīyú yùqī, xīnjiàn de shēngchǎn shèbèi jiù kěnéng chángqī chǔyú dī fùhè yùnxíng zhuàngtài, shènzhì chūxiàn xiánzhì de qíngkuàng.",
+          "ja": "市場需要が予想を下回ると、新設した生産設備が長期間にわたって低負荷運転状態となり、さらには遊休設備となる可能性もある。"
+        },
+        {
+          "zh": "此外，过度追求生产规模还可能导致企业忽视产品质量、技术创新以及客户的实际需求。",
+          "pinyin": "Cǐwài, guòdù zhuīqiú shēngchǎn guīmó hái kěnéng dǎozhì qǐyè hūshì chǎnpǐn zhìliàng, jìshù chuàngxīn yǐjí kèhù de shíjì xūqiú.",
+          "ja": "さらに、生産規模を過度に追求することで、企業が製品品質、技術革新、顧客の実際の需要を軽視する可能性もある。"
+        },
+        {
+          "zh": "对于化工企业来说，扩大装置规模虽然可以降低部分生产成本，但也必须充分考虑能源消耗、物流费用和设备维护等因素。",
+          "pinyin": "Duìyú huàgōng qǐyè lái shuō, kuòdà zhuāngzhì guīmó suīrán kěyǐ jiàngdī bùfen shēngchǎn chéngběn, dàn yě bìxū chōngfèn kǎolǜ néngyuán xiāohào, wùliú fèiyòng hé shèbèi wéihù děng yīnsù.",
+          "ja": "化学企業にとって、プラントの規模拡大は一部の生産コストを削減できるものの、エネルギー消費、物流費、設備保全などの要因も十分に考慮しなければならない。"
+        },
+        {
+          "zh": "因此，在作出投资决策之前，企业需要对未来的市场需求和潜在风险进行全面评估。",
+          "pinyin": "Yīncǐ, zài zuòchū tóuzī juécè zhīqián, qǐyè xūyào duì wèilái de shìchǎng xūqiú hé qiánzài fēngxiǎn jìnxíng quánmiàn pínggū.",
+          "ja": "そのため、投資判断を下す前に、企業は将来の市場需要と潜在的なリスクを全面的に評価する必要がある。"
+        },
+        {
+          "zh": "有时候，通过改进生产工艺、提高设备利用率和优化管理流程，也能够获得比扩大规模更加稳定的收益。",
+          "pinyin": "Yǒu shíhou, tōngguò gǎijìn shēngchǎn gōngyì, tígāo shèbèi lìyònglǜ hé yōuhuà guǎnlǐ liúchéng, yě nénggòu huòdé bǐ kuòdà guīmó gèngjiā wěndìng de shōuyì.",
+          "ja": "場合によっては、生産プロセスの改善、設備利用率の向上、管理プロセスの最適化によって、規模拡大よりも安定した収益を得ることができる。"
+        },
+        {
+          "zh": "企业真正应该追求的，不是单纯的规模增长，而是资源的合理配置和长期的盈利能力。",
+          "pinyin": "Qǐyè zhēnzhèng yīnggāi zhuīqiú de, bú shì dānchún de guīmó zēngzhǎng, ér shì zīyuán de hélǐ pèizhì hé chángqī de yínglì nénglì.",
+          "ja": "企業が本当に追求すべきものは、単なる規模の拡大ではなく、資源の合理的な配分と長期的な収益力である。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "经济学",
+          "pinyin": "jīngjìxué",
+          "ja": "経済学",
+          "example": {
+            "zh": "在经济学中，有一个重要的概念叫作“规模经济”。",
+            "pinyin": "Zài jīngjìxué zhōng, yǒu yí ge zhòngyào de gàiniàn jiàozuò “guīmó jīngjì”.",
+            "ja": "経済学には「規模の経済」と呼ばれる重要な概念がある。"
+          }
+        },
+        {
+          "zh": "规模经济",
+          "pinyin": "guīmó jīngjì",
+          "ja": "規模の経済",
+          "example": {
+            "zh": "在经济学中，有一个重要的概念叫作“规模经济”。",
+            "pinyin": "Zài jīngjìxué zhōng, yǒu yí ge zhòngyào de gàiniàn jiàozuò “guīmó jīngjì”.",
+            "ja": "経済学には「規模の経済」と呼ばれる重要な概念がある。"
+          }
+        },
+        {
+          "zh": "研发",
+          "pinyin": "yánfā",
+          "ja": "研究開発",
+          "example": {
+            "zh": "当企业扩大生产规模时，设备投资、研发费用和管理费用等固定成本可以分摊到更多的产品上。",
+            "pinyin": "Dāng qǐyè kuòdà shēngchǎn guīmó shí, shèbèi tóuzī, yánfā fèiyòng hé guǎnlǐ fèiyòng děng gùdìng chéngběn kěyǐ fēntān dào gèng duō de chǎnpǐn shàng.",
+            "ja": "企業が生産規模を拡大すると、設備投資、研究開発費、管理費などの固定費を、より多くの製品に配分することができる。"
+          }
+        },
+        {
+          "zh": "固定成本",
+          "pinyin": "gùdìng chéngběn",
+          "ja": "固定費",
+          "example": {
+            "zh": "当企业扩大生产规模时，设备投资、研发费用和管理费用等固定成本可以分摊到更多的产品上。",
+            "pinyin": "Dāng qǐyè kuòdà shēngchǎn guīmó shí, shèbèi tóuzī, yánfā fèiyòng hé guǎnlǐ fèiyòng děng gùdìng chéngběn kěyǐ fēntān dào gèng duō de chǎnpǐn shàng.",
+            "ja": "企業が生産規模を拡大すると、設備投資、研究開発費、管理費などの固定費を、より多くの製品に配分することができる。"
+          }
+        },
+        {
+          "zh": "分摊",
+          "pinyin": "fēntān",
+          "ja": "分担する・配分する",
+          "example": {
+            "zh": "当企业扩大生产规模时，设备投资、研发费用和管理费用等固定成本可以分摊到更多的产品上。",
+            "pinyin": "Dāng qǐyè kuòdà shēngchǎn guīmó shí, shèbèi tóuzī, yánfā fèiyòng hé guǎnlǐ fèiyòng děng gùdìng chéngběn kěyǐ fēntān dào gèng duō de chǎnpǐn shàng.",
+            "ja": "企業が生産規模を拡大すると、設備投資、研究開発費、管理費などの固定費を、より多くの製品に配分することができる。"
+          }
+        },
+        {
+          "zh": "优惠",
+          "pinyin": "yōuhuì",
+          "ja": "優遇・割安な",
+          "example": {
+            "zh": "与此同时，大量采购原材料也有助于企业获得更优惠的价格，从而降低单位生产成本。",
+            "pinyin": "Yǔ cǐ tóngshí, dàliàng cǎigòu yuáncáiliào yě yǒuzhùyú qǐyè huòdé gèng yōuhuì de jiàgé, cóng'ér jiàngdī dānwèi shēngchǎn chéngběn.",
+            "ja": "同時に、原材料を大量に調達することは、企業がより有利な価格を得ることにも役立ち、それによって製品単位当たりの生産コストを低減できる。"
+          }
+        },
+        {
+          "zh": "产能",
+          "pinyin": "chǎnnéng",
+          "ja": "生産能力",
+          "example": {
+            "zh": "正因为如此，许多制造企业希望通过扩大产能来提高市场竞争力。",
+            "pinyin": "Zhèng yīnwèi rúcǐ, xǔduō zhìzào qǐyè xīwàng tōngguò kuòdà chǎnnéng lái tígāo shìchǎng jìngzhēnglì.",
+            "ja": "まさにこの理由から、多くの製造企業は生産能力を拡大することで市場競争力を高めたいと考えている。"
+          }
+        },
+        {
+          "zh": "组织结构",
+          "pinyin": "zǔzhī jiégòu",
+          "ja": "組織構造",
+          "example": {
+            "zh": "随着组织结构变得越来越复杂，不同部门之间的沟通和协调可能需要花费更多的时间。",
+            "pinyin": "Suízhe zǔzhī jiégòu biàn de yuèláiyuè fùzá, bùtóng bùmén zhījiān de gōutōng hé xiétiáo kěnéng xūyào huāfèi gèng duō de shíjiān.",
+            "ja": "組織構造がますます複雑になるにつれて、異なる部門間の意思疎通や調整に、より多くの時間を費やす必要が生じる可能性がある。"
+          }
+        },
+        {
+          "zh": "部门",
+          "pinyin": "bùmén",
+          "ja": "部門",
+          "example": {
+            "zh": "随着组织结构变得越来越复杂，不同部门之间的沟通和协调可能需要花费更多的时间。",
+            "pinyin": "Suízhe zǔzhī jiégòu biàn de yuèláiyuè fùzá, bùtóng bùmén zhījiān de gōutōng hé xiétiáo kěnéng xūyào huāfèi gèng duō de shíjiān.",
+            "ja": "組織構造がますます複雑になるにつれて、異なる部門間の意思疎通や調整に、より多くの時間を費やす必要が生じる可能性がある。"
+          }
+        },
+        {
+          "zh": "沟通",
+          "pinyin": "gōutōng",
+          "ja": "意思疎通する",
+          "example": {
+            "zh": "随着组织结构变得越来越复杂，不同部门之间的沟通和协调可能需要花费更多的时间。",
+            "pinyin": "Suízhe zǔzhī jiégòu biàn de yuèláiyuè fùzá, bùtóng bùmén zhījiān de gōutōng hé xiétiáo kěnéng xūyào huāfèi gèng duō de shíjiān.",
+            "ja": "組織構造がますます複雑になるにつれて、異なる部門間の意思疎通や調整に、より多くの時間を費やす必要が生じる可能性がある。"
+          }
+        },
+        {
+          "zh": "处于",
+          "pinyin": "chǔyú",
+          "ja": "～の状態にある",
+          "example": {
+            "zh": "如果市场需求低于预期，新建的生产设备就可能长期处于低负荷运行状态，甚至出现闲置的情况。",
+            "pinyin": "Rúguǒ shìchǎng xūqiú dīyú yùqī, xīnjiàn de shēngchǎn shèbèi jiù kěnéng chángqī chǔyú dī fùhè yùnxíng zhuàngtài, shènzhì chūxiàn xiánzhì de qíngkuàng.",
+            "ja": "市場需要が予想を下回ると、新設した生産設備が長期間にわたって低負荷運転状態となり、さらには遊休設備となる可能性もある。"
+          }
+        },
+        {
+          "zh": "闲置",
+          "pinyin": "xiánzhì",
+          "ja": "遊休・使用していない",
+          "example": {
+            "zh": "如果市场需求低于预期，新建的生产设备就可能长期处于低负荷运行状态，甚至出现闲置的情况。",
+            "pinyin": "Rúguǒ shìchǎng xūqiú dīyú yùqī, xīnjiàn de shēngchǎn shèbèi jiù kěnéng chángqī chǔyú dī fùhè yùnxíng zhuàngtài, shènzhì chūxiàn xiánzhì de qíngkuàng.",
+            "ja": "市場需要が予想を下回ると、新設した生産設備が長期間にわたって低負荷運転状態となり、さらには遊休設備となる可能性もある。"
+          }
+        },
+        {
+          "zh": "创新",
+          "pinyin": "chuàngxīn",
+          "ja": "革新・イノベーション",
+          "example": {
+            "zh": "此外，过度追求生产规模还可能导致企业忽视产品质量、技术创新以及客户的实际需求。",
+            "pinyin": "Cǐwài, guòdù zhuīqiú shēngchǎn guīmó hái kěnéng dǎozhì qǐyè hūshì chǎnpǐn zhìliàng, jìshù chuàngxīn yǐjí kèhù de shíjì xūqiú.",
+            "ja": "さらに、生産規模を過度に追求することで、企業が製品品質、技術革新、顧客の実際の需要を軽視する可能性もある。"
+          }
+        },
+        {
+          "zh": "装置",
+          "pinyin": "zhuāngzhì",
+          "ja": "装置・プラント",
+          "example": {
+            "zh": "对于化工企业来说，扩大装置规模虽然可以降低部分生产成本，但也必须充分考虑能源消耗、物流费用和设备维护等因素。",
+            "pinyin": "Duìyú huàgōng qǐyè lái shuō, kuòdà zhuāngzhì guīmó suīrán kěyǐ jiàngdī bùfen shēngchǎn chéngběn, dàn yě bìxū chōngfèn kǎolǜ néngyuán xiāohào, wùliú fèiyòng hé shèbèi wéihù děng yīnsù.",
+            "ja": "化学企業にとって、プラントの規模拡大は一部の生産コストを削減できるものの、エネルギー消費、物流費、設備保全などの要因も十分に考慮しなければならない。"
+          }
+        },
+        {
+          "zh": "物流",
+          "pinyin": "wùliú",
+          "ja": "物流",
+          "example": {
+            "zh": "对于化工企业来说，扩大装置规模虽然可以降低部分生产成本，但也必须充分考虑能源消耗、物流费用和设备维护等因素。",
+            "pinyin": "Duìyú huàgōng qǐyè lái shuō, kuòdà zhuāngzhì guīmó suīrán kěyǐ jiàngdī bùfen shēngchǎn chéngběn, dàn yě bìxū chōngfèn kǎolǜ néngyuán xiāohào, wùliú fèiyòng hé shèbèi wéihù děng yīnsù.",
+            "ja": "化学企業にとって、プラントの規模拡大は一部の生産コストを削減できるものの、エネルギー消費、物流費、設備保全などの要因も十分に考慮しなければならない。"
+          }
+        },
+        {
+          "zh": "利用率",
+          "pinyin": "lìyònglǜ",
+          "ja": "利用率",
+          "example": {
+            "zh": "有时候，通过改进生产工艺、提高设备利用率和优化管理流程，也能够获得比扩大规模更加稳定的收益。",
+            "pinyin": "Yǒu shíhou, tōngguò gǎijìn shēngchǎn gōngyì, tígāo shèbèi lìyònglǜ hé yōuhuà guǎnlǐ liúchéng, yě nénggòu huòdé bǐ kuòdà guīmó gèngjiā wěndìng de shōuyì.",
+            "ja": "場合によっては、生産プロセスの改善、設備利用率の向上、管理プロセスの最適化によって、規模拡大よりも安定した収益を得ることができる。"
+          }
+        },
+        {
+          "zh": "盈利能力",
+          "pinyin": "yínglì nénglì",
+          "ja": "収益力",
+          "example": {
+            "zh": "企业真正应该追求的，不是单纯的规模增长，而是资源的合理配置和长期的盈利能力。",
+            "pinyin": "Qǐyè zhēnzhèng yīnggāi zhuīqiú de, bú shì dānchún de guīmó zēngzhǎng, ér shì zīyuán de hélǐ pèizhì hé chángqī de yínglì nénglì.",
+            "ja": "企業が本当に追求すべきものは、単なる規模の拡大ではなく、資源の合理的な配分と長期的な収益力である。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "经济学",
+          "pinyin": "jīngjìxué",
+          "ja": "経済学"
+        },
+        {
+          "zh": "概念",
+          "pinyin": "gàiniàn",
+          "ja": "概念"
+        },
+        {
+          "zh": "规模经济",
+          "pinyin": "guīmó jīngjì",
+          "ja": "規模の経済"
+        },
+        {
+          "zh": "研发",
+          "pinyin": "yánfā",
+          "ja": "研究開発"
+        },
+        {
+          "zh": "固定成本",
+          "pinyin": "gùdìng chéngběn",
+          "ja": "固定費"
+        },
+        {
+          "zh": "分摊",
+          "pinyin": "fēntān",
+          "ja": "分担する・配分する"
+        },
+        {
+          "zh": "采购",
+          "pinyin": "cǎigòu",
+          "ja": "調達する"
+        },
+        {
+          "zh": "原材料",
+          "pinyin": "yuáncáiliào",
+          "ja": "原材料"
+        },
+        {
+          "zh": "优惠",
+          "pinyin": "yōuhuì",
+          "ja": "優遇・割安な"
+        },
+        {
+          "zh": "从而",
+          "pinyin": "cóng'ér",
+          "ja": "それによって"
+        },
+        {
+          "zh": "产能",
+          "pinyin": "chǎnnéng",
+          "ja": "生産能力"
+        },
+        {
+          "zh": "竞争力",
+          "pinyin": "jìngzhēnglì",
+          "ja": "競争力"
+        },
+        {
+          "zh": "效益",
+          "pinyin": "xiàoyì",
+          "ja": "効果・経済的利益"
+        },
+        {
+          "zh": "组织结构",
+          "pinyin": "zǔzhī jiégòu",
+          "ja": "組織構造"
+        },
+        {
+          "zh": "部门",
+          "pinyin": "bùmén",
+          "ja": "部門"
+        },
+        {
+          "zh": "沟通",
+          "pinyin": "gōutōng",
+          "ja": "意思疎通する"
+        },
+        {
+          "zh": "协调",
+          "pinyin": "xiétiáo",
+          "ja": "調整する"
+        },
+        {
+          "zh": "预期",
+          "pinyin": "yùqī",
+          "ja": "予想・期待"
+        },
+        {
+          "zh": "处于",
+          "pinyin": "chǔyú",
+          "ja": "～の状態にある"
+        },
+        {
+          "zh": "闲置",
+          "pinyin": "xiánzhì",
+          "ja": "遊休・使用していない"
+        },
+        {
+          "zh": "过度",
+          "pinyin": "guòdù",
+          "ja": "過度に"
+        },
+        {
+          "zh": "导致",
+          "pinyin": "dǎozhì",
+          "ja": "～を引き起こす"
+        },
+        {
+          "zh": "创新",
+          "pinyin": "chuàngxīn",
+          "ja": "革新・イノベーション"
+        },
+        {
+          "zh": "装置",
+          "pinyin": "zhuāngzhì",
+          "ja": "装置・プラント"
+        },
+        {
+          "zh": "物流",
+          "pinyin": "wùliú",
+          "ja": "物流"
+        },
+        {
+          "zh": "决策",
+          "pinyin": "juécè",
+          "ja": "意思決定"
+        },
+        {
+          "zh": "潜在",
+          "pinyin": "qiánzài",
+          "ja": "潜在的な"
+        },
+        {
+          "zh": "评估",
+          "pinyin": "pínggū",
+          "ja": "評価する"
+        },
+        {
+          "zh": "利用率",
+          "pinyin": "lìyònglǜ",
+          "ja": "利用率"
+        },
+        {
+          "zh": "盈利能力",
+          "pinyin": "yínglì nénglì",
+          "ja": "収益力"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-24",
+      "date": "2026-12-24",
+      "title": "ChatGPT · 如何解决太空垃圾问题？",
+      "sentences": [
+        {
+          "zh": "随着航天技术的不断发展，人类向太空发射了越来越多的人工卫星。",
+          "pinyin": "Suízhe hángtiān jìshù de búduàn fāzhǎn, rénlèi xiàng tàikōng fāshè le yuèláiyuè duō de réngōng wèixīng.",
+          "ja": "宇宙技術の継続的な発展に伴い、人類はますます多くの人工衛星を宇宙へ打ち上げてきた。"
+        },
+        {
+          "zh": "这些卫星在通信、气象观测、导航以及科学研究等领域发挥着重要作用。",
+          "pinyin": "Zhèxiē wèixīng zài tōngxìn, qìxiàng guāncè, dǎoháng yǐjí kēxué yánjiū děng lǐngyù fāhuīzhe zhòngyào zuòyòng.",
+          "ja": "これらの衛星は通信、気象観測、ナビゲーション、科学研究などの分野で重要な役割を果たしている。"
+        },
+        {
+          "zh": "然而，当卫星超过使用寿命或者发生故障时，它们可能会成为太空垃圾。",
+          "pinyin": "Rán'ér, dāng wèixīng chāoguò shǐyòng shòumìng huòzhě fāshēng gùzhàng shí, tāmen kěnéng huì chéngwéi tàikōng lājī.",
+          "ja": "しかし、衛星が使用寿命を超えたり、故障したりすると、宇宙ごみになる可能性がある。"
+        },
+        {
+          "zh": "除了失去功能的卫星，火箭的残留部件以及碰撞产生的碎片也是太空垃圾的重要来源。",
+          "pinyin": "Chúle shīqù gōngnéng de wèixīng, huǒjiàn de cánliú bùjiàn yǐjí pèngzhuàng chǎnshēng de suìpiàn yě shì tàikōng lājī de zhòngyào láiyuán.",
+          "ja": "機能を失った衛星以外にも、ロケットの残存部品や衝突によって発生した破片も、宇宙ごみの主な発生源である。"
+        },
+        {
+          "zh": "由于这些物体在轨道上以极高的速度运动，即使是很小的碎片，也可能对正常运行的卫星造成严重损害。",
+          "pinyin": "Yóuyú zhèxiē wùtǐ zài guǐdào shàng yǐ jí gāo de sùdù yùndòng, jíshǐ shì hěn xiǎo de suìpiàn, yě kěnéng duì zhèngcháng yùnxíng de wèixīng zàochéng yánzhòng sǔnhài.",
+          "ja": "これらの物体は軌道上を極めて高速で移動するため、非常に小さな破片であっても、正常に稼働している衛星に深刻な損害を与える可能性がある。"
+        },
+        {
+          "zh": "更令人担忧的是，一次碰撞可能产生大量新的碎片，从而进一步增加其他卫星发生碰撞的风险。",
+          "pinyin": "Gèng lìng rén dānyōu de shì, yí cì pèngzhuàng kěnéng chǎnshēng dàliàng xīn de suìpiàn, cóng'ér jìnyíbù zēngjiā qítā wèixīng fāshēng pèngzhuàng de fēngxiǎn.",
+          "ja": "さらに懸念されるのは、一度の衝突によって大量の新しい破片が発生し、ほかの衛星が衝突するリスクをさらに高める可能性があることだ。"
+        },
+        {
+          "zh": "为了应对这一问题，研究人员正在探索利用机械臂等技术主动清除太空垃圾的方法。",
+          "pinyin": "Wèile yìngduì zhè yī wèntí, yánjiū rényuán zhèngzài tànsuǒ lìyòng jīxièbì děng jìshù zhǔdòng qīngchú tàikōng lājī de fāngfǎ.",
+          "ja": "この問題に対応するため、研究者たちはロボットアームなどの技術を利用して、宇宙ごみを能動的に除去する方法を模索している。"
+        },
+        {
+          "zh": "与此同时，卫星制造商也需要在设计阶段考虑如何在任务结束后让卫星安全地离开原来的轨道。",
+          "pinyin": "Yǔ cǐ tóngshí, wèixīng zhìzàoshāng yě xūyào zài shèjì jiēduàn kǎolǜ rúhé zài rènwu jiéshù hòu ràng wèixīng ānquán de líkāi yuánlái de guǐdào.",
+          "ja": "同時に、衛星メーカーも設計段階で、任務終了後に衛星をどのように安全に元の軌道から離脱させるかを考慮する必要がある。"
+        },
+        {
+          "zh": "不过，由于清除太空垃圾的成本较高，而且涉及不同国家的利益，单靠技术进步还不足以彻底解决问题。",
+          "pinyin": "Búguò, yóuyú qīngchú tàikōng lājī de chéngběn jiào gāo, érqiě shèjí bùtóng guójiā de lìyì, dānkào jìshù jìnbù hái bù zúyǐ chèdǐ jiějué wèntí.",
+          "ja": "ただし、宇宙ごみの除去には高いコストがかかり、異なる国家の利害にも関係するため、技術の進歩だけでは問題を完全に解決するには不十分である。"
+        },
+        {
+          "zh": "国际社会有必要制定更加明确的规则，合理分配责任，并加强各国之间的信息共享与合作。",
+          "pinyin": "Guójì shèhuì yǒu bìyào zhìdìng gèngjiā míngquè de guīzé, hélǐ fēnpèi zérèn, bìng jiāqiáng gè guó zhījiān de xìnxī gòngxiǎng yǔ hézuò.",
+          "ja": "国際社会は、より明確なルールを制定し、責任を合理的に分担するとともに、各国間の情報共有と協力を強化する必要がある。"
+        },
+        {
+          "zh": "从经济角度来看，提前采取预防措施，可能比事后修复受损设备更加划算。",
+          "pinyin": "Cóng jīngjì jiǎodù lái kàn, tíqián cǎiqǔ yùfáng cuòshī, kěnéng bǐ shìhòu xiūfù shòusǔn shèbèi gèngjiā huásuàn.",
+          "ja": "経済的な観点から見ると、事前に予防措置を講じることは、事後に損傷した設備を修復するよりも経済的である可能性がある。"
+        },
+        {
+          "zh": "太空并不是取之不尽的资源，只有建立负责任的开发机制，人类才能长期享受航天技术带来的便利。",
+          "pinyin": "Tàikōng bìng bú shì qǔ zhī bú jìn de zīyuán, zhǐyǒu jiànlì fù zérèn de kāifā jīzhì, rénlèi cái néng chángqī xiǎngshòu hángtiān jìshù dàilái de biànlì.",
+          "ja": "宇宙は無尽蔵の資源ではない。責任ある開発の仕組みを構築してこそ、人類は宇宙技術がもたらす恩恵を長期的に享受できる。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "太空",
+          "pinyin": "tàikōng",
+          "ja": "宇宙空間",
+          "example": {
+            "zh": "随着航天技术的不断发展，人类向太空发射了越来越多的人工卫星。",
+            "pinyin": "Suízhe hángtiān jìshù de búduàn fāzhǎn, rénlèi xiàng tàikōng fāshè le yuèláiyuè duō de réngōng wèixīng.",
+            "ja": "宇宙技術の継続的な発展に伴い、人類はますます多くの人工衛星を宇宙へ打ち上げてきた。"
+          }
+        },
+        {
+          "zh": "人工卫星",
+          "pinyin": "réngōng wèixīng",
+          "ja": "人工衛星",
+          "example": {
+            "zh": "随着航天技术的不断发展，人类向太空发射了越来越多的人工卫星。",
+            "pinyin": "Suízhe hángtiān jìshù de búduàn fāzhǎn, rénlèi xiàng tàikōng fāshè le yuèláiyuè duō de réngōng wèixīng.",
+            "ja": "宇宙技術の継続的な発展に伴い、人類はますます多くの人工衛星を宇宙へ打ち上げてきた。"
+          }
+        },
+        {
+          "zh": "气象",
+          "pinyin": "qìxiàng",
+          "ja": "気象",
+          "example": {
+            "zh": "这些卫星在通信、气象观测、导航以及科学研究等领域发挥着重要作用。",
+            "pinyin": "Zhèxiē wèixīng zài tōngxìn, qìxiàng guāncè, dǎoháng yǐjí kēxué yánjiū děng lǐngyù fāhuīzhe zhòngyào zuòyòng.",
+            "ja": "これらの衛星は通信、気象観測、ナビゲーション、科学研究などの分野で重要な役割を果たしている。"
+          }
+        },
+        {
+          "zh": "观测",
+          "pinyin": "guāncè",
+          "ja": "観測する",
+          "example": {
+            "zh": "这些卫星在通信、气象观测、导航以及科学研究等领域发挥着重要作用。",
+            "pinyin": "Zhèxiē wèixīng zài tōngxìn, qìxiàng guāncè, dǎoháng yǐjí kēxué yánjiū děng lǐngyù fāhuīzhe zhòngyào zuòyòng.",
+            "ja": "これらの衛星は通信、気象観測、ナビゲーション、科学研究などの分野で重要な役割を果たしている。"
+          }
+        },
+        {
+          "zh": "导航",
+          "pinyin": "dǎoháng",
+          "ja": "ナビゲーション",
+          "example": {
+            "zh": "这些卫星在通信、气象观测、导航以及科学研究等领域发挥着重要作用。",
+            "pinyin": "Zhèxiē wèixīng zài tōngxìn, qìxiàng guāncè, dǎoháng yǐjí kēxué yánjiū děng lǐngyù fāhuīzhe zhòngyào zuòyòng.",
+            "ja": "これらの衛星は通信、気象観測、ナビゲーション、科学研究などの分野で重要な役割を果たしている。"
+          }
+        },
+        {
+          "zh": "使用寿命",
+          "pinyin": "shǐyòng shòumìng",
+          "ja": "使用寿命",
+          "example": {
+            "zh": "然而，当卫星超过使用寿命或者发生故障时，它们可能会成为太空垃圾。",
+            "pinyin": "Rán'ér, dāng wèixīng chāoguò shǐyòng shòumìng huòzhě fāshēng gùzhàng shí, tāmen kěnéng huì chéngwéi tàikōng lājī.",
+            "ja": "しかし、衛星が使用寿命を超えたり、故障したりすると、宇宙ごみになる可能性がある。"
+          }
+        },
+        {
+          "zh": "残留",
+          "pinyin": "cánliú",
+          "ja": "残留する",
+          "example": {
+            "zh": "除了失去功能的卫星，火箭的残留部件以及碰撞产生的碎片也是太空垃圾的重要来源。",
+            "pinyin": "Chúle shīqù gōngnéng de wèixīng, huǒjiàn de cánliú bùjiàn yǐjí pèngzhuàng chǎnshēng de suìpiàn yě shì tàikōng lājī de zhòngyào láiyuán.",
+            "ja": "機能を失った衛星以外にも、ロケットの残存部品や衝突によって発生した破片も、宇宙ごみの主な発生源である。"
+          }
+        },
+        {
+          "zh": "部件",
+          "pinyin": "bùjiàn",
+          "ja": "部品",
+          "example": {
+            "zh": "除了失去功能的卫星，火箭的残留部件以及碰撞产生的碎片也是太空垃圾的重要来源。",
+            "pinyin": "Chúle shīqù gōngnéng de wèixīng, huǒjiàn de cánliú bùjiàn yǐjí pèngzhuàng chǎnshēng de suìpiàn yě shì tàikōng lājī de zhòngyào láiyuán.",
+            "ja": "機能を失った衛星以外にも、ロケットの残存部品や衝突によって発生した破片も、宇宙ごみの主な発生源である。"
+          }
+        },
+        {
+          "zh": "损害",
+          "pinyin": "sǔnhài",
+          "ja": "損害・損なう",
+          "example": {
+            "zh": "由于这些物体在轨道上以极高的速度运动，即使是很小的碎片，也可能对正常运行的卫星造成严重损害。",
+            "pinyin": "Yóuyú zhèxiē wùtǐ zài guǐdào shàng yǐ jí gāo de sùdù yùndòng, jíshǐ shì hěn xiǎo de suìpiàn, yě kěnéng duì zhèngcháng yùnxíng de wèixīng zàochéng yánzhòng sǔnhài.",
+            "ja": "これらの物体は軌道上を極めて高速で移動するため、非常に小さな破片であっても、正常に稼働している衛星に深刻な損害を与える可能性がある。"
+          }
+        },
+        {
+          "zh": "探索",
+          "pinyin": "tànsuǒ",
+          "ja": "探索する・模索する",
+          "example": {
+            "zh": "为了应对这一问题，研究人员正在探索利用机械臂等技术主动清除太空垃圾的方法。",
+            "pinyin": "Wèile yìngduì zhè yī wèntí, yánjiū rényuán zhèngzài tànsuǒ lìyòng jīxièbì děng jìshù zhǔdòng qīngchú tàikōng lājī de fāngfǎ.",
+            "ja": "この問題に対応するため、研究者たちはロボットアームなどの技術を利用して、宇宙ごみを能動的に除去する方法を模索している。"
+          }
+        },
+        {
+          "zh": "机械臂",
+          "pinyin": "jīxièbì",
+          "ja": "ロボットアーム",
+          "example": {
+            "zh": "为了应对这一问题，研究人员正在探索利用机械臂等技术主动清除太空垃圾的方法。",
+            "pinyin": "Wèile yìngduì zhè yī wèntí, yánjiū rényuán zhèngzài tànsuǒ lìyòng jīxièbì děng jìshù zhǔdòng qīngchú tàikōng lājī de fāngfǎ.",
+            "ja": "この問題に対応するため、研究者たちはロボットアームなどの技術を利用して、宇宙ごみを能動的に除去する方法を模索している。"
+          }
+        },
+        {
+          "zh": "清除",
+          "pinyin": "qīngchú",
+          "ja": "除去する",
+          "example": {
+            "zh": "为了应对这一问题，研究人员正在探索利用机械臂等技术主动清除太空垃圾的方法。",
+            "pinyin": "Wèile yìngduì zhè yī wèntí, yánjiū rényuán zhèngzài tànsuǒ lìyòng jīxièbì děng jìshù zhǔdòng qīngchú tàikōng lājī de fāngfǎ.",
+            "ja": "この問題に対応するため、研究者たちはロボットアームなどの技術を利用して、宇宙ごみを能動的に除去する方法を模索している。"
+          }
+        },
+        {
+          "zh": "彻底",
+          "pinyin": "chèdǐ",
+          "ja": "徹底的に・完全に",
+          "example": {
+            "zh": "不过，由于清除太空垃圾的成本较高，而且涉及不同国家的利益，单靠技术进步还不足以彻底解决问题。",
+            "pinyin": "Búguò, yóuyú qīngchú tàikōng lājī de chéngběn jiào gāo, érqiě shèjí bùtóng guójiā de lìyì, dānkào jìshù jìnbù hái bù zúyǐ chèdǐ jiějué wèntí.",
+            "ja": "ただし、宇宙ごみの除去には高いコストがかかり、異なる国家の利害にも関係するため、技術の進歩だけでは問題を完全に解決するには不十分である。"
+          }
+        },
+        {
+          "zh": "预防",
+          "pinyin": "yùfáng",
+          "ja": "予防する",
+          "example": {
+            "zh": "从经济角度来看，提前采取预防措施，可能比事后修复受损设备更加划算。",
+            "pinyin": "Cóng jīngjì jiǎodù lái kàn, tíqián cǎiqǔ yùfáng cuòshī, kěnéng bǐ shìhòu xiūfù shòusǔn shèbèi gèngjiā huásuàn.",
+            "ja": "経済的な観点から見ると、事前に予防措置を講じることは、事後に損傷した設備を修復するよりも経済的である可能性がある。"
+          }
+        },
+        {
+          "zh": "取之不尽",
+          "pinyin": "qǔ zhī bú jìn",
+          "ja": "いくら取っても尽きない",
+          "example": {
+            "zh": "太空并不是取之不尽的资源，只有建立负责任的开发机制，人类才能长期享受航天技术带来的便利。",
+            "pinyin": "Tàikōng bìng bú shì qǔ zhī bú jìn de zīyuán, zhǐyǒu jiànlì fù zérèn de kāifā jīzhì, rénlèi cái néng chángqī xiǎngshòu hángtiān jìshù dàilái de biànlì.",
+            "ja": "宇宙は無尽蔵の資源ではない。責任ある開発の仕組みを構築してこそ、人類は宇宙技術がもたらす恩恵を長期的に享受できる。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "航天",
+          "pinyin": "hángtiān",
+          "ja": "宇宙飛行・宇宙開発"
+        },
+        {
+          "zh": "太空",
+          "pinyin": "tàikōng",
+          "ja": "宇宙空間"
+        },
+        {
+          "zh": "发射",
+          "pinyin": "fāshè",
+          "ja": "発射する・打ち上げる"
+        },
+        {
+          "zh": "人工卫星",
+          "pinyin": "réngōng wèixīng",
+          "ja": "人工衛星"
+        },
+        {
+          "zh": "通信",
+          "pinyin": "tōngxìn",
+          "ja": "通信"
+        },
+        {
+          "zh": "气象",
+          "pinyin": "qìxiàng",
+          "ja": "気象"
+        },
+        {
+          "zh": "观测",
+          "pinyin": "guāncè",
+          "ja": "観測する"
+        },
+        {
+          "zh": "导航",
+          "pinyin": "dǎoháng",
+          "ja": "ナビゲーション"
+        },
+        {
+          "zh": "领域",
+          "pinyin": "lǐngyù",
+          "ja": "分野・領域"
+        },
+        {
+          "zh": "发挥",
+          "pinyin": "fāhuī",
+          "ja": "発揮する"
+        },
+        {
+          "zh": "使用寿命",
+          "pinyin": "shǐyòng shòumìng",
+          "ja": "使用寿命"
+        },
+        {
+          "zh": "故障",
+          "pinyin": "gùzhàng",
+          "ja": "故障"
+        },
+        {
+          "zh": "残留",
+          "pinyin": "cánliú",
+          "ja": "残留する"
+        },
+        {
+          "zh": "部件",
+          "pinyin": "bùjiàn",
+          "ja": "部品"
+        },
+        {
+          "zh": "碰撞",
+          "pinyin": "pèngzhuàng",
+          "ja": "衝突する"
+        },
+        {
+          "zh": "碎片",
+          "pinyin": "suìpiàn",
+          "ja": "破片"
+        },
+        {
+          "zh": "轨道",
+          "pinyin": "guǐdào",
+          "ja": "軌道"
+        },
+        {
+          "zh": "损害",
+          "pinyin": "sǔnhài",
+          "ja": "損害・損なう"
+        },
+        {
+          "zh": "担忧",
+          "pinyin": "dānyōu",
+          "ja": "心配する・懸念する"
+        },
+        {
+          "zh": "探索",
+          "pinyin": "tànsuǒ",
+          "ja": "探索する・模索する"
+        },
+        {
+          "zh": "机械臂",
+          "pinyin": "jīxièbì",
+          "ja": "ロボットアーム"
+        },
+        {
+          "zh": "清除",
+          "pinyin": "qīngchú",
+          "ja": "除去する"
+        },
+        {
+          "zh": "阶段",
+          "pinyin": "jiēduàn",
+          "ja": "段階"
+        },
+        {
+          "zh": "涉及",
+          "pinyin": "shèjí",
+          "ja": "関係する・関わる"
+        },
+        {
+          "zh": "彻底",
+          "pinyin": "chèdǐ",
+          "ja": "徹底的に・完全に"
+        },
+        {
+          "zh": "制定",
+          "pinyin": "zhìdìng",
+          "ja": "制定する"
+        },
+        {
+          "zh": "分配",
+          "pinyin": "fēnpèi",
+          "ja": "配分する"
+        },
+        {
+          "zh": "预防",
+          "pinyin": "yùfáng",
+          "ja": "予防する"
+        },
+        {
+          "zh": "划算",
+          "pinyin": "huásuàn",
+          "ja": "割に合う・経済的である"
+        },
+        {
+          "zh": "取之不尽",
+          "pinyin": "qǔ zhī bú jìn",
+          "ja": "いくら取っても尽きない"
+        }
+      ]
+    },
+    {
+      "id": "daily-chatgpt-6ae7a9a1-1458-83ec-8b1f-9cd502359f90-2026-12-25",
+      "date": "2026-12-25",
+      "title": "ChatGPT · 为什么我们应该警惕沉没成本？",
+      "sentences": [
+        {
+          "zh": "在日常生活中，人们有时明明知道自己的选择并不理想，却仍然不愿意放弃。",
+          "pinyin": "Zài rìcháng shēnghuó zhōng, rénmen yǒushí míngmíng zhīdào zìjǐ de xuǎnzé bìng bù lǐxiǎng, què réngrán bú yuànyì fàngqì.",
+          "ja": "日常生活の中で、人は自分の選択が理想的ではないと分かっていながら、それでも諦めたくないことがある。"
+        },
+        {
+          "zh": "例如，有人购买了一本不感兴趣的书，却因为已经付了钱而坚持把它读完。",
+          "pinyin": "Lìrú, yǒurén gòumǎi le yì běn bù gǎn xìngqù de shū, què yīnwèi yǐjīng fù le qián ér jiānchí bǎ tā dúwán.",
+          "ja": "例えば、興味のない本を購入した人が、すでにお金を払ったという理由で、最後まで読み続けることがある。"
+        },
+        {
+          "zh": "在经济学中，那些已经付出而且无法收回的成本，被称为“沉没成本”。",
+          "pinyin": "Zài jīngjìxué zhōng, nàxiē yǐjīng fùchū érqiě wúfǎ shōuhuí de chéngběn, bèi chēngwéi “chénmò chéngběn”.",
+          "ja": "経済学では、すでに支払われ、回収することのできない費用を「サンクコスト（埋没費用）」と呼ぶ。"
+        },
+        {
+          "zh": "这些成本不仅包括金钱，还包括已经投入的时间、精力和感情。",
+          "pinyin": "Zhèxiē chéngběn bùjǐn bāokuò jīnqián, hái bāokuò yǐjīng tóurù de shíjiān, jīnglì hé gǎnqíng.",
+          "ja": "これらのコストには金銭だけでなく、すでに費やした時間、労力、感情も含まれる。"
+        },
+        {
+          "zh": "从理性的角度来看，我们在作出新的决定时，应该重点考虑未来可能获得的收益和需要承担的成本。",
+          "pinyin": "Cóng lǐxìng de jiǎodù lái kàn, wǒmen zài zuòchū xīn de juédìng shí, yīnggāi zhòngdiǎn kǎolǜ wèilái kěnéng huòdé de shōuyì hé xūyào chéngdān de chéngběn.",
+          "ja": "理性的な観点から見ると、新しい決断を下す際には、将来得られる可能性のある利益と負担すべきコストを重点的に考慮するべきだ。"
+        },
+        {
+          "zh": "然而，人们往往害怕承认过去的错误，希望通过继续投入来证明自己当初的选择是正确的。",
+          "pinyin": "Rán'ér, rénmen wǎngwǎng hàipà chéngrèn guòqù de cuòwù, xīwàng tōngguò jìxù tóurù lái zhèngmíng zìjǐ dāngchū de xuǎnzé shì zhèngquè de.",
+          "ja": "しかし、人は往々にして過去の誤りを認めることを恐れ、投入を続けることで当初の選択が正しかったと証明したいと考える。"
+        },
+        {
+          "zh": "这种心理倾向可能使个人陷入不必要的困境，也可能影响企业的经营决策。",
+          "pinyin": "Zhè zhǒng xīnlǐ qīngxiàng kěnéng shǐ gèrén xiànrù bú bìyào de kùnjìng, yě kěnéng yǐngxiǎng qǐyè de jīngyíng juécè.",
+          "ja": "このような心理的傾向は、個人を不必要な苦境に陥らせるだけでなく、企業の経営判断にも影響を与える可能性がある。"
+        },
+        {
+          "zh": "例如，当一个投资项目的市场前景发生明显变化时，企业不应该仅仅因为已经投入大量资金，就盲目地继续实施原来的计划。",
+          "pinyin": "Lìrú, dāng yí ge tóuzī xiàngmù de shìchǎng qiánjǐng fāshēng míngxiǎn biànhuà shí, qǐyè bù yīnggāi jǐnjǐn yīnwèi yǐjīng tóurù dàliàng zījīn, jiù mángmù de jìxù shíshī yuánlái de jìhuà.",
+          "ja": "例えば、投資プロジェクトの市場見通しが明らかに変化した場合、企業はすでに多額の資金を投入したという理由だけで、当初の計画をむやみに実行し続けるべきではない。"
+        },
+        {
+          "zh": "管理人员需要重新评估项目的可行性，并客观地比较不同方案的优缺点。",
+          "pinyin": "Guǎnlǐ rényuán xūyào chóngxīn pínggū xiàngmù de kěxíng xìng, bìng kèguān de bǐjiào bùtóng fāng'àn de yōuquēdiǎn.",
+          "ja": "管理者はプロジェクトの実現可能性を再評価し、異なる案の長所と短所を客観的に比較する必要がある。"
+        },
+        {
+          "zh": "当然，及时放弃并不意味着遇到困难就应该立即停止努力，因为有些目标确实需要长期坚持才能实现。",
+          "pinyin": "Dāngrán, jíshí fàngqì bìng bù yìwèizhe yùdào kùnnan jiù yīnggāi lìjí tíngzhǐ nǔlì, yīnwèi yǒuxiē mùbiāo quèshí xūyào chángqī jiānchí cái néng shíxiàn.",
+          "ja": "もちろん、適切な時期に諦めることは、困難に直面したらすぐに努力をやめるべきだという意味ではない。実際、長期的な継続によって初めて達成できる目標もあるからだ。"
+        },
+        {
+          "zh": "关键在于区分暂时的困难和根本性的变化，并根据新的信息不断调整自己的判断。",
+          "pinyin": "Guānjiàn zàiyú qūfēn zànshí de kùnnan hé gēnběnxìng de biànhuà, bìng gēnjù xīn de xìnxī búduàn tiáozhěng zìjǐ de pànduàn.",
+          "ja": "重要なのは、一時的な困難と根本的な変化を区別し、新しい情報に基づいて自分の判断を絶えず修正することだ。"
+        },
+        {
+          "zh": "真正成熟的决策能力，不是永远坚持最初的选择，而是在必要的时候有勇气改变方向。",
+          "pinyin": "Zhēnzhèng chéngshú de juécè nénglì, bú shì yǒngyuǎn jiānchí zuìchū de xuǎnzé, ér shì zài bìyào de shíhou yǒu yǒngqì gǎibiàn fāngxiàng.",
+          "ja": "真に成熟した意思決定能力とは、最初の選択をいつまでも貫くことではなく、必要なときに方向転換する勇気を持つことだ。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "付出",
+          "pinyin": "fùchū",
+          "ja": "費やす・支払う",
+          "example": {
+            "zh": "在经济学中，那些已经付出而且无法收回的成本，被称为“沉没成本”。",
+            "pinyin": "Zài jīngjìxué zhōng, nàxiē yǐjīng fùchū érqiě wúfǎ shōuhuí de chéngběn, bèi chēngwéi “chénmò chéngběn”.",
+            "ja": "経済学では、すでに支払われ、回収することのできない費用を「サンクコスト（埋没費用）」と呼ぶ。"
+          }
+        },
+        {
+          "zh": "承认",
+          "pinyin": "chéngrèn",
+          "ja": "認める",
+          "example": {
+            "zh": "然而，人们往往害怕承认过去的错误，希望通过继续投入来证明自己当初的选择是正确的。",
+            "pinyin": "Rán'ér, rénmen wǎngwǎng hàipà chéngrèn guòqù de cuòwù, xīwàng tōngguò jìxù tóurù lái zhèngmíng zìjǐ dāngchū de xuǎnzé shì zhèngquè de.",
+            "ja": "しかし、人は往々にして過去の誤りを認めることを恐れ、投入を続けることで当初の選択が正しかったと証明したいと考える。"
+          }
+        },
+        {
+          "zh": "当初",
+          "pinyin": "dāngchū",
+          "ja": "当初",
+          "example": {
+            "zh": "然而，人们往往害怕承认过去的错误，希望通过继续投入来证明自己当初的选择是正确的。",
+            "pinyin": "Rán'ér, rénmen wǎngwǎng hàipà chéngrèn guòqù de cuòwù, xīwàng tōngguò jìxù tóurù lái zhèngmíng zìjǐ dāngchū de xuǎnzé shì zhèngquè de.",
+            "ja": "しかし、人は往々にして過去の誤りを認めることを恐れ、投入を続けることで当初の選択が正しかったと証明したいと考える。"
+          }
+        },
+        {
+          "zh": "陷入",
+          "pinyin": "xiànrù",
+          "ja": "～に陥る",
+          "example": {
+            "zh": "这种心理倾向可能使个人陷入不必要的困境，也可能影响企业的经营决策。",
+            "pinyin": "Zhè zhǒng xīnlǐ qīngxiàng kěnéng shǐ gèrén xiànrù bú bìyào de kùnjìng, yě kěnéng yǐngxiǎng qǐyè de jīngyíng juécè.",
+            "ja": "このような心理的傾向は、個人を不必要な苦境に陥らせるだけでなく、企業の経営判断にも影響を与える可能性がある。"
+          }
+        },
+        {
+          "zh": "困境",
+          "pinyin": "kùnjìng",
+          "ja": "苦境・困難な状況",
+          "example": {
+            "zh": "这种心理倾向可能使个人陷入不必要的困境，也可能影响企业的经营决策。",
+            "pinyin": "Zhè zhǒng xīnlǐ qīngxiàng kěnéng shǐ gèrén xiànrù bú bìyào de kùnjìng, yě kěnéng yǐngxiǎng qǐyè de jīngyíng juécè.",
+            "ja": "このような心理的傾向は、個人を不必要な苦境に陥らせるだけでなく、企業の経営判断にも影響を与える可能性がある。"
+          }
+        },
+        {
+          "zh": "前景",
+          "pinyin": "qiánjǐng",
+          "ja": "将来の見通し",
+          "example": {
+            "zh": "例如，当一个投资项目的市场前景发生明显变化时，企业不应该仅仅因为已经投入大量资金，就盲目地继续实施原来的计划。",
+            "pinyin": "Lìrú, dāng yí ge tóuzī xiàngmù de shìchǎng qiánjǐng fāshēng míngxiǎn biànhuà shí, qǐyè bù yīnggāi jǐnjǐn yīnwèi yǐjīng tóurù dàliàng zījīn, jiù mángmù de jìxù shíshī yuánlái de jìhuà.",
+            "ja": "例えば、投資プロジェクトの市場見通しが明らかに変化した場合、企業はすでに多額の資金を投入したという理由だけで、当初の計画をむやみに実行し続けるべきではない。"
+          }
+        },
+        {
+          "zh": "盲目",
+          "pinyin": "mángmù",
+          "ja": "盲目的な・むやみな",
+          "example": {
+            "zh": "例如，当一个投资项目的市场前景发生明显变化时，企业不应该仅仅因为已经投入大量资金，就盲目地继续实施原来的计划。",
+            "pinyin": "Lìrú, dāng yí ge tóuzī xiàngmù de shìchǎng qiánjǐng fāshēng míngxiǎn biànhuà shí, qǐyè bù yīnggāi jǐnjǐn yīnwèi yǐjīng tóurù dàliàng zījīn, jiù mángmù de jìxù shíshī yuánlái de jìhuà.",
+            "ja": "例えば、投資プロジェクトの市場見通しが明らかに変化した場合、企業はすでに多額の資金を投入したという理由だけで、当初の計画をむやみに実行し続けるべきではない。"
+          }
+        },
+        {
+          "zh": "实施",
+          "pinyin": "shíshī",
+          "ja": "実施する",
+          "example": {
+            "zh": "例如，当一个投资项目的市场前景发生明显变化时，企业不应该仅仅因为已经投入大量资金，就盲目地继续实施原来的计划。",
+            "pinyin": "Lìrú, dāng yí ge tóuzī xiàngmù de shìchǎng qiánjǐng fāshēng míngxiǎn biànhuà shí, qǐyè bù yīnggāi jǐnjǐn yīnwèi yǐjīng tóurù dàliàng zījīn, jiù mángmù de jìxù shíshī yuánlái de jìhuà.",
+            "ja": "例えば、投資プロジェクトの市場見通しが明らかに変化した場合、企業はすでに多額の資金を投入したという理由だけで、当初の計画をむやみに実行し続けるべきではない。"
+          }
+        },
+        {
+          "zh": "可行性",
+          "pinyin": "kěxíng xìng",
+          "ja": "実現可能性",
+          "example": {
+            "zh": "管理人员需要重新评估项目的可行性，并客观地比较不同方案的优缺点。",
+            "pinyin": "Guǎnlǐ rényuán xūyào chóngxīn pínggū xiàngmù de kěxíng xìng, bìng kèguān de bǐjiào bùtóng fāng'àn de yōuquēdiǎn.",
+            "ja": "管理者はプロジェクトの実現可能性を再評価し、異なる案の長所と短所を客観的に比較する必要がある。"
+          }
+        },
+        {
+          "zh": "优缺点",
+          "pinyin": "yōuquēdiǎn",
+          "ja": "長所と短所",
+          "example": {
+            "zh": "管理人员需要重新评估项目的可行性，并客观地比较不同方案的优缺点。",
+            "pinyin": "Guǎnlǐ rényuán xūyào chóngxīn pínggū xiàngmù de kěxíng xìng, bìng kèguān de bǐjiào bùtóng fāng'àn de yōuquēdiǎn.",
+            "ja": "管理者はプロジェクトの実現可能性を再評価し、異なる案の長所と短所を客観的に比較する必要がある。"
+          }
+        },
+        {
+          "zh": "根本性",
+          "pinyin": "gēnběnxìng",
+          "ja": "根本的な性質",
+          "example": {
+            "zh": "关键在于区分暂时的困难和根本性的变化，并根据新的信息不断调整自己的判断。",
+            "pinyin": "Guānjiàn zàiyú qūfēn zànshí de kùnnan hé gēnběnxìng de biànhuà, bìng gēnjù xīn de xìnxī búduàn tiáozhěng zìjǐ de pànduàn.",
+            "ja": "重要なのは、一時的な困難と根本的な変化を区別し、新しい情報に基づいて自分の判断を絶えず修正することだ。"
+          }
+        },
+        {
+          "zh": "勇气",
+          "pinyin": "yǒngqì",
+          "ja": "勇気",
+          "example": {
+            "zh": "真正成熟的决策能力，不是永远坚持最初的选择，而是在必要的时候有勇气改变方向。",
+            "pinyin": "Zhēnzhèng chéngshú de juécè nénglì, bú shì yǒngyuǎn jiānchí zuìchū de xuǎnzé, ér shì zài bìyào de shíhou yǒu yǒngqì gǎibiàn fāngxiàng.",
+            "ja": "真に成熟した意思決定能力とは、最初の選択をいつまでも貫くことではなく、必要なときに方向転換する勇気を持つことだ。"
+          }
+        }
+      ],
+      "lessonVocabulary": [
+        {
+          "zh": "明明",
+          "pinyin": "míngmíng",
+          "ja": "明らかに・分かっていながら"
+        },
+        {
+          "zh": "理想",
+          "pinyin": "lǐxiǎng",
+          "ja": "理想・理想的な"
+        },
+        {
+          "zh": "仍然",
+          "pinyin": "réngrán",
+          "ja": "依然として"
+        },
+        {
+          "zh": "放弃",
+          "pinyin": "fàngqì",
+          "ja": "諦める・放棄する"
+        },
+        {
+          "zh": "坚持",
+          "pinyin": "jiānchí",
+          "ja": "継続する・貫く"
+        },
+        {
+          "zh": "付出",
+          "pinyin": "fùchū",
+          "ja": "費やす・支払う"
+        },
+        {
+          "zh": "收回",
+          "pinyin": "shōuhuí",
+          "ja": "回収する"
+        },
+        {
+          "zh": "沉没成本",
+          "pinyin": "chénmò chéngběn",
+          "ja": "サンクコスト・埋没費用"
+        },
+        {
+          "zh": "投入",
+          "pinyin": "tóurù",
+          "ja": "投入する"
+        },
+        {
+          "zh": "精力",
+          "pinyin": "jīnglì",
+          "ja": "気力・労力"
+        },
+        {
+          "zh": "理性",
+          "pinyin": "lǐxìng",
+          "ja": "理性・理性的な"
+        },
+        {
+          "zh": "收益",
+          "pinyin": "shōuyì",
+          "ja": "収益・利益"
+        },
+        {
+          "zh": "承担",
+          "pinyin": "chéngdān",
+          "ja": "負担する・引き受ける"
+        },
+        {
+          "zh": "往往",
+          "pinyin": "wǎngwǎng",
+          "ja": "往々にして"
+        },
+        {
+          "zh": "承认",
+          "pinyin": "chéngrèn",
+          "ja": "認める"
+        },
+        {
+          "zh": "证明",
+          "pinyin": "zhèngmíng",
+          "ja": "証明する"
+        },
+        {
+          "zh": "当初",
+          "pinyin": "dāngchū",
+          "ja": "当初"
+        },
+        {
+          "zh": "倾向",
+          "pinyin": "qīngxiàng",
+          "ja": "傾向"
+        },
+        {
+          "zh": "陷入",
+          "pinyin": "xiànrù",
+          "ja": "～に陥る"
+        },
+        {
+          "zh": "困境",
+          "pinyin": "kùnjìng",
+          "ja": "苦境・困難な状況"
+        },
+        {
+          "zh": "前景",
+          "pinyin": "qiánjǐng",
+          "ja": "将来の見通し"
+        },
+        {
+          "zh": "盲目",
+          "pinyin": "mángmù",
+          "ja": "盲目的な・むやみな"
+        },
+        {
+          "zh": "实施",
+          "pinyin": "shíshī",
+          "ja": "実施する"
+        },
+        {
+          "zh": "可行性",
+          "pinyin": "kěxíng xìng",
+          "ja": "実現可能性"
+        },
+        {
+          "zh": "客观",
+          "pinyin": "kèguān",
+          "ja": "客観的な"
+        },
+        {
+          "zh": "优缺点",
+          "pinyin": "yōuquēdiǎn",
+          "ja": "長所と短所"
+        },
+        {
+          "zh": "意味着",
+          "pinyin": "yìwèizhe",
+          "ja": "～を意味する"
+        },
+        {
+          "zh": "区分",
+          "pinyin": "qūfēn",
+          "ja": "区別する"
+        },
+        {
+          "zh": "根本性",
+          "pinyin": "gēnběnxìng",
+          "ja": "根本的な性質"
+        },
+        {
+          "zh": "勇气",
+          "pinyin": "yǒngqì",
+          "ja": "勇気"
         }
       ]
     }
